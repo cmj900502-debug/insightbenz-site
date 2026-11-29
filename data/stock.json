@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "source": "2026-11-27 차량 재고현황-메일.xlsx",
- "generated": "2026-11-28 17:23 KST",
+ "generated": "2026-11-29 22:04 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 60,
-  "combos": 283,
+  "combos": 282,
   "now_combos": 250,
-  "units": 3343,
+  "units": 3342,
   "now_units": 2941,
   "rows_in_file": 4028,
   "rows_used": 3325,
@@ -74,7 +74,7 @@
    "key": "blue",
    "label": "블루",
    "hex": "#2f4f86",
-   "n": 7
+   "n": 6
   },
   {
    "key": "red",
@@ -2455,57 +2455,6 @@
    "now_units": 96
   },
   {
-   "name": "E 200 AMG Line",
-   "my": "MY26",
-   "classes": [
-    "E"
-   ],
-   "tag": "E",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 2,
-     "sched": [],
-     "total": 2
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 가죽, 통카 브라운/블랙",
-     "color": "grey",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "노틱 블루",
-     "int": "아티코 가죽, 통카 브라운/블랙",
-     "color": "blue",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 3,
-   "units": 5,
-   "now_units": 4
-  },
-  {
    "name": "AMG GLS 63 4MATIC+",
    "my": "MY26",
    "classes": [
@@ -2548,6 +2497,43 @@
    "now_combos": 3,
    "units": 15,
    "now_units": 14
+  },
+  {
+   "name": "E 200 AMG Line",
+   "my": "MY26",
+   "classes": [
+    "E"
+   ],
+   "tag": "E",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 2,
+     "sched": [],
+     "total": 2
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 가죽, 통카 브라운/블랙",
+     "color": "grey",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    }
+   ],
+   "now_combos": 3,
+   "units": 4,
+   "now_units": 4
   },
   {
    "name": "E 200 EXCLUSIVE",
