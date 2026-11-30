@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "source": "2026-11-27 차량 재고현황-메일.xlsx",
- "generated": "2026-11-30 11:06 KST",
+ "generated": "2026-11-30 12:33 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -3071,7 +3071,7 @@
     },
     {
      "ext": "옵시디안 블랙",
-     "int": "leather black/sahara beige",
+     "int": "가죽, 마키아토 베이지/블랙",
      "color": "black",
      "now": 0,
      "sched": [
@@ -3113,7 +3113,7 @@
     },
     {
      "ext": "폴라 화이트",
-     "int": "leather black/sahara beige",
+     "int": "가죽, 마키아토 베이지/블랙",
      "color": "white",
      "now": 0,
      "sched": [
