@@ -2,16 +2,32 @@
    The build (build/site.py) writes the correct label into the static HTML; this only rolls it over on the 1st (KST). */
 (function(){
   'use strict';
-  function kstMonth(){
-    try { return parseInt(new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Seoul', month: 'numeric'}).format(new Date()), 10); }
-    catch (e) { return new Date(Date.now() + 9 * 3600e3).getUTCMonth() + 1; }
+  function kstParts(){
+    try {
+      var d = new Date();
+      var mo = parseInt(new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Seoul', month: 'numeric'}).format(d), 10);
+      var yr = parseInt(new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Seoul', year: 'numeric'}).format(d), 10);
+      return {y: yr, m: mo};
+    } catch (e) {
+      var x = new Date(Date.now() + 9 * 3600e3);
+      return {y: x.getUTCFullYear(), m: x.getUTCMonth() + 1};
+    }
   }
   function apply(){
-    var m = kstMonth(); if (!(m >= 1 && m <= 12)) return;
+    var p = kstParts(); if (!(p.m >= 1 && p.m <= 12)) return;
+    // 2026 11~12월 통합 프로모션(12.31까지): 두 달 모두 11~12월로 표기
+    var offers, focus;
+    if (p.y === 2026 && (p.m === 11 || p.m === 12)) {
+      offers = '11~12월 할인';
+      focus = '11~12월 포커스 할인';
+    } else {
+      offers = p.m + '월 할인';
+      focus = p.m + '월 포커스 할인';
+    }
     function sub(s){
       return String(s)
-        .replace(/\d{1,2}월 포커스 할인/g, m + '월 포커스 할인')
-        .replace(/\d{1,2}월 할인/g, m + '월 할인');
+        .replace(/\d{1,2}(?:~\d{1,2})?월 포커스 할인/g, focus)
+        .replace(/\d{1,2}(?:~\d{1,2})?월 할인/g, offers);
     }
     Array.prototype.forEach.call(document.querySelectorAll('[data-month-label]'), function(el){
       var at = el.getAttribute('data-month-label');

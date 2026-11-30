@@ -75,7 +75,7 @@ p{margin:0 0 1em}
   .sh-cta{min-height:44px;padding:0 22px;font-size:15.5px}
 }
 @media(min-width:1180px) and (max-width:1399px){.menu{gap:2px}.menu a{padding:0 10px}.menu a::after{left:10px;right:10px}} /* 8 menu items incl. 출고 갤러리 fit one row from 1180px */
-@media(min-width:1400px){.menu{gap:12px}.menu a{font-size:17px}}
+@media(min-width:1400px){.menu{gap:8px}.menu a{font-size:17px}}
 
 /* ---------- floating call / kakao ---------- */
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:90;display:flex;flex-direction:column;gap:10px}
@@ -623,9 +623,11 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .vc-m{display:none!important}
   .vc-d:not([hidden]){display:inline-flex!important;align-self:center;height:30px;margin-left:6px}
 }
-/* one-row header with the badge in the menu: tighten gaps on 1180–1399, compact label ("오늘 N명") on 1180–1279 */
-@media(min-width:1180px) and (max-width:1399px){.sh-in:has(.vc-d:not([hidden])){column-gap:16px;padding:0 20px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 7px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:7px;right:7px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:2px}}
-@media(min-width:1180px) and (max-width:1279px){.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 5px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:5px;right:5px}.vc-d .vc-l2{display:none}.vc-d:not([hidden]){margin-left:2px;padding:0 8px 0 7px}}
+/* one-row header with the badge in the menu: tighten gaps on 1180–1399, compact label ("오늘 N명") on 1180–1279.
+   11~12월 라벨이 한 글자 더 길어져 패딩을 조금 더 줄였다. */
+@media(min-width:1180px) and (max-width:1399px){.sh-in:has(.vc-d:not([hidden])){column-gap:12px;padding:0 20px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 4px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:4px;right:4px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:1px}}
+@media(min-width:1180px) and (max-width:1279px){.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 2px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:2px;right:2px}.vc-d .vc-l2{display:none}.vc-d:not([hidden]){margin-left:2px;padding:0 8px 0 7px}}
+@media(min-width:1400px){.sh-in:has(.vc-d:not([hidden])) .menu{gap:8px}}
 /* ---------- home hero v5: whole car visible at every viewport (images from build/hero_derive.py) ---------- */
 @media(max-width:899px){
   .home-hero{flex-direction:column;align-items:stretch;min-height:0}
@@ -897,7 +899,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(min-width:1180px) and (max-width:1399px){.sh-kakao{min-height:42px;padding:0 12px;gap:5px;font-size:14.5px}.sh-in:has(.vc-d:not([hidden])) .sh-cta{padding:0 14px;font-size:14.5px;min-height:42px}.sh-act{gap:8px}}
 @media(max-width:380px){.wordmark b{font-size:16px;letter-spacing:.03em}.sh-act{gap:5px}}
 @media(min-width:1180px) and (max-width:1279px){.sh-in:has(.vc-d:not([hidden])){padding:0 16px;column-gap:14px}.sh-kakao{padding:0 10px}.sh-in:has(.vc-d:not([hidden])) .sh-cta{padding:0 12px}.sh-act{gap:6px}}
-@media(min-width:1400px){.sh-kakao{min-height:44px;padding:0 14px;font-size:15px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:2px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 8px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:8px;right:8px}.sh-in:has(.vc-d:not([hidden])){column-gap:16px}}
+@media(min-width:1400px){.sh-kakao{min-height:44px;padding:0 14px;font-size:15px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:2px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 6px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:6px;right:6px}.sh-in:has(.vc-d:not([hidden])){column-gap:16px}}
 @media(max-width:339px){.sh-kakao{padding:0;width:36px;justify-content:center}.sh-kakao span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sh-kakao .kk-ic{width:18px;height:18px}}
 
 /* 이달의 신차 — GLC · CLA · GLB electric (build/newcars.py): home #new-cars block + new-cars.html */
