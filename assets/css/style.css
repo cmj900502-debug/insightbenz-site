@@ -1230,3 +1230,11 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .fp-item figcaption{font-size:12.5px}
   #focus-guide .rail-head{padding-right:72px}
 }
+
+/* 데스크톱(#focus-guide ≥1100px): 안내 이미지를 최대 1080px(원본 폭)까지 가운데 정렬.
+   1080px 이상 확대 금지. 모바일(및 1099px 이하) 레이아웃은 그대로.
+   이전 sticky 요약 패널(.fp-aside / .fp-split)은 2026-12-01 t542u에서 제거. 복구: preview/archive/fp-aside-panel/ */
+@media(min-width:1100px){
+  .fp-list{max-width:1080px;margin-left:auto;margin-right:auto}
+  .fp-item figcaption{font-size:14px}
+}
