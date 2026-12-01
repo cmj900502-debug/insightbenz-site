@@ -294,3 +294,53 @@
     if (!open) { var r = box.getBoundingClientRect(); if (r.top < 0) box.scrollIntoView({block: 'start'}); }
   });
 })();
+
+/* GLE 실차 참고 사진 좌우 슬라이더: 화살표·점·스와이프·키보드 */
+(function () {
+  document.querySelectorAll('[data-fp-slider]').forEach(function (root) {
+    var vp = root.querySelector('.fp-slider-viewport');
+    var slides = Array.prototype.slice.call(root.querySelectorAll('.fp-slider-slide'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('.fp-slider-dot'));
+    var countEl = root.querySelector('.fp-slider-count');
+    var prev = root.querySelector('.fp-slider-prev');
+    var next = root.querySelector('.fp-slider-next');
+    if (!vp || !slides.length) return;
+    var n = slides.length, i = 0, ticking = false;
+
+    function go(to, smooth) {
+      i = (to + n) % n;
+      vp.scrollTo({ left: slides[i].offsetLeft, behavior: smooth === false ? 'auto' : 'smooth' });
+      sync();
+    }
+    function sync() {
+      dots.forEach(function (d, k) {
+        d.classList.toggle('is-on', k === i);
+        if (k === i) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
+      });
+      if (countEl) countEl.textContent = (i + 1) + ' / ' + n;
+    }
+    function fromScroll() {
+      var mid = vp.scrollLeft + vp.clientWidth / 2, best = 0, dist = Infinity;
+      slides.forEach(function (s, k) {
+        var c = s.offsetLeft + s.offsetWidth / 2, d = Math.abs(c - mid);
+        if (d < dist) { dist = d; best = k; }
+      });
+      if (best !== i) { i = best; sync(); }
+    }
+    vp.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { fromScroll(); ticking = false; });
+    }, { passive: true });
+    if (prev) prev.addEventListener('click', function () { go(i - 1); });
+    if (next) next.addEventListener('click', function () { go(i + 1); });
+    dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); }); });
+    vp.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(i - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(i + 1); }
+    });
+    window.addEventListener('resize', function () { go(i, false); });
+    sync();
+  });
+})();

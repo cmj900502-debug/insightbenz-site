@@ -1230,3 +1230,28 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .fp-item figcaption{font-size:12.5px}
   #focus-guide .rail-head{padding-right:72px}
 }
+
+/* GLE 실차 참고 사진 좌우 슬라이더 */
+.fp-real{margin:18px 0 4px;max-width:800px}
+.fp-real-kicker{margin:0 0 6px;font-size:13px;letter-spacing:.06em;color:var(--accent)}
+.fp-real-note{margin:0 0 14px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.fp-slider{display:grid;grid-template-columns:minmax(0,1fr);width:fit-content;max-width:100%}
+.fp-slider-viewport{grid-area:1/1;width:auto;max-width:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:12px;background:#111;aspect-ratio:3/4;max-height:calc(100vh - var(--hh, 96px) - 200px)}
+.fp-slider-viewport::-webkit-scrollbar{display:none}
+.fp-slider-track{display:flex;margin:0;padding:0;list-style:none;height:100%}
+.fp-slider-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always}
+.fp-slider-slide picture,.fp-slider-slide img{display:block;width:100%;height:100%;object-fit:contain;background:#111;max-width:none}
+.fp-slider-btn{grid-area:1/1;position:relative;z-index:2;align-self:center;width:40px;height:40px;margin:0;padding:0;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(14,14,16,.78);color:#f4f1ea;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.fp-slider-btn:hover,.fp-slider-btn:focus-visible{background:rgba(14,14,16,.9);outline:2px solid var(--accent);outline-offset:2px}
+.fp-slider-prev{justify-self:start;margin-left:10px}
+.fp-slider-next{justify-self:end;margin-right:10px}
+.fp-slider-nav{grid-area:2/1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.fp-slider-dots{display:flex;flex-wrap:wrap;gap:7px}
+.fp-slider-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--line-2,#3a3a40);cursor:pointer}
+.fp-slider-dot.is-on{background:var(--accent);transform:scale(1.2)}
+.fp-slider-count{margin:0;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:700px){
+  .fp-slider-btn{width:36px;height:36px}
+  .fp-real-note{font-size:13px}
+}
+
