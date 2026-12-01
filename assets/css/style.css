@@ -1105,6 +1105,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .ni-chips .ni-dp{background:var(--head);color:var(--surface)}
 .ni-chips .ni-ex{border:1px solid var(--champ);color:var(--head)}
 .ni-disc{display:inline-block;font-size:12px;font-weight:700;color:var(--head);border:1px solid var(--champ);padding:0 7px;border-radius:999px;white-space:nowrap;margin-left:2px}
+@media(max-width:640px){.ni-disc{white-space:normal;max-width:100%;line-height:1.4;margin-top:3px}.ni-m{overflow-wrap:anywhere}}
 .ni-only{margin:16px 0 0;padding:14px 18px 8px;border:1px dashed var(--line-2);border-radius:var(--r)}
 .ni-only-t{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--head)}
 .ni-only-l{list-style:none;margin:0;padding:0}
