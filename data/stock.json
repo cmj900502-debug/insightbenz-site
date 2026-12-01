@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "source": "2026-11-30 차량 재고현황-메일.xlsx",
- "generated": "2026-12-01 12:40 KST",
+ "generated": "2026-12-01 15:47 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 56,
-  "combos": 267,
+  "combos": 266,
   "now_combos": 244,
-  "units": 3219,
+  "units": 3218,
   "now_units": 3109,
   "rows_in_file": 3835,
   "rows_used": 3202,
@@ -56,13 +56,13 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 84
+   "n": 82
   },
   {
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 60
+   "n": 61
   },
   {
    "key": "silver",
@@ -2554,61 +2554,50 @@
    "now_units": 29
   },
   {
-   "name": "GLC 220 d 4MATIC",
+   "name": "E 200 EXCLUSIVE",
    "my": "MY27",
    "classes": [
-    "GLC"
+    "E"
    ],
-   "tag": "GLC",
+   "tag": "E",
    "combos": [
     {
      "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "int": "아티코 가죽, 통카 브라운",
      "color": "white",
-     "now": 20,
-     "sched": [],
-     "total": 20
+     "now": 52,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 53
     },
     {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
+     "ext": "옵시디안 블랙",
+     "int": "아티코 가죽, 통카 브라운",
+     "color": "black",
+     "now": 7,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      },
+      {
+       "month": "2027-01",
+       "label": "27년 1월",
+       "n": 1
+      }
+     ],
+     "total": 9
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "int": "아티코 가죽, 블랙",
      "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "black",
      "now": 0,
      "sched": [
       {
@@ -2621,8 +2610,8 @@
     }
    ],
    "now_combos": 2,
-   "units": 24,
-   "now_units": 21
+   "units": 63,
+   "now_units": 59
   },
   {
    "name": "E 300 4MATIC AMG Line",
@@ -2666,6 +2655,49 @@
    "now_combos": 2,
    "units": 3,
    "now_units": 2
+  },
+  {
+   "name": "GLC 220 d 4MATIC",
+   "my": "MY27",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 20,
+     "sched": [],
+     "total": 20
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 2,
+   "units": 22,
+   "now_units": 21
   },
   {
    "name": "AMG GLC 43 4MATIC",
@@ -2726,52 +2758,6 @@
    "now_combos": 2,
    "units": 6,
    "now_units": 6
-  },
-  {
-   "name": "E 200 EXCLUSIVE",
-   "my": "MY27",
-   "classes": [
-    "E"
-   ],
-   "tag": "E",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽, 통카 브라운",
-     "color": "white",
-     "now": 52,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 53
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 가죽, 통카 브라운",
-     "color": "black",
-     "now": 7,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      },
-      {
-       "month": "2027-01",
-       "label": "27년 1월",
-       "n": 1
-      }
-     ],
-     "total": 9
-    }
-   ],
-   "now_combos": 2,
-   "units": 62,
-   "now_units": 59
   },
   {
    "name": "E 350 e 4MATIC EXCLUSIVE with EQ Hybrid Technology",
