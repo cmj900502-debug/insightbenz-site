@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "source": "2026-12-01 차량 재고현황 -메일.xlsx",
- "generated": "2026-12-01 19:14 KST",
+ "generated": "2026-12-01 21:56 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -2748,14 +2748,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 4
+       "n": 5
       }
      ],
-     "total": 4
+     "total": 5
     }
    ],
    "now_combos": 3,
-   "units": 26,
+   "units": 27,
    "now_units": 22
   },
   {
@@ -3342,14 +3342,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 6
+       "n": 5
       }
      ],
-     "total": 6
+     "total": 5
     }
    ],
    "now_combos": 1,
-   "units": 7,
+   "units": 6,
    "now_units": 1
   },
   {
