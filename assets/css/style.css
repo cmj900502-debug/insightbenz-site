@@ -1217,3 +1217,15 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 
 .of-to-focus{margin:12px 0 0;font-size:15px}
 .of-to-focus a{color:var(--champ)}
+
+/* 12월 할인 안내 이미지 (GLE → S클래스 → E 300) */
+.fp-list{display:flex;flex-direction:column;gap:32px;margin:24px 0 0;padding:0;max-width:800px}
+.fp-item{margin:0}
+.fp-item picture,.fp-item img{display:block;width:100%;height:auto;border-radius:12px;background:#111}
+.fp-item figcaption{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+#focus-guide,.fp-item{scroll-margin-top:calc(var(--hh, 96px) + 12px)}
+@media(max-width:700px){
+  .fp-list{gap:24px;margin-top:20px}
+  .fp-item figcaption{font-size:12.5px}
+  #focus-guide .rail-head{padding-right:72px}
+}
