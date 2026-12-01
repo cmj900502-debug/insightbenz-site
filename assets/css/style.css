@@ -953,6 +953,23 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .nc-gal-cr{font-size:12px;color:var(--muted);margin:10px 0 0}
 .nc-gal-cr a{color:inherit}
 @media (max-width:760px){.nc-gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+
+/* GLS 신차 카드 — 전면 실차 사진이 카드 비율(5/3, 3/2)에 잘리지 않도록 contain + #0e0e10 (홈 히어로·갤러리와 같은 레터박스) */
+.vx-vis.vis-contain,
+.ncard figure.vis-contain,
+.mcard figure.vis-contain{background:#0e0e10}
+.vx-vis.vis-contain picture,
+.ncard figure.vis-contain picture,
+.mcard figure.vis-contain picture{width:100%;height:100%}
+.vx-vis.vis-contain img,
+.ncard figure.vis-contain img,
+.mcard figure.vis-contain img{object-fit:contain;object-position:center center;background:#0e0e10}
+.ncard:hover figure.vis-contain img,
+.mcard:hover figure.vis-contain img{transform:none}
+.nc-gal.vis-contain img{object-fit:contain;object-position:center center;background:#0e0e10;height:auto}
+
+.vis.photo.vis-contain{background:#0e0e10}
+.vis.photo.vis-contain img{object-fit:contain;object-position:center center;background:#0e0e10}
 /* 이달의 신차 — home video row of 3 (electric line-up · V-Class · S-Class) + V/S sections on new-cars.html (2026-10-28) */
 .nv-sub0{margin-top:30px}
 .nv-grid.nv-3{grid-template-columns:repeat(3,minmax(0,320px));gap:32px}
