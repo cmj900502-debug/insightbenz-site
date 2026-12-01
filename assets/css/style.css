@@ -1223,8 +1223,8 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 
 /* 12월 할인 안내 이미지 (GLE → S클래스 → E 300) */
 .fp-list{display:flex;flex-direction:column;gap:32px;margin:24px 0 0;padding:0;max-width:800px}
-.fp-item{margin:0}
-.fp-item picture,.fp-item img{display:block;width:100%;height:auto;border-radius:12px;background:#111}
+.fp-item{margin:0;max-width:100%;overflow-x:clip}
+.fp-item > picture,.fp-item > picture img{display:block;width:100%;height:auto;border-radius:12px;background:#111}
 .fp-item figcaption{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
 #focus-guide,.fp-item{scroll-margin-top:calc(var(--hh, 96px) + 12px)}
 @media(max-width:700px){
@@ -1239,4 +1239,36 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(min-width:1100px){
   .fp-list{max-width:1080px;margin-left:auto;margin-right:auto}
   .fp-item figcaption{font-size:14px}
+}
+
+/* S클래스·E 300 안내 위 공식 사진 가로 슬라이더 (t551u). GLE 실차 슬라이더는 사용하지 않음.
+   데스크톱 ≥1100px에서는 .fp-list 1080px 정렬을 그대로 따른다. */
+.fp-hero{margin:0 0 16px;max-width:100%}
+.fp-hero-credit{margin:10px 0 0;font-size:13px;line-height:1.55;color:var(--muted)}
+.fp-hero-credit a{color:var(--text-2);text-decoration:underline}
+.fp-hero-credit a:hover{color:var(--head)}
+.fp-slider{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:100%}
+.fp-slider-viewport{grid-area:1/1;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:12px;background:#111;aspect-ratio:1024/683}
+.fp-slider-viewport::-webkit-scrollbar{display:none}
+.fp-slider-track{display:flex;margin:0;padding:0;list-style:none;height:100%}
+.fp-slider-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always}
+.fp-slider-slide img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;background:#111;border-radius:0}
+.fp-slider-btn{display:none;grid-area:1/1;position:relative;z-index:2;align-self:center;width:40px;height:40px;margin:0;padding:0;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(14,14,16,.82);color:#f4f1ea;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.fp-slider-btn:hover,.fp-slider-btn:focus-visible{background:rgba(14,14,16,.94);outline:2px solid var(--accent);outline-offset:2px}
+.fp-slider-prev{justify-self:start;margin-left:12px}
+.fp-slider-next{justify-self:end;margin-right:12px}
+.fp-slider-nav{grid-area:2/1;display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.fp-slider-cap{margin:0;flex:1 1 auto;font-size:13.5px;line-height:1.4;color:var(--text-2)}
+.fp-slider-dots{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.fp-slider-dot{width:22px;height:22px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;position:relative}
+.fp-slider-dot::after{content:"";position:absolute;top:7px;left:7px;width:8px;height:8px;border-radius:50%;background:#8a8884}
+.fp-slider-dot.is-on::after{background:var(--accent);transform:scale(1.25)}
+.fp-slider-dot:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.fp-slider-count{margin:0 0 0 auto;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:760px){
+  .fp-slider-btn{display:block}
+  .fp-hero-credit,.fp-slider-cap,.fp-slider-count{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .fp-slider-viewport{scroll-behavior:auto}
 }
