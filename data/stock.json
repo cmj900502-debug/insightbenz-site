@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "source": "2026-11-30 차량 재고현황-메일.xlsx",
- "generated": "2026-11-30 18:46 KST",
+ "generated": "2026-12-01 12:40 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 56,
-  "combos": 264,
+  "combos": 267,
   "now_combos": 244,
-  "units": 3216,
+  "units": 3219,
   "now_units": 3109,
   "rows_in_file": 3835,
   "rows_used": 3202,
@@ -56,13 +56,13 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 82
+   "n": 84
   },
   {
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 59
+   "n": 60
   },
   {
    "key": "silver",
@@ -2554,6 +2554,77 @@
    "now_units": 29
   },
   {
+   "name": "GLC 220 d 4MATIC",
+   "my": "MY27",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 20,
+     "sched": [],
+     "total": 20
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 2,
+   "units": 24,
+   "now_units": 21
+  },
+  {
    "name": "E 300 4MATIC AMG Line",
    "my": "MY26",
    "classes": [
@@ -2730,35 +2801,6 @@
    "now_combos": 2,
    "units": 38,
    "now_units": 38
-  },
-  {
-   "name": "GLC 220 d 4MATIC",
-   "my": "MY27",
-   "classes": [
-    "GLC"
-   ],
-   "tag": "GLC",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "white",
-     "now": 20,
-     "sched": [],
-     "total": 20
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    }
-   ],
-   "now_combos": 2,
-   "units": 21,
-   "now_units": 21
   },
   {
    "name": "GLE 450 4MATIC Coupé AMG Line",
