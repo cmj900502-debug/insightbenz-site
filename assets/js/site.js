@@ -15,11 +15,11 @@
   }
   function apply(){
     var p = kstParts(); if (!(p.m >= 1 && p.m <= 12)) return;
-    // 2026 11~12월 통합 프로모션(12.31까지): 두 달 모두 11~12월로 표기
+    // 2026년 12월: 메뉴·제목은 모두 '12월 할인' (포커스 페이지 포함)
     var offers, focus;
-    if (p.y === 2026 && (p.m === 11 || p.m === 12)) {
-      offers = '11~12월 할인';
-      focus = '11~12월 포커스 할인';
+    if (p.y === 2026 && p.m === 12) {
+      offers = '12월 할인';
+      focus = '12월 할인';
     } else {
       offers = p.m + '월 할인';
       focus = p.m + '월 포커스 할인';
