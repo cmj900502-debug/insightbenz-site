@@ -1147,12 +1147,14 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .glx-cmp-note{margin:12px 0 0}
 @media(max-width:640px){.glx-cta .btn{flex:1 1 100%}}
 
-/* ---------- 홈: 신형 GLE 출시 배너 (hero 바로 아래, build/gle_launch.py) ---------- */
+/* ---------- 홈: GLE 포커스 할인 배너 (hero 바로 아래, build/gle_launch.py). 출시 배너 원본은 preview/archive/gle-launch-home-banner/ ---------- */
 .glx-home-banner-wrap{padding:22px 0 6px}
 .glx-home-banner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 28px;align-items:center;min-height:200px;padding:10px 22px 10px 10px;border:2px solid var(--champ);border-radius:var(--r);background:var(--surface-2);box-sizing:border-box}
 .glx-hb-pic{display:block;width:160px;height:200px;border-radius:4px;overflow:hidden;background:#0b0b0d;text-decoration:none}
 .glx-hb-pic figure{margin:0;width:160px;height:200px;aspect-ratio:4/5}
 .glx-hb-pic img{display:block;width:160px;height:200px;object-fit:contain;object-position:center;background:#0b0b0d}
+.glx-hb-pic picture{display:block;width:100%;height:100%}
+.glx-hb-pic-tall img{object-fit:cover;object-position:center top}
 .glx-hb-body{min-width:0}
 .glx-hb-body .mc-k{margin:0 0 8px}
 .glx-hb-title{font-family:var(--serif);font-size:clamp(20px,2.1vw,26px);line-height:1.3;font-weight:700;color:var(--head);margin:0 0 8px}
