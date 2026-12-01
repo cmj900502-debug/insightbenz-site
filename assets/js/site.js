@@ -15,26 +15,46 @@
   }
   function apply(){
     var p = kstParts(); if (!(p.m >= 1 && p.m <= 12)) return;
-    // 2026년 12월: 메뉴·제목은 모두 '이달의 포커스 할인' (본문의 '12월 …' 기간·조건 문구는 data-month-label 밖이므로 그대로)
+    // 2026년 12월: focus.html(홈 옆) '이달의 포커스 할인', offers.html(신차 옆) '12월 할인표'.
+    // 본문의 '12월 …' 기간·조건 문구는 data-month-label 밖이므로 그대로.
     var offers, focus;
     if (p.y === 2026 && p.m === 12) {
-      offers = '이달의 포커스 할인';
+      offers = '12월 할인표';
       focus = '이달의 포커스 할인';
     } else {
       offers = p.m + '월 할인';
       focus = p.m + '월 포커스 할인';
     }
-    function sub(s){
+    function kindOf(el){
+      var n = el;
+      while (n && n !== document && n !== document.documentElement) {
+        if (n.tagName === 'A') {
+          var href = n.getAttribute('href') || '';
+          if (/focus\.html/.test(href)) return 'focus';
+          if (/offers\.html/.test(href)) return 'offers';
+          break;
+        }
+        n = n.parentNode;
+      }
+      var path = (location.pathname || '').split('/').pop();
+      if (path === 'focus.html') return 'focus';
+      if (path === 'offers.html') return 'offers';
+      return 'offers';
+    }
+    function sub(s, kind){
+      var label = (kind === 'focus') ? focus : offers;
       return String(s)
-        .replace(/이달의 포커스 할인/g, (p.y === 2026 && p.m === 12) ? focus : offers)
-        .replace(/\d{1,2}(?:~\d{1,2})?월 포커스 할인/g, focus)
-        .replace(/\d{1,2}(?:~\d{1,2})?월 할인/g, offers);
+        .replace(/이달의 포커스 할인/g, label)
+        .replace(/\d{1,2}(?:~\d{1,2})?월 포커스 할인/g, label)
+        .replace(/\d{1,2}(?:~\d{1,2})?월 할인표/g, label)
+        .replace(/\d{1,2}(?:~\d{1,2})?월 할인(?!표)/g, label);
     }
     Array.prototype.forEach.call(document.querySelectorAll('[data-month-label]'), function(el){
+      var kind = kindOf(el);
       var at = el.getAttribute('data-month-label');
-      if (at) { var v = el.getAttribute(at); if (v != null) el.setAttribute(at, sub(v)); }
-      else if (el.tagName === 'TITLE') document.title = sub(document.title);
-      else if (!el.children.length) el.textContent = sub(el.textContent);
+      if (at) { var v = el.getAttribute(at); if (v != null) el.setAttribute(at, sub(v, kind)); }
+      else if (el.tagName === 'TITLE') document.title = sub(document.title, kind);
+      else if (!el.children.length) el.textContent = sub(el.textContent, kind);
     });
   }
   apply();
