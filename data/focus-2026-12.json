@@ -9,10 +9,10 @@
   "disclaimer": "할인율은 조건 충족 시 적용되며, 최종 금액은 재고·결제 방식에 따라 달라집니다. 정확한 견적은 차민재 팀장에게 문의해 주세요.",
   "highlights": [
     {
-      "kicker": "SUV Coupé · MY27",
-      "title": "MY27 GLC 300 4MATIC Coupé",
-      "big": "7%",
-      "sub": "현금 할인 · 11월 상향 (5% → 7%) · 메르세데스-벤츠 금융 이용 시 +1%",
+      "kicker": "SUV · Coupé · MY27",
+      "title": "MY27 GLC 300 4MATIC (SUV · 쿠페)",
+      "big": "11%",
+      "sub": "현금 할인 · 12월 상향 (7% → 11%) · 전체 재고 · 메르세데스-벤츠 금융 이용 시 +1%",
       "href": "cars/glc-coupe.html"
     },
     {
@@ -25,8 +25,8 @@
     {
       "kicker": "Mercedes-AMG",
       "title": "AMG 무이자 할부",
-      "big": "24/36개월 무이자",
-      "sub": "E 53 · S 63 · GLE 53 · GLS 63 · G 63 — 메르세데스-벤츠 금융 할부 · 24개월 선수금 45% / 36개월 선수금 60% (GLB 35 는 24개월)",
+      "big": "24/36/48개월 무이자",
+      "sub": "E 53 · S 63 · GLE 53 · GLS 63 · G 63 · GLB 35 — 메르세데스-벤츠 금융 할부 · 24개월 선수금 45% / 36개월 선수금 60% (GLB 35 는 24개월 선수금 최대 65%) · 48개월 선수금은 상담 시 확인",
       "href": "#amg-maybach"
     },
     {
@@ -54,24 +54,64 @@
   ],
   "raised": [
     {
-      "model": "GLC 300 4MATIC Coupé Avantgarde",
+      "model": "GLC 300 4MATIC Avantgarde",
       "my": "MY27",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "loyalty": "재구매 +1% / 타 브랜드 +1%",
-      "suits": "2027년식 GLC 쿠페를 찾으시는 분 — 10월 5%에서 7%로 상향",
+      "suits": "2027년식 GLC SUV — 12월 현금 11%로 상향 (기존 7%)",
+      "slug": "glc",
+      "q": "GLC 300"
+    },
+    {
+      "model": "GLC 300 4MATIC AMG Line",
+      "my": "MY27",
+      "cash": "11%",
+      "fin": "+1%",
+      "loyalty": "재구매 +1% / 타 브랜드 +1%",
+      "suits": "AMG Line 디자인의 2027년식 GLC SUV — 12월 현금 11%로 상향 (기존 7%)",
+      "slug": "glc",
+      "q": "GLC 300"
+    },
+    {
+      "model": "GLC 300 4MATIC Coupé Avantgarde",
+      "my": "MY27",
+      "cash": "11%",
+      "fin": "+1%",
+      "loyalty": "재구매 +1% / 타 브랜드 +1%",
+      "suits": "2027년식 GLC 쿠페를 찾으시는 분 — 12월 현금 11%로 상향 (기존 7%)",
       "slug": "glc-coupe",
       "q": "GLC 300"
     },
     {
       "model": "GLC 300 4MATIC Coupé AMG Line",
       "my": "MY27",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "loyalty": "재구매 +1% / 타 브랜드 +1%",
-      "suits": "AMG Line 디자인의 2027년식 GLC 쿠페 — 10월 5%에서 7%로 상향",
+      "suits": "AMG Line 디자인의 2027년식 GLC 쿠페 — 12월 현금 11%로 상향 (기존 7%)",
       "slug": "glc-coupe",
       "q": "GLC 300"
+    },
+    {
+      "model": "E 300 4MATIC Exclusive",
+      "my": "MY27",
+      "cash": "10%",
+      "fin": "+4%",
+      "loyalty": "재구매 +1%",
+      "suits": "2027년식 E 300 Exclusive — 12월 현금 10%로 상향 (기존 8%)",
+      "slug": "e-class",
+      "q": "E 300"
+    },
+    {
+      "model": "E 300 4MATIC AMG Line",
+      "my": "MY27",
+      "cash": "10%",
+      "fin": "+4%",
+      "loyalty": "재구매 +1%",
+      "suits": "2027년식 E 300 AMG Line — 12월 현금 10%로 상향 (기존 8%)",
+      "slug": "e-class",
+      "q": "E 300"
     }
   ],
   "cases": [
@@ -87,7 +127,7 @@
         "장기렌트·리스·중고로 타신 경우도 인정 (단기렌터카 제외)",
         "MY27 S-Class 는 E클래스 이상 보유 시 ‘재구매+’ — 보유 횟수에 따라 보증연장 추가 (아래 추가 혜택 참고)",
         "MY27 S-Class (마이바흐 포함)를 기존 S-Class 재구매하시면 11/20~12/31 전체 차량 주유 바우처 50만원과 재구매 특별 저금리(할부 · 안심보장할부 · 리스 · 장기렌트)가 있습니다",
-        "같은 재구매를 위탁·전시차량으로 하시면 취득세 지원 현금할인 +4%와 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가)가 추가됩니다"
+        "같은 재구매를 하시면 전체 재고에 취득세 지원 현금할인 +4%와 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가)가 적용됩니다"
       ]
     },
     {
@@ -99,7 +139,7 @@
         "BMW(MINI 제외) · Audi · Genesis · Volvo · Porsche · Land Rover · Lexus 보유 고객",
         "대상 차종: GLC · GLE (SUV · 쿠페) +1%",
         "마이바흐 S 680 · GLS 600 · EQS 680 SUV 는 +7% (롤스로이스 · 벤틀리 보유도 인정)",
-        "MY27 S-Class (마이바흐 포함) 는 보증연장 +1년 / +3만 km · 위탁·전시차량 한정 현금할인 +2% 추가",
+        "MY27 S-Class (마이바흐 포함) 는 전체 재고에 현금할인 +2% 추가 · 보증연장 +1년 / +3만 km",
         "새 차 구매 달 1일 기준 보유 중이어야 합니다"
       ]
     },
@@ -113,17 +153,17 @@
         "메르세데스-벤츠 인증중고차로 매각 · 같은 딜러사에서 매입·출고",
         "차량 연식 6년 미만 그리고 주행거리 15만 km 미만",
         "3개월 이상 보유한 차량",
-        "MY27 S-Class (마이바흐 포함) 기존 S-Class 재구매 · 위탁·전시차량 한정 시 특별 인증중고차 매각 추가 할인 +3% (기존 +1%와 중복 불가)"
+        "MY27 S-Class (마이바흐 포함) 기존 S-Class 재구매 시 특별 인증중고차 매각 추가 할인 +3% (기존 +1%와 중복 불가, 전체 재고 적용)"
       ]
     }
   ],
   "case_note": "메르세데스-벤츠 재구매 할인(재구매+ 포함)과 타 브랜드 보유 할인은 둘 중 하나만 받을 수 있습니다. 인증중고차 매각 추가 할인은 재구매 할인을 받는 경우에만 함께 적용됩니다. 명의(가족·법인 등) 조건은 상담 시 확인해 드립니다.",
   "finance": [
     {
-      "model": "C 200 Avantgarde / AMG Line",
+      "model": "C 200 Avantgarde / AMG Line / Final Edition",
       "cash": "10%",
-      "fin": "+4%",
-      "monthly": "24개월"
+      "fin": "+5%",
+      "monthly": "—"
     },
     {
       "model": "MY26 E 200 Exclusive (26년식)",
@@ -157,7 +197,7 @@
     },
     {
       "model": "MY27 E 300 4MATIC (Exclusive · AMG Line)",
-      "cash": "8%",
+      "cash": "10%",
       "fin": "+4%",
       "monthly": "24개월"
     },
@@ -170,8 +210,8 @@
     {
       "model": "GLB 250 4MATIC",
       "cash": "13%",
-      "fin": "+4%",
-      "monthly": "24개월"
+      "fin": "+5%",
+      "monthly": "—"
     },
     {
       "model": "GLA 250 4MATIC",
@@ -193,27 +233,27 @@
     },
     {
       "model": "MY27 GLC 300 4MATIC (SUV)",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "monthly": "—"
     },
     {
       "model": "MY27 GLC 300 4MATIC Coupé",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
-      "monthly": "24/36개월"
+      "monthly": "24개월"
     },
     {
       "model": "GLE 350 4MATIC",
       "cash": "10%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "24개월"
     },
     {
       "model": "GLE 450 4MATIC · AMG Line (SUV)",
       "cash": "12%",
-      "fin": "+4%",
-      "monthly": "24개월"
+      "fin": "+5%",
+      "monthly": "—"
     },
     {
       "model": "GLE 450 4MATIC Coupé · AMG Line Coupé",
@@ -225,36 +265,36 @@
       "model": "GLE 450 d 4MATIC Coupé",
       "cash": "12%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "24개월"
     },
     {
       "model": "GLS 450 4MATIC AMG Line / GLS 580 4MATIC",
       "cash": "8% / 9%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "24개월"
     },
     {
       "model": "Mercedes-Maybach GLS 600",
       "cash": "5%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "24개월"
     },
     {
       "model": "EQE 350+ · EQE 350+ SUV · EQE 500 4MATIC",
       "cash": "10%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "—"
     },
     {
       "model": "EQS 450 4MATIC SUV · EQS 580 4MATIC SUV",
       "cash": "10%",
       "fin": "—",
-      "monthly": "24/36개월"
+      "monthly": "—"
     }
   ],
   "finance_notes": [
     "‘메르세데스-벤츠 금융 이용 시 추가 할인’은 메르세데스-벤츠 파이낸셜의 할부·금융리스·운용리스·장기렌트 상품을 이용할 때 모델별로 적용됩니다. MY27 GLC 300 4MATIC 은 +1% 입니다.",
-    "‘무이자 할부’는 메르세데스-벤츠 금융 할부 상품 이용 시 표시된 기간(24개월 또는 24·36개월)에 적용됩니다. 무이자 할부의 모델별 선수금 조건은 ‘무이자 할부’ 표를 참고해 주세요 (그 외 선수금은 저금리 적용).",
+    "‘무이자 할부’는 메르세데스-벤츠 금융 할부 상품 이용 시 표시된 기간(24개월, 24·36개월 또는 24·36·48개월)에 적용됩니다. 무이자 할부의 모델별 선수금 조건은 ‘무이자 할부’ 표를 참고해 주세요 (그 외 선수금은 저금리 적용). 48개월 선수금 조건은 상담 시 확인해 주세요.",
     "EQA · EQB 는 10월의 현금 10% · 금융 추가 4% · 금융 공동 프로그램이 11월에 종료되었습니다.",
     "일반 할부: 신차 교환 보상 3년 · 안심보장할부 · 운용리스: 신차 교환 + 타이어 교환 3년 — 금리와 다른 기간·선수금 조건은 개별 견적으로 안내합니다."
   ],
@@ -282,7 +322,7 @@
     {
       "group": "C-Class",
       "models": "MY26 C 200",
-      "extra": "+4%"
+      "extra": "+5%"
     },
     {
       "group": "SUV",
@@ -291,8 +331,13 @@
     },
     {
       "group": "SUV",
-      "models": "MY26 GLE 450 4MATIC (쿠페 포함)",
+      "models": "MY26 GLE 450 4MATIC 쿠페 (AMG Line 포함)",
       "extra": "+4%"
+    },
+    {
+      "group": "SUV",
+      "models": "MY26 GLE 450 4MATIC (SUV · AMG Line)",
+      "extra": "+5%"
     },
     {
       "group": "SUV",
@@ -301,8 +346,13 @@
     },
     {
       "group": "Compact",
-      "models": "MY26 GLA 250 · GLB 250 / MY27 GLA 250",
+      "models": "MY26 GLA 250 / MY27 GLA 250",
       "extra": "+4%"
+    },
+    {
+      "group": "Compact",
+      "models": "MY26 GLB 250 4MATIC",
+      "extra": "+5%"
     },
     {
       "group": "AMG",
@@ -320,58 +370,58 @@
       "extra": "+2%"
     },
     {
-      "group": "전기차",
-      "models": "전기차(EQ) 전 모델",
-      "extra": "충전 바우처 100만원"
+      "group": "V-Class",
+      "models": "MY27 V 300 d 4MATIC EXCLUSIVE",
+      "extra": "+2%"
     }
   ],
   "rent_notes": [
     "개인·개인사업자·법인 모두 이용할 수 있습니다.",
-    "장기렌트 추가 할인은 렌트 상품으로 받는 ‘메르세데스-벤츠 금융 이용 시 추가 할인’이라 두 번 중복되지 않습니다.",
+    "장기렌트 추가 할인은 렌트 상품으로 받는 ‘메르세데스-벤츠 금융 이용 시 추가 할인’이라 두 번 중복되지 않습니다. 장기렌트 추가 할인은 2026년 12월 1일 ~ 12월 31일 기준입니다.",
     "최근 5년 안에 메르세데스-벤츠 렌트·리스를 이용하신 고객은 월 대여료 할인이 있을 수 있습니다 — 상담 시 확인",
-    "KB·하나캐피탈 특별 고잔가 운용리스(11월 1일 ~ 12월 31일)는 일반 현금 할인 및 메르세데스-벤츠 금융 할인·무이자와 중복되지 않습니다. 대상 모델과 할인율은 아래 추가 혜택을 참고해 주세요."
+    "KB·하나캐피탈 특별 고잔가 운용리스(12월 1일 ~ 12월 31일)는 일반 현금 할인 및 메르세데스-벤츠 금융 할인·무이자와 중복되지 않습니다. 대상 모델과 할인율은 아래 추가 혜택을 참고해 주세요."
   ],
   "amg": [
     {
       "model": "Mercedes-AMG GLB 35 4MATIC",
       "cells": [
         "9%",
-        "24개월"
+        "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG E 53 4MATIC+",
       "cells": [
         "10%",
-        "24/36개월"
+        "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG GLE 53 4MATIC+ SUV · 쿠페",
       "cells": [
         "8% / 5%",
-        "24/36개월"
+        "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG GLS 63 4MATIC+",
       "cells": [
         "1%",
-        "24/36개월"
+        "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG S 63 E PERFORMANCE",
       "cells": [
         "10%",
-        "24/36개월"
+        "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG G 63 (MANUFAKTUR 포함)",
       "cells": [
         "상담 문의",
-        "24/36개월"
+        "24/36/48개월"
       ]
     }
   ],
@@ -404,7 +454,8 @@
         "2차 재구매 (3번째): 위 혜택 + 보증연장 +1년 / +3만 km",
         "3차 이상 (4번째부터): 위 혜택 + 보증연장 +2년 / +7만 km · 메르세데스-벤츠 운용리스 이용 시 바디케어 · 타이어 교환 · 신차 교환 서비스",
         "기존 S-Class (마이바흐 포함) 보유 고객이 MY27 S-Class (마이바흐 포함) 를 재구매하시면, 11월 20일 ~ 12월 31일 전체 차량에 주유 바우처 50만원을 드립니다.",
-        "같은 조건의 재구매 특별 저금리(11월 20일 ~ 12월 31일): 할부 · 안심보장할부 · 리스 · 장기렌트"
+        "같은 조건의 재구매 특별 저금리(11월 20일 ~ 12월 31일): 할부 · 안심보장할부 · 리스 · 장기렌트",
+        "기존 S-Class (마이바흐 포함) 보유 고객이 MY27 S-Class (마이바흐 포함) 를 재구매하시면, 전체 재고에 취득세 지원 현금할인 +4%와 특별 인증중고차 매각 추가 할인 +3%(기존 +1%와 중복 불가)가 적용됩니다."
       ],
       "note": "타 브랜드 보유 할인과 중복되지 않습니다 · 최근 3개월 이내 보유 이력 필요 · 대상 차종과 보유 이력은 상담 시 확인"
     },
@@ -413,18 +464,6 @@
       "body": "MY27 S-Class (마이바흐 포함) 재구매 고객이 11월 1일 ~ 12월 31일에 메르세데스-벤츠 재구매 특별 운용리스 또는 장기렌트를 실행하시면 여행상품권 100만원을 드립니다.",
       "list": [],
       "note": "메르세데스-벤츠 금융 재구매 고객 또는 메르세데스-벤츠 재구매 할인 조건을 충족하는 고객 · 지급 전 해지·취소 시 제외"
-    },
-    {
-      "id": "consignment",
-      "title": "위탁·전시차량 한정 추가할인",
-      "body": "위탁차량·전시차량에 한해 아래 추가 할인이 적용됩니다. 일반 재고 차량의 현금 할인율은 모델별 할인표와 같습니다.",
-      "list": [
-        "MY27 E 300 4MATIC Exclusive · AMG Line: 일반 현금 8%, 위탁·전시차량 한정 현금 10%(+2% 추가)",
-        "MY27 GLC 300 4MATIC (SUV · 쿠페 전 트림): 일반 현금 7%, 위탁·전시차량 한정 현금 11%(+4% 추가)",
-        "MY27 S-Class (마이바흐 포함) 기존 S-Class 보유 고객 재구매 시: 취득세 지원 현금할인 +4% 및 특별 인증중고차 매각 추가 할인 +3%(기존 +1%와 중복 불가)",
-        "MY27 S-Class (마이바흐 포함) 타 브랜드 보유 고객: 현금할인 +2% 추가 (기본 보증 연장 +1년 / +3만 km)"
-      ],
-      "note": "위탁·전시차량 여부와 최종 적용 조건은 상담 시 확인해 주세요. 재구매 할인과 타 브랜드 보유 할인은 중복되지 않습니다."
     },
     {
       "id": "glc-electric-priority",
@@ -438,15 +477,15 @@
     {
       "id": "kb-hana-lease",
       "title": "KB·하나캐피탈 특별 고잔가 운용리스",
-      "body": "11월 1일 ~ 12월 31일 KB·하나캐피탈 특별 고잔가 운용리스 이용 시 아래 할인이 적용됩니다. 일반 현금 할인 및 메르세데스-벤츠 금융 할인·무이자와는 중복되지 않습니다.",
+      "body": "12월 1일 ~ 12월 31일 KB·하나캐피탈 특별 고잔가 운용리스 이용 시에만 아래 할인이 적용됩니다. 일반 현금 할인 및 메르세데스-벤츠 금융 할인·무이자·자사 추가 할인과는 중복되지 않습니다.",
       "list": [
-        "5%: MY26 E 200 Exclusive",
-        "4%: MY26 E 200 AMG Line, GLE 450 4MATIC(SUV · AMG Line), GLE 450 4MATIC 쿠페(AMG Line 포함), GLB 250 4MATIC, Mercedes-AMG GLB 35 4MATIC, Mercedes-AMG GLE 53 4MATIC+(SUV · 쿠페)",
-        "3%: MY26 Mercedes-AMG E 53 4MATIC+, Mercedes-AMG S 63 E PERFORMANCE, GLE 350 4MATIC, GLE 450 d 4MATIC 쿠페, GLS 450 4MATIC AMG Line, GLS 580 4MATIC, Mercedes-Maybach GLS 600",
-        "1%: MY26 Mercedes-AMG GLS 63 4MATIC+",
-        "MY27 위탁·전시차량 한정: E 300 4MATIC Exclusive · AMG Line 5%, GLC 300 4MATIC (SUV · 쿠페 전 트림) 3%"
+        "5%: MY26 E 200 Exclusive, GLE 450 4MATIC(SUV · AMG Line)",
+        "4%: MY26 E 200 AMG Line, GLE 450 4MATIC 쿠페(AMG Line 포함), Mercedes-AMG GLB 35 4MATIC, Mercedes-AMG GLE 53 4MATIC+(SUV · 쿠페), MY27 E 300 4MATIC Exclusive · AMG Line (전체 재고)",
+        "3%: MY26 Mercedes-AMG E 53 4MATIC+, Mercedes-AMG S 63 E PERFORMANCE, MY27 GLC 300 4MATIC (SUV · 쿠페 전 트림, 전체 재고)",
+        "2%: MY26 GLB 250 4MATIC, GLE 350 4MATIC, GLE 450 d 4MATIC 쿠페, GLS 450 4MATIC AMG Line, GLS 580 4MATIC, Mercedes-Maybach GLS 600",
+        "1%: MY26 Mercedes-AMG GLS 63 4MATIC+"
       ],
-      "note": "대상 여부와 한도는 상담 시 확인해 주세요. MY27 E 300 4MATIC · GLC 300 4MATIC 은 위탁·전시차량 한정입니다."
+      "note": "대상 여부와 한도는 상담 시 확인해 주세요. MY27 E 200 은 고잔가 대상이 아닙니다. MY27 E 300 4MATIC · GLC 300 4MATIC 은 전체 재고에 적용됩니다."
     },
     {
       "title": "Mercedes-Maybach 구매 고객 초청",
@@ -527,14 +566,14 @@
       "cls": "Compact",
       "model": "GLB 250 4MATIC",
       "cash": "13%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
       "raised": false,
       "note": "",
       "slug": "glb",
-      "nif": "24개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -548,7 +587,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-glb",
-      "nif": "24개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -594,35 +633,35 @@
       "cls": "C",
       "model": "C 200 Avantgarde",
       "cash": "10%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
       "raised": false,
       "note": "",
       "slug": "c-class",
-      "nif": "24개월"
+      "nif": null
     },
     {
       "my": "MY26",
       "cls": "C",
       "model": "C 200 AMG Line",
       "cash": "10%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
       "raised": false,
       "note": "",
       "slug": "c-class",
-      "nif": "24개월"
+      "nif": null
     },
     {
       "my": "MY26",
       "cls": "C",
       "model": "C 200 Final Edition",
       "cash": "10%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
@@ -789,7 +828,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-e-class",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY27",
@@ -823,29 +862,31 @@
       "my": "MY27",
       "cls": "E",
       "model": "E 300 4MATIC Exclusive",
-      "cash": "8%",
+      "cash": "10%",
       "fin": "+4%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
-      "raised": false,
-      "note": "11/20~12/31 24개월 최대 선수금 무이자 할부 신설 (선수금 조건 상담 시 확인) · 위탁·전시차량 한정 현금 10%(+2%)",
+      "raised": true,
+      "note": "11/20~12/31 24개월 최대 선수금 무이자 할부 (선수금 조건 상담 시 확인) · 12월 상향 8% → 10% (전체 재고)",
       "slug": "e-class",
-      "nif": "24개월"
+      "nif": "24개월",
+      "raised_mo": 12
     },
     {
       "my": "MY27",
       "cls": "E",
       "model": "E 300 4MATIC AMG Line",
-      "cash": "8%",
+      "cash": "10%",
       "fin": "+4%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "—",
-      "raised": false,
-      "note": "11/20~12/31 24개월 최대 선수금 무이자 할부 신설 (선수금 조건 상담 시 확인) · 위탁·전시차량 한정 현금 10%(+2%)",
+      "raised": true,
+      "note": "11/20~12/31 24개월 최대 선수금 무이자 할부 (선수금 조건 상담 시 확인) · 12월 상향 8% → 10% (전체 재고)",
       "slug": "e-class",
-      "nif": "24개월"
+      "nif": "24개월",
+      "raised_mo": 12
     },
     {
       "my": "MY27",
@@ -950,7 +991,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-s-class",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -986,9 +1027,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -999,9 +1040,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -1012,9 +1053,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -1025,9 +1066,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -1038,9 +1079,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -1051,9 +1092,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "s-class"
     },
     {
@@ -1064,9 +1105,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "mercedes-maybach-s-class"
     },
     {
@@ -1077,9 +1118,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "mercedes-maybach-s-class"
     },
     {
@@ -1090,9 +1131,9 @@
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
-      "conquest": "보증연장 +1년",
+      "conquest": "현금 +2% · 보증연장 +1년",
       "raised": false,
-      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 위탁·전시차량 한정: 취득세 지원 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 +2%",
+      "note": "재구매+ 대상 (보유 이력에 따라 보증연장 추가) · 기존 S-Class 재구매 시 주유 바우처 50만원 · 특별 저금리(11/20~12/31) · 전체 재고: 취득세 지원 현금할인 +4% · 특별 인증중고차 매각 +3%(기존 +1%와 중복 불가) · 타 브랜드 보유 시 현금 +2% 및 보증연장 +1년 / +3만 km",
       "slug": "mercedes-maybach-s-class"
     },
     {
@@ -1558,55 +1599,59 @@
       "my": "MY27",
       "cls": "GLC",
       "model": "GLC 300 4MATIC Avantgarde",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
-      "raised": false,
-      "note": "위탁·전시차량 한정 현금 11%(+4%) · 11/20~12/31 GLC 일렉트릭 우선 배정",
-      "slug": "glc"
+      "raised": true,
+      "note": "12월 상향 7% → 11% · 11/20~12/31 GLC 일렉트릭 우선 배정",
+      "slug": "glc",
+      "raised_mo": 12
     },
     {
       "my": "MY27",
       "cls": "GLC",
       "model": "GLC 300 4MATIC AMG Line",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
-      "raised": false,
-      "note": "위탁·전시차량 한정 현금 11%(+4%) · 11/20~12/31 GLC 일렉트릭 우선 배정",
-      "slug": "glc"
+      "raised": true,
+      "note": "12월 상향 7% → 11% · 11/20~12/31 GLC 일렉트릭 우선 배정",
+      "slug": "glc",
+      "raised_mo": 12
     },
     {
       "my": "MY27",
       "cls": "GLC",
       "model": "GLC 300 4MATIC Coupé Avantgarde",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
       "raised": true,
-      "note": "10월 5% → 11월 7% · 위탁·전시차량 한정 현금 11%(+4%) · 11/20~12/31 GLC 일렉트릭 우선 배정",
+      "note": "12월 상향 7% → 11% · 11/20~12/31 GLC 일렉트릭 우선 배정",
       "slug": "glc-coupe",
-      "nif": "24·36개월"
+      "nif": "24개월",
+      "raised_mo": 12
     },
     {
       "my": "MY27",
       "cls": "GLC",
       "model": "GLC 300 4MATIC Coupé AMG Line",
-      "cash": "7%",
+      "cash": "11%",
       "fin": "+1%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
       "raised": true,
-      "note": "10월 5% → 11월 7% · 위탁·전시차량 한정 현금 11%(+4%) · 11/20~12/31 GLC 일렉트릭 우선 배정",
+      "note": "12월 상향 7% → 11% · 11/20~12/31 GLC 일렉트릭 우선 배정",
       "slug": "glc-coupe",
-      "nif": "24·36개월"
+      "nif": "24개월",
+      "raised_mo": 12
     },
     {
       "my": "MY26",
@@ -1620,7 +1665,7 @@
       "raised": false,
       "note": "",
       "slug": "gle",
-      "nif": "24·36개월"
+      "nif": "24개월"
     },
     {
       "my": "MY26",
@@ -1640,28 +1685,28 @@
       "cls": "GLE",
       "model": "GLE 450 4MATIC",
       "cash": "12%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
       "raised": false,
       "note": "",
       "slug": "gle",
-      "nif": "24개월"
+      "nif": null
     },
     {
       "my": "MY26",
       "cls": "GLE",
       "model": "GLE 450 4MATIC AMG Line",
       "cash": "12%",
-      "fin": "+4%",
+      "fin": "+5%",
       "retention": "+1%",
       "tradein": "+1%",
       "conquest": "+1%",
       "raised": false,
       "note": "",
       "slug": "gle",
-      "nif": "24개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -1675,7 +1720,7 @@
       "raised": false,
       "note": "",
       "slug": "gle-coupe",
-      "nif": "24·36개월"
+      "nif": "24개월"
     },
     {
       "my": "MY26",
@@ -1717,7 +1762,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-gle",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -1731,7 +1776,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-gle-coupe",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY27",
@@ -1771,7 +1816,7 @@
       "raised": false,
       "note": "",
       "slug": "gls",
-      "nif": "24·36개월"
+      "nif": "24개월"
     },
     {
       "my": "MY26",
@@ -1798,7 +1843,7 @@
       "raised": false,
       "note": "",
       "slug": "gls",
-      "nif": "24·36개월"
+      "nif": "24개월"
     },
     {
       "my": "MY26",
@@ -1812,7 +1857,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-amg-gls",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -1826,7 +1871,7 @@
       "raised": false,
       "note": "",
       "slug": "mercedes-maybach-gls",
-      "nif": "24·36개월"
+      "nif": "24개월"
     },
     {
       "my": "MY26",
@@ -1879,7 +1924,7 @@
       "raised": false,
       "note": "",
       "slug": "g-class",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -1945,7 +1990,7 @@
       "raised": false,
       "note": "11월 신규",
       "slug": "g-class",
-      "nif": "24·36개월"
+      "nif": "24·36·48개월"
     },
     {
       "my": "MY26",
@@ -2011,7 +2056,7 @@
       "raised": false,
       "note": "",
       "slug": "eqe-suv",
-      "nif": "24·36개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -2025,7 +2070,7 @@
       "raised": false,
       "note": "",
       "slug": "eqe",
-      "nif": "24·36개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -2039,7 +2084,7 @@
       "raised": false,
       "note": "",
       "slug": "eqe",
-      "nif": "24·36개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -2053,7 +2098,7 @@
       "raised": false,
       "note": "",
       "slug": "eqs-suv",
-      "nif": "24·36개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -2067,7 +2112,7 @@
       "raised": false,
       "note": "",
       "slug": "eqs-suv",
-      "nif": "24·36개월"
+      "nif": null
     },
     {
       "my": "MY26",
@@ -2219,13 +2264,14 @@
       "cls": "V",
       "model": "V 300 d 4MATIC EXCLUSIVE",
       "cash": "—",
-      "fin": "—",
-      "retention": "—",
+      "fin": "장기렌트 +2%",
+      "retention": "+1%",
       "tradein": "—",
-      "conquest": "—",
+      "conquest": "+2%",
       "raised": false,
-      "note": "사전계약 보증 연장 선착순 50대",
-      "href": "cars/v-class.html"
+      "note": "기본 현금 할인 없음 · 트레이드인 없음 · 자사 장기렌트 시 +2%(12/1~12/31) · 타 브랜드 보유 시 +2%(사전계약 +3%) · 사전계약 보증 연장 선착순 50대",
+      "href": "cars/v-class.html",
+      "nif": null
     }
   ],
   "promo_e200": {
@@ -2251,7 +2297,7 @@
     "caveat": "메르세데스-벤츠 금융 이용 시 24개월 무이자 할부 대상 (선수금 조건은 상담 시 확인)",
     "slug": "e-class"
   },
-  "raised_lead": "MY27 신규 연식 · 현금 할인율 기준 (그 외 차종의 현금 할인은 10월과 같거나 종료)",
+  "raised_lead": "MY27 12월 현금 할인 상향 · 전체 재고 기준",
   "finance_head": {
     "lead": "메르세데스-벤츠 금융 이용 시 추가 할인 + 무이자 할부",
     "col_model": "모델",
@@ -2265,7 +2311,7 @@
       "현금 할인",
       "무이자 할부"
     ],
-    "note": "무이자 할부: 24개월 선수금 45% · 36개월 선수금 60% 시 (GLB 35 는 24개월 · 선수금 최대 65% 시) · 정확한 조건은 견적 시 확인"
+    "note": "무이자 할부: 24개월 선수금 45% · 36개월 선수금 60% 시, 48개월 선수금은 상담 시 확인 (GLB 35 는 24개월 · 선수금 최대 65% 시, 36·48개월 선수금은 상담 시 확인) · 정확한 조건은 견적 시 확인"
   },
   "offers": {
     "rows": [
@@ -2273,28 +2319,28 @@
         "section": "GLC",
         "name": "GLC 300 4MATIC AVANTGARDE",
         "sub": "MY27",
-        "base": 7,
+        "base": 11,
         "fin": 1
       },
       {
         "section": "GLC",
         "name": "GLC 300 4MATIC AMG Line",
         "sub": "MY27",
-        "base": 7,
+        "base": 11,
         "fin": 1
       },
       {
         "section": "GLC",
         "name": "GLC 300 4MATIC Coupé AVANTGARDE",
         "sub": "MY27",
-        "base": 7,
+        "base": 11,
         "fin": 1
       },
       {
         "section": "GLC",
         "name": "GLC 300 4MATIC Coupé AMG Line",
         "sub": "MY27",
-        "base": 7,
+        "base": 11,
         "fin": 1
       },
       {
@@ -2352,6 +2398,62 @@
         "sub": "MY26",
         "base": null,
         "fin": null
+      },
+      {
+        "section": "E클래스",
+        "name": "E 300 4MATIC EXCLUSIVE",
+        "sub": "MY27",
+        "base": 10,
+        "fin": 4
+      },
+      {
+        "section": "E클래스",
+        "name": "E 300 4MATIC AMG Line",
+        "sub": "MY27",
+        "base": 10,
+        "fin": 4
+      },
+      {
+        "section": "C클래스",
+        "name": "C 200 AVANTGARDE",
+        "sub": "MY26",
+        "base": 10,
+        "fin": 5
+      },
+      {
+        "section": "C클래스",
+        "name": "C 200 AMG Line",
+        "sub": "MY26",
+        "base": 10,
+        "fin": 5
+      },
+      {
+        "section": "C클래스",
+        "name": "C 200 Final Edition",
+        "sub": "MY26",
+        "base": 10,
+        "fin": 5
+      },
+      {
+        "section": "GLA · GLB",
+        "name": "GLB 250 4MATIC",
+        "sub": "MY26",
+        "base": 13,
+        "fin": 5
+      },
+      {
+        "section": "GLE",
+        "name": "GLE 450 4MATIC",
+        "sub": "MY26",
+        "base": 12,
+        "fin": 5
+      },
+      {
+        "section": "GLE",
+        "name": "GLE 450 4MATIC AMG Line",
+        "sub": "MY26",
+        "base": 12,
+        "fin": 5
       }
     ],
     "notes_sub": [
@@ -2362,8 +2464,13 @@
       ],
       [
         "GLC",
-        "MY27 GLC 300 쿠페 AVANTGARDE · AMG Line 신규 5% 지원",
-        "MY27 GLC 300 쿠페 AVANTGARDE · AMG Line 7% 지원(11월 상향, 10월 5%) · MY27 GLC 300 은 메르세데스-벤츠 금융 이용 시 1% 추가"
+        "MY27 GLC 300 AVANTGARDE · AMG Line 신규 7% 지원 / MY27 GLC 300 쿠페 AVANTGARDE · AMG Line 신규 5% 지원",
+        "MY27 GLC 300 AVANTGARDE · AMG Line · 쿠페 AVANTGARDE · 쿠페 AMG Line 현금 11% 지원(12월 상향, 기존 7% · 전체 재고) · 메르세데스-벤츠 금융 이용 시 1% 추가, 쿠페는 24개월 무이자"
+      ],
+      [
+        "E클래스",
+        "MY27 E 300 은 현금 8% · 금융 이용 시 12%로 연식별 조건이 다릅니다.",
+        "MY27 E 300 은 현금 10% · 금융 이용 시 14%로 연식별 조건이 다릅니다."
       ]
     ]
   },
@@ -2383,29 +2490,39 @@
         "extra": "메르세데스-벤츠 금융 추가 할인 4%",
         "items": [
           [
-            "Compact",
-            "MY26 GLB 250 4MATIC · Mercedes-AMG GLB 35 4MATIC"
-          ],
-          [
-            "C-Class",
-            "MY26 C 200 Avantgarde · C 200 AMG Line"
-          ],
-          [
             "E-Class",
-            "MY26 E 300 4MATIC (Exclusive · AMG Line)"
+            "MY26 E 300 4MATIC (Exclusive · AMG Line)",
+            "선수금 최대 65%"
           ],
           [
             "E-Class",
             "MY27 E 300 4MATIC (Exclusive · AMG Line)",
-            "11/20~12/31 신설 · 선수금 조건 상담 시 확인"
+            "11/20~12/31 · 선수금 조건 상담 시 확인"
           ],
           [
             "GLC",
-            "MY26 GLC 300 4MATIC Avantgarde · AMG Line (SUV · 쿠페)"
+            "MY26 GLC 300 4MATIC Avantgarde · AMG Line (SUV · 쿠페)",
+            "선수금 최대 65%"
           ],
           [
             "GLE",
-            "MY26 GLE 450 4MATIC (SUV · 쿠페, 디젤 GLE 450 d 제외)"
+            "MY26 GLE 450 4MATIC 쿠페 (AMG Line 포함)",
+            "선수금 최대 65%"
+          ],
+          [
+            "GLC",
+            "MY27 GLC 300 4MATIC 쿠페 (27년식)",
+            "선수금 45%"
+          ],
+          [
+            "GLE",
+            "MY26 GLE 350 4MATIC · GLE 450 d 4MATIC 쿠페",
+            "선수금 45%"
+          ],
+          [
+            "GLS",
+            "MY26 GLS 450 4MATIC AMG Line · GLS 580 4MATIC · Mercedes-Maybach GLS 600",
+            "선수금 45%"
           ]
         ]
       },
@@ -2436,9 +2553,8 @@
         ]
       },
       {
-        "term": "24·36개월",
-        "label": "24·36개월 무이자",
-        "tag": "신규 추가",
+        "term": "24·36·48개월",
+        "label": "24·36·48개월 무이자",
         "conds": [
           "24개월 선수금 45%",
           "36개월 선수금 60%"
@@ -2449,28 +2565,21 @@
             "Mercedes-AMG E 53 4MATIC+ · S 63 E PERFORMANCE"
           ],
           [
-            "GLC",
-            "MY27 GLC 300 4MATIC 쿠페 (27년식)"
-          ],
-          [
             "GLE",
-            "GLE 350 4MATIC · GLE 450 d 4MATIC 쿠페 · Mercedes-AMG GLE 53 4MATIC+ (SUV · 쿠페)"
+            "Mercedes-AMG GLE 53 4MATIC+ (SUV · 쿠페)"
           ],
           [
             "GLS",
-            "GLS 전 모델 (Mercedes-AMG GLS 63 4MATIC+ · Mercedes-Maybach GLS 600 포함)"
+            "Mercedes-AMG GLS 63 4MATIC+"
           ],
           [
             "G-Class",
-            "Mercedes-AMG G 63 (G 450 d 제외)"
+            "Mercedes-AMG G 63 (MY26·MY27, G 450 d 제외)"
           ],
           [
-            "EQ",
-            "EQE 350+ · EQE 350+ SUV · EQE 500 4MATIC"
-          ],
-          [
-            "EQ",
-            "EQS 450 4MATIC SUV · EQS 580 4MATIC SUV"
+            "AMG",
+            "MY26 Mercedes-AMG GLB 35 4MATIC",
+            "24개월 선수금 최대 65%"
           ]
         ]
       }
@@ -2479,7 +2588,8 @@
       "Mercedes-Benz 파이낸셜 할부 상품 이용 시 적용 · 11~12월 통합 프로모션 기간 2026.11.1 ~ 12.31",
       "‘추가 할인’은 메르세데스-벤츠 금융 이용 시 적용되는 할인입니다 (포커스 할인표 ‘금융’ 열).",
       "표기된 선수금에 못 미치면 저금리가 적용됩니다 — 견적 시 모델별 선수금과 기간을 정확히 안내해 드립니다.",
-      "다른 할인·금융 조건과의 중복 여부와 최종 조건은 상담 시 확인해 주세요."
+      "다른 할인·금융 조건과의 중복 여부와 최종 조건은 상담 시 확인해 주세요.",
+      "24·36·48개월 대상 모델의 48개월 선수금 조건, 그리고 AMG GLB 35의 36·48개월 선수금 조건은 상담 시 확인해 주세요."
     ],
     "cta": "내 차종 무이자 할부 조건 물어보기",
     "rate_only": {
