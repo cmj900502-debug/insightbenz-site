@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "source": "2026-12-01 차량 재고현황 -메일.xlsx",
- "generated": "2026-12-02 13:04 KST",
+ "generated": "2026-12-02 16:12 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -16,7 +16,7 @@
   "models": 65,
   "combos": 329,
   "now_combos": 232,
-  "units": 4433,
+  "units": 4430,
   "now_units": 3025,
   "rows_in_file": 4994,
   "rows_used": 4287,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 101
+   "n": 100
   },
   {
    "key": "grey",
@@ -86,7 +86,7 @@
    "key": "green",
    "label": "그린",
    "hex": "#2f6b52",
-   "n": 4
+   "n": 5
   },
   {
    "key": "beige",
@@ -1497,6 +1497,20 @@
     },
     {
      "ext": "dark petrol non-metallic",
+     "int": "Leather black",
+     "color": "green",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "dark petrol non-metallic",
      "int": "leather saddle brown / black",
      "color": "green",
      "now": 0,
@@ -1525,7 +1539,7 @@
     }
    ],
    "now_combos": 6,
-   "units": 212,
+   "units": 213,
    "now_units": 190
   },
   {
@@ -3328,14 +3342,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 11
+       "n": 10
       }
      ],
-     "total": 11
+     "total": 10
     }
    ],
    "now_combos": 1,
-   "units": 54,
+   "units": 53,
    "now_units": 8
   },
   {
@@ -3377,14 +3391,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 5
+       "n": 4
       }
      ],
-     "total": 5
+     "total": 4
     }
    ],
    "now_combos": 1,
-   "units": 7,
+   "units": 6,
    "now_units": 1
   },
   {
@@ -4115,89 +4129,6 @@
    "now_units": 0
   },
   {
-   "name": "GLE 450 4MATIC Coupé",
-   "my": "MY27",
-   "classes": [
-    "GLE"
-   ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 비치브라운 / 블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 투톤 화이트/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 7
-      }
-     ],
-     "total": 7
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 투톤 클래식 레드/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 14
-      }
-     ],
-     "total": 14
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 투톤 화이트/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 10
-      }
-     ],
-     "total": 10
-    }
-   ],
-   "now_combos": 0,
-   "units": 33,
-   "now_units": 0
-  },
-  {
    "name": "E 220 d 4MATIC AVANTGARDE",
    "my": "MY27",
    "classes": [
@@ -4264,6 +4195,75 @@
    ],
    "now_combos": 0,
    "units": 42,
+   "now_units": 0
+  },
+  {
+   "name": "GLE 450 4MATIC Coupé",
+   "my": "MY27",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 비치브라운 / 블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 6
+      }
+     ],
+     "total": 6
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 투톤 클래식 레드/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 14
+      }
+     ],
+     "total": 14
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 투톤 화이트/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 10
+      }
+     ],
+     "total": 10
+    }
+   ],
+   "now_combos": 0,
+   "units": 31,
    "now_units": 0
   },
   {
