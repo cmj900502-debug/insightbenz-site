@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "source": "2026-12-01 차량 재고현황 -메일.xlsx",
- "generated": "2026-12-02 10:58 KST",
+ "generated": "2026-12-02 13:04 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 65,
-  "combos": 330,
+  "combos": 329,
   "now_combos": 232,
-  "units": 4439,
+  "units": 4433,
   "now_units": 3025,
   "rows_in_file": 4994,
   "rows_used": 4287,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 102
+   "n": 101
   },
   {
    "key": "grey",
@@ -2776,10 +2776,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 5
+       "n": 4
       }
      ],
-     "total": 5
+     "total": 4
     },
     {
      "ext": "하이 테크 실버",
@@ -2797,7 +2797,7 @@
     }
    ],
    "now_combos": 3,
-   "units": 22,
+   "units": 21,
    "now_units": 16
   },
   {
@@ -3328,14 +3328,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 12
+       "n": 11
       }
      ],
-     "total": 12
+     "total": 11
     }
    ],
    "now_combos": 1,
-   "units": 55,
+   "units": 54,
    "now_units": 8
   },
   {
@@ -3377,14 +3377,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 6
+       "n": 5
       }
      ],
-     "total": 6
+     "total": 5
     }
    ],
    "now_combos": 1,
-   "units": 8,
+   "units": 7,
    "now_units": 1
   },
   {
@@ -3608,118 +3608,6 @@
    "now_units": 1
   },
   {
-   "name": "AMG GT 63 S E PERFORMANCE",
-   "my": "MY27",
-   "classes": [
-    "GT",
-    "AMG"
-   ],
-   "tag": "GT",
-   "combos": [
-    {
-     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
-     "int": "나파 가죽, 레드 페퍼/블랙",
-     "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "MANUFAKTUR 오팔라이트 화이트 메탈릭",
-     "int": "나파 가죽, 레드 페퍼/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "셀레나이트 그레이",
-     "int": "나파 가죽, 레드 페퍼/블랙",
-     "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 레드 페퍼/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 5
-      }
-     ],
-     "total": 5
-    },
-    {
-     "ext": "하이 테크 실버",
-     "int": "나파 가죽, 레드 페퍼/블랙",
-     "color": "silver",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "하이 테크 실버",
-     "int": "나파 가죽, 블랙",
-     "color": "silver",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 시에나 브라운/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 0,
-   "units": 11,
-   "now_units": 0
-  },
-  {
    "name": "GLS 450 4MATIC 6-seater",
    "my": "MY27",
    "classes": [
@@ -3828,6 +3716,104 @@
    ],
    "now_combos": 0,
    "units": 8,
+   "now_units": 0
+  },
+  {
+   "name": "AMG GT 63 S E PERFORMANCE",
+   "my": "MY27",
+   "classes": [
+    "GT",
+    "AMG"
+   ],
+   "tag": "GT",
+   "combos": [
+    {
+     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
+     "int": "나파 가죽, 레드 페퍼/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "MANUFAKTUR 오팔라이트 화이트 메탈릭",
+     "int": "나파 가죽, 레드 페퍼/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "셀레나이트 그레이",
+     "int": "나파 가죽, 레드 페퍼/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 레드 페퍼/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 5
+      }
+     ],
+     "total": 5
+    },
+    {
+     "ext": "하이 테크 실버",
+     "int": "나파 가죽, 레드 페퍼/블랙",
+     "color": "silver",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "하이 테크 실버",
+     "int": "나파 가죽, 블랙",
+     "color": "silver",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 0,
+   "units": 10,
    "now_units": 0
   },
   {
@@ -4145,10 +4131,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     },
     {
      "ext": "옵시디안 블랙",
@@ -4201,14 +4187,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 11
+       "n": 10
       }
      ],
-     "total": 11
+     "total": 10
     }
    ],
    "now_combos": 0,
-   "units": 35,
+   "units": 33,
    "now_units": 0
   },
   {
