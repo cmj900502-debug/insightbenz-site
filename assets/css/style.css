@@ -63,18 +63,18 @@ p{margin:0 0 1em}
 .sh-cta[aria-current="page"]{box-shadow:0 0 0 2px #0e0e10,0 0 0 4px var(--champ)}
 .menu{grid-area:menu;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:flex-start;gap:0 2px;overflow:visible;margin:0 -16px;padding:0 10px;border-top:1px solid #222226}
 .menu a{position:relative;flex:none;display:flex;align-items:center;height:44px;padding:0 9px;font-size:14.5px;font-weight:600;color:#e6e3dc;text-decoration:none;white-space:nowrap}
-.menu a::after{content:"";position:absolute;left:9px;right:9px;bottom:0;height:3px;background:transparent;border-radius:2px 2px 0 0}
+.menu a::after{content:"";position:absolute;left:50%;right:auto;bottom:7px;width:16px;height:2px;background:#8a867c;border-radius:1px;transform:translateX(-50%);transition:width .2s ease,background .2s ease}
 .menu a:hover{color:#fff}
-.menu a:hover::after{background:#5d5b55}
+.menu a:hover::after{width:28px;background:#b4b0a6}
 .menu a[aria-current="page"]{color:#fff;font-weight:800}
-.menu a[aria-current="page"]::after{background:var(--champ)}
+.menu a[aria-current="page"]::after{width:calc(100% - 16px);height:2px;background:var(--champ)}
 .menu a:focus-visible,.sh-cta:focus-visible,.wordmark:focus-visible{outline:2px solid var(--champ);outline-offset:-2px}
 @media(max-width:380px){.wordmark span{display:none}}
-@media(max-width:420px){.menu a{height:40px;padding:0 7px;font-size:13.5px}.menu a::after{left:7px;right:7px}}
-@media(min-width:720px){.menu{gap:4px;padding:0 12px;margin:0}.menu a{height:47px;padding:0 8px;font-size:14.5px}.menu a::after{left:8px;right:8px}}
+@media(max-width:420px){.menu a{height:40px;padding:0 7px;font-size:13.5px}}
+@media(min-width:720px){.menu{gap:4px;padding:0 12px;margin:0}.menu a{height:47px;padding:0 8px;font-size:14.5px}}
 @media(min-width:855px){.menu{justify-content:center}}
-@media(min-width:1000px){.menu{gap:6px}.menu a{padding:0 11px;font-size:15.5px}.menu a::after{left:11px;right:11px}}
-@media(min-width:1100px){.menu{gap:8px}.menu a{padding:0 12px;font-size:16px}.menu a::after{left:12px;right:12px}}
+@media(min-width:1000px){.menu{gap:6px}.menu a{padding:0 11px;font-size:15.5px}}
+@media(min-width:1100px){.menu{gap:8px}.menu a{padding:0 12px;font-size:16px}}
 
 /* ---------- floating call / kakao ---------- */
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:90;display:flex;flex-direction:column;gap:10px}
