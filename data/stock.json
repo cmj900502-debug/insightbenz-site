@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02",
- "source": "2026-12-02 차량 재고현황-메일.xlsx",
- "generated": "2026-12-03 15:44 KST",
+ "date": "2026-12-03",
+ "source": "2026-12-03 차량 재고현황-메일.xlsx",
+ "generated": "2026-12-03 19:07 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,16 +14,16 @@
  ],
  "stats": {
   "models": 63,
-  "combos": 326,
-  "now_combos": 233,
-  "units": 4695,
-  "now_units": 3000,
-  "rows_in_file": 5429,
-  "rows_used": 4677,
+  "combos": 320,
+  "now_combos": 235,
+  "units": 4602,
+  "now_units": 2962,
+  "rows_in_file": 5326,
+  "rows_used": 4587,
   "rows_skipped": {
-   "unconfirmed combo excluded": 537,
-   "위탁재고 excluded": 68,
-   "contracted/sold": 147
+   "unconfirmed combo excluded": 516,
+   "위탁재고 excluded": 65,
+   "contracted/sold": 158
   }
  },
  "chips": {
@@ -34,10 +34,10 @@
   "S": 3,
   "GLA": 1,
   "GLB": 2,
-  "GLC": 9,
+  "GLC": 8,
   "GLE": 7,
   "GLS": 8,
-  "CLE": 6,
+  "CLE": 7,
   "AMG": 19,
   "Maybach": 6,
   "EQ": 3,
@@ -50,7 +50,7 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 107
+   "n": 106
   },
   {
    "key": "black",
@@ -68,13 +68,13 @@
    "key": "silver",
    "label": "실버",
    "hex": "#aab0b5",
-   "n": 35
+   "n": 32
   },
   {
    "key": "blue",
    "label": "블루",
    "hex": "#2f4f86",
-   "n": 10
+   "n": 9
   },
   {
    "key": "red",
@@ -86,7 +86,7 @@
    "key": "green",
    "label": "그린",
    "hex": "#2f6b52",
-   "n": 5
+   "n": 4
   },
   {
    "key": "beige",
@@ -114,7 +114,7 @@
      "ext": "폴라 화이트",
      "int": "가죽, 블랙",
      "color": "white",
-     "now": 177,
+     "now": 175,
      "sched": [
       {
        "month": "2026-12",
@@ -122,7 +122,7 @@
        "n": 1
       }
      ],
-     "total": 178
+     "total": 176
     },
     {
      "ext": "옵시디안 블랙",
@@ -142,7 +142,7 @@
      "ext": "폴라 화이트",
      "int": "가죽, 마키아토 베이지/블랙",
      "color": "white",
-     "now": 63,
+     "now": 62,
      "sched": [
       {
        "month": "2026-12",
@@ -150,18 +150,18 @@
        "n": 1
       }
      ],
-     "total": 64
+     "total": 63
     },
     {
      "ext": "옵시디안 블랙",
      "int": "가죽, 통카 브라운",
      "color": "black",
-     "now": 44,
+     "now": 43,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 18
+       "n": 19
       }
      ],
      "total": 62
@@ -206,9 +206,9 @@
      "ext": "그라파이트 그레이",
      "int": "가죽, 블랙",
      "color": "grey",
-     "now": 28,
+     "now": 27,
      "sched": [],
-     "total": 28
+     "total": 27
     },
     {
      "ext": "MANUFAKTUR 알파인 그레이",
@@ -246,9 +246,9 @@
      "ext": "그라파이트 그레이 메탈릭",
      "int": "가죽, 통카 브라운",
      "color": "grey",
-     "now": 5,
+     "now": 4,
      "sched": [],
-     "total": 5
+     "total": 4
     },
     {
      "ext": "하이 테크 실버",
@@ -259,12 +259,18 @@
      "total": 3
     },
     {
-     "ext": "노틱 블루",
-     "int": "가죽, 마키아토 베이지/블랙",
-     "color": "blue",
-     "now": 1,
-     "sched": [],
-     "total": 1
+     "ext": "폴라 화이트",
+     "int": "가죽, 통카 브라운",
+     "color": "white",
+     "now": 2,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 8
+      }
+     ],
+     "total": 10
     },
     {
      "ext": "하이 테크 실버",
@@ -273,25 +279,11 @@
      "now": 1,
      "sched": [],
      "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "가죽, 통카 브라운",
-     "color": "white",
-     "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 10
-      }
-     ],
-     "total": 11
     }
    ],
-   "now_combos": 17,
-   "units": 641,
-   "now_units": 596
+   "now_combos": 16,
+   "units": 634,
+   "now_units": 590
   },
   {
    "name": "E 450 4MATIC AMG Line",
@@ -430,7 +422,7 @@
      "ext": "폴라 화이트",
      "int": "가죽, 통카 브라운",
      "color": "white",
-     "now": 202,
+     "now": 201,
      "sched": [
       {
        "month": "2026-12",
@@ -438,13 +430,13 @@
        "n": 13
       }
      ],
-     "total": 215
+     "total": 214
     },
     {
      "ext": "옵시디안 블랙",
      "int": "가죽, 통카 브라운",
      "color": "black",
-     "now": 167,
+     "now": 166,
      "sched": [
       {
        "month": "2026-12",
@@ -452,13 +444,13 @@
        "n": 26
       }
      ],
-     "total": 193
+     "total": 192
     },
     {
      "ext": "그라파이트 그레이",
      "int": "가죽, 통카 브라운",
      "color": "grey",
-     "now": 50,
+     "now": 49,
      "sched": [
       {
        "month": "2026-12",
@@ -466,7 +458,7 @@
        "n": 9
       }
      ],
-     "total": 59
+     "total": 58
     },
     {
      "ext": "옵시디안 블랙",
@@ -500,7 +492,7 @@
      "ext": "폴라 화이트",
      "int": "가죽, 블랙",
      "color": "white",
-     "now": 25,
+     "now": 24,
      "sched": [
       {
        "month": "2026-12",
@@ -508,7 +500,7 @@
        "n": 1
       }
      ],
-     "total": 26
+     "total": 25
     },
     {
      "ext": "옵시디안 블랙",
@@ -578,8 +570,8 @@
     }
    ],
    "now_combos": 11,
-   "units": 607,
-   "now_units": 548
+   "units": 603,
+   "now_units": 544
   },
   {
    "name": "GLC 300 4MATIC AMG Line AIRMATIC®",
@@ -621,71 +613,15 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 네바 그레이/블랙",
      "color": "white",
-     "now": 5,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 7
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
-     "color": "grey",
      "now": 3,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 4
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "black",
-     "now": 2,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
        "n": 2
       }
      ],
-     "total": 4
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "black",
-     "now": 2,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 3
-    },
-    {
-     "ext": "하이 테크 실버",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "silver",
-     "now": 2,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 3
+     "total": 5
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -705,6 +641,62 @@
      "ext": "그라파이트 그레이 메탈릭",
      "int": "아티코 인조 가죽, 블랙",
      "color": "grey",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 2
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
+     "color": "grey",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 2
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 2
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 2
+    },
+    {
+     "ext": "하이 테크 실버",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "silver",
      "now": 1,
      "sched": [
       {
@@ -736,22 +728,17 @@
      "now": 0,
      "sched": [
       {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      },
-      {
        "month": "2027-03",
        "label": "27년 3월",
-       "n": 1
+       "n": 2
       }
      ],
      "total": 2
     }
    ],
    "now_combos": 10,
-   "units": 52,
-   "now_units": 28
+   "units": 44,
+   "now_units": 21
   },
   {
    "name": "AMG E 53 HYBRID 4MATIC+",
@@ -1145,184 +1132,6 @@
    "now_units": 9
   },
   {
-   "name": "GLE 450 4MATIC AMG Line",
-   "my": "MY27",
-   "classes": [
-    "GLE"
-   ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "leather saddle brown / black",
-     "color": "black",
-     "now": 57,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 66
-      }
-     ],
-     "total": 123
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "leather saddle brown / black",
-     "color": "white",
-     "now": 48,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 39
-      }
-     ],
-     "total": 87
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 27,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 27
-      },
-      {
-       "month": "2027-03",
-       "label": "27년 3월",
-       "n": 1
-      }
-     ],
-     "total": 55
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 26,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 9
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 1
-      }
-     ],
-     "total": 36
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "Leather black",
-     "color": "black",
-     "now": 22,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 31
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 2
-      },
-      {
-       "month": "2027-03",
-       "label": "27년 3월",
-       "n": 1
-      }
-     ],
-     "total": 56
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "Leather black",
-     "color": "white",
-     "now": 13,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 13
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 1
-      }
-     ],
-     "total": 27
-    },
-    {
-     "ext": "dark petrol non-metallic",
-     "int": "leather saddle brown / black",
-     "color": "green",
-     "now": 2,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 4
-    },
-    {
-     "ext": "dark petrol non-metallic",
-     "int": "가죽, 마키아토 베이지 / 블랙",
-     "color": "green",
-     "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 3
-    },
-    {
-     "ext": "dark petrol non-metallic",
-     "int": "Leather black",
-     "color": "green",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "하이테크 실버",
-     "int": "Leather black",
-     "color": "silver",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 8,
-   "units": 393,
-   "now_units": 196
-  },
-  {
    "name": "AMG CLE 53 4MATIC+ Cabriolet",
    "my": "MY27",
    "classes": [
@@ -1412,9 +1221,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 가죽, 마키아토 베이지/블랙",
      "color": "white",
-     "now": 54,
+     "now": 53,
      "sched": [],
-     "total": 54
+     "total": 53
     },
     {
      "ext": "폴라 화이트",
@@ -1433,9 +1242,9 @@
      "total": 7
     },
     {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 가죽, 마키아토 베이지/블랙",
-     "color": "black",
+     "ext": "폴라 화이트",
+     "int": "아티코 가죽, 통카 브라운/블랙",
+     "color": "white",
      "now": 6,
      "sched": [],
      "total": 6
@@ -1449,9 +1258,9 @@
      "total": 5
     },
     {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽, 통카 브라운/블랙",
-     "color": "white",
+     "ext": "옵시디안 블랙",
+     "int": "아티코 가죽, 마키아토 베이지/블랙",
+     "color": "black",
      "now": 5,
      "sched": [],
      "total": 5
@@ -1474,8 +1283,158 @@
     }
    ],
    "now_combos": 8,
-   "units": 97,
-   "now_units": 97
+   "units": 96,
+   "now_units": 96
+  },
+  {
+   "name": "GLE 450 4MATIC AMG Line",
+   "my": "MY27",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "leather saddle brown / black",
+     "color": "black",
+     "now": 56,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 67
+      }
+     ],
+     "total": 123
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "leather saddle brown / black",
+     "color": "white",
+     "now": 47,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 36
+      }
+     ],
+     "total": 83
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 27,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 27
+      },
+      {
+       "month": "2027-03",
+       "label": "27년 3월",
+       "n": 1
+      }
+     ],
+     "total": 55
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 24,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 9
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
+      }
+     ],
+     "total": 34
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "Leather black",
+     "color": "black",
+     "now": 23,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 30
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 2
+      },
+      {
+       "month": "2027-03",
+       "label": "27년 3월",
+       "n": 1
+      }
+     ],
+     "total": 56
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "Leather black",
+     "color": "white",
+     "now": 13,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 13
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
+      }
+     ],
+     "total": 27
+    },
+    {
+     "ext": "dark petrol non-metallic",
+     "int": "leather saddle brown / black",
+     "color": "green",
+     "now": 3,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 5
+    },
+    {
+     "ext": "dark petrol non-metallic",
+     "int": "가죽, 마키아토 베이지 / 블랙",
+     "color": "green",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 3
+    }
+   ],
+   "now_combos": 8,
+   "units": 386,
+   "now_units": 194
   },
   {
    "name": "AMG A 45 S 4MATIC+",
@@ -1571,9 +1530,9 @@
      "ext": "MANUFAKTUR 알파인 그레이 솔리드",
      "int": "나파 가죽, 블랙",
      "color": "grey",
-     "now": 50,
+     "now": 49,
      "sched": [],
-     "total": 50
+     "total": 49
     },
     {
      "ext": "옵시디안 블랙",
@@ -1592,17 +1551,17 @@
      "total": 7
     },
     {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 블랙",
-     "color": "black",
-     "now": 4,
-     "sched": [],
-     "total": 4
-    },
-    {
      "ext": "폴라 화이트",
      "int": "가죽, 바히아 브라운/블랙",
      "color": "white",
+     "now": 5,
+     "sched": [],
+     "total": 5
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 블랙",
+     "color": "black",
      "now": 4,
      "sched": [],
      "total": 4
@@ -1697,6 +1656,79 @@
    "now_units": 17
   },
   {
+   "name": "C 200 AMG Line Special Edition",
+   "my": "MY26",
+   "classes": [
+    "C"
+   ],
+   "tag": "C",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 30,
+     "sched": [],
+     "total": 30
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "white",
+     "now": 11,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 12
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "white",
+     "now": 3,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 4
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "grey",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "셀레나이트 그레이",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "grey",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    }
+   ],
+   "now_combos": 6,
+   "units": 49,
+   "now_units": 47
+  },
+  {
    "name": "GLS 450 4MATIC AMG Line",
    "my": "MY26",
    "classes": [
@@ -1708,7 +1740,7 @@
      "ext": "옵시디안 블랙",
      "int": "가죽, 블랙",
      "color": "black",
-     "now": 112,
+     "now": 110,
      "sched": [
       {
        "month": "2026-12",
@@ -1716,7 +1748,7 @@
        "n": 47
       }
      ],
-     "total": 159
+     "total": 157
     },
     {
      "ext": "옵시디안 블랙",
@@ -1766,87 +1798,8 @@
     }
    ],
    "now_combos": 6,
-   "units": 184,
-   "now_units": 133
-  },
-  {
-   "name": "C 200 AMG Line Special Edition",
-   "my": "MY26",
-   "classes": [
-    "C"
-   ],
-   "tag": "C",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "white",
-     "now": 33,
-     "sched": [],
-     "total": 33
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "white",
-     "now": 11,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 12
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "white",
-     "now": 4,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 5
-    },
-    {
-     "ext": "셀레나이트 그레이",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "grey",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "black",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 5,
-   "units": 53,
-   "now_units": 50
+   "units": 182,
+   "now_units": 131
   },
   {
    "name": "AMG GLE 53 4MATIC+",
@@ -1919,10 +1872,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 3
+       "n": 2
       }
      ],
-     "total": 13
+     "total": 12
     },
     {
      "ext": "제트 블랙",
@@ -1964,7 +1917,7 @@
     }
    ],
    "now_combos": 5,
-   "units": 30,
+   "units": 29,
    "now_units": 26
   },
   {
@@ -2001,8 +1954,8 @@
      "now": 13,
      "sched": [
       {
-       "month": "2026-12",
-       "label": "12월",
+       "month": "2027-02",
+       "label": "27년 2월",
        "n": 1
       }
      ],
@@ -2036,6 +1989,71 @@
    "now_combos": 5,
    "units": 103,
    "now_units": 98
+  },
+  {
+   "name": "GLE 350 4MATIC",
+   "my": "MY26",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "black",
+     "now": 55,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 56
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 바히아 브라운/블랙",
+     "color": "white",
+     "now": 14,
+     "sched": [],
+     "total": 14
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 7,
+     "sched": [],
+     "total": 7
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "white",
+     "now": 5,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 6
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    }
+   ],
+   "now_combos": 5,
+   "units": 84,
+   "now_units": 82
   },
   {
    "name": "Maybach EQS 680 SUV",
@@ -2074,10 +2092,15 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 5
+       "n": 3
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
       }
      ],
-     "total": 15
+     "total": 14
     },
     {
      "ext": "폴라 화이트",
@@ -2111,7 +2134,7 @@
     }
    ],
    "now_combos": 5,
-   "units": 34,
+   "units": 33,
    "now_units": 25
   },
   {
@@ -2194,9 +2217,9 @@
      "ext": "그라파이트 그레이 메탈릭",
      "int": "아티코 가죽, 통카 브라운/블랙",
      "color": "grey",
-     "now": 12,
+     "now": 10,
      "sched": [],
-     "total": 12
+     "total": 10
     },
     {
      "ext": "MANUFAKTUR 알파인 그레이",
@@ -2237,10 +2260,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 16
+       "n": 15
       }
      ],
-     "total": 16
+     "total": 15
     },
     {
      "ext": "폴라 화이트",
@@ -2251,10 +2274,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 9
+       "n": 8
       }
      ],
-     "total": 9
+     "total": 8
     },
     {
      "ext": "폴라 화이트",
@@ -2265,10 +2288,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 88
+       "n": 83
       }
      ],
-     "total": 88
+     "total": 83
     },
     {
      "ext": "하이 테크 실버",
@@ -2286,8 +2309,8 @@
     }
    ],
    "now_combos": 4,
-   "units": 154,
-   "now_units": 27
+   "units": 145,
+   "now_units": 25
   },
   {
    "name": "AMG GT 55 4MATIC+",
@@ -2462,6 +2485,71 @@
    "now_units": 11
   },
   {
+   "name": "GLC 220 d 4MATIC",
+   "my": "MY27",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 20,
+     "sched": [],
+     "total": 20
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "grey",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 3
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 4,
+   "units": 26,
+   "now_units": 23
+  },
+  {
    "name": "AMG CLE 53 4MATIC+ Coupé",
    "my": "MY27",
    "classes": [
@@ -2553,191 +2641,6 @@
    "now_units": 8
   },
   {
-   "name": "GLE 350 4MATIC",
-   "my": "MY26",
-   "classes": [
-    "GLE"
-   ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "black",
-     "now": 57,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 58
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 바히아 브라운/블랙",
-     "color": "white",
-     "now": 18,
-     "sched": [],
-     "total": 18
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 7,
-     "sched": [],
-     "total": 7
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "white",
-     "now": 5,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 6
-    }
-   ],
-   "now_combos": 4,
-   "units": 89,
-   "now_units": 87
-  },
-  {
-   "name": "GLC 220 d 4MATIC",
-   "my": "MY27",
-   "classes": [
-    "GLC"
-   ],
-   "tag": "GLC",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "white",
-     "now": 20,
-     "sched": [],
-     "total": 20
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "grey",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 4
-      }
-     ],
-     "total": 4
-    }
-   ],
-   "now_combos": 3,
-   "units": 27,
-   "now_units": 22
-  },
-  {
-   "name": "GLC 300 4MATIC",
-   "my": "MY27",
-   "classes": [
-    "GLC"
-   ],
-   "tag": "GLC",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "white",
-     "now": 12,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 21
-      }
-     ],
-     "total": 33
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 3
-      }
-     ],
-     "total": 4
-    },
-    {
-     "ext": "하이 테크 실버",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "silver",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 3,
-   "units": 39,
-   "now_units": 14
-  },
-  {
    "name": "AMG GLS 63 4MATIC+",
    "my": "MY26",
    "classes": [
@@ -2747,26 +2650,20 @@
    "tag": "GLS",
    "combos": [
     {
+     "ext": "폴라 화이트",
+     "int": "AMG 익스클루시브 나파 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 7,
+     "sched": [],
+     "total": 7
+    },
+    {
      "ext": "옵시디안 블랙",
      "int": "AMG 익스클루시브 나파 가죽 블랙",
      "color": "black",
      "now": 6,
      "sched": [],
      "total": 6
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "AMG 익스클루시브 나파 가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 6,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 7
     },
     {
      "ext": "폴라 화이트",
@@ -2779,7 +2676,7 @@
    ],
    "now_combos": 3,
    "units": 15,
-   "now_units": 14
+   "now_units": 15
   },
   {
    "name": "E 450 4MATIC EXCLUSIVE",
@@ -2793,9 +2690,9 @@
      "ext": "폴라 화이트",
      "int": "Nappa leather hazelnut brown / espresso brown",
      "color": "white",
-     "now": 25,
+     "now": 23,
      "sched": [],
-     "total": 25
+     "total": 23
     },
     {
      "ext": "폴라 화이트",
@@ -2809,14 +2706,14 @@
      "ext": "폴라 화이트",
      "int": "leather black",
      "color": "white",
-     "now": 2,
+     "now": 1,
      "sched": [],
-     "total": 2
+     "total": 1
     }
    ],
    "now_combos": 3,
-   "units": 41,
-   "now_units": 41
+   "units": 38,
+   "now_units": 38
   },
   {
    "name": "EQS 580 4MATIC SUV",
@@ -2830,12 +2727,12 @@
      "ext": "옵시디안 블랙",
      "int": "나파 가죽, 블랙/발라오 브라운",
      "color": "black",
-     "now": 7,
+     "now": 9,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 3
+       "n": 1
       }
      ],
      "total": 10
@@ -2858,20 +2755,14 @@
      "ext": "옵시디안 블랙",
      "int": "나파 가죽, 블랙/스페이스 그레이",
      "color": "black",
-     "now": 2,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
+     "now": 3,
+     "sched": [],
      "total": 3
     }
    ],
    "now_combos": 3,
    "units": 19,
-   "now_units": 14
+   "now_units": 17
   },
   {
    "name": "GLE 450 d 4MATIC Coupé AMG Line",
@@ -2899,9 +2790,9 @@
      "ext": "폴라 화이트",
      "int": "black ARTICO man-made leather",
      "color": "white",
-     "now": 58,
+     "now": 57,
      "sched": [],
-     "total": 58
+     "total": 57
     },
     {
      "ext": "셀레나이트 그레이",
@@ -2913,8 +2804,8 @@
     }
    ],
    "now_combos": 3,
-   "units": 128,
-   "now_units": 127
+   "units": 127,
+   "now_units": 126
   },
   {
    "name": "Maybach SL 680 Monogram Series",
@@ -2937,9 +2828,9 @@
      "ext": "MANUFAKTUR 가넷 레드 메탈릭",
      "int": "MANUFAKTUR 익스클루시브 나파 가죽, 크리스탈 화이트",
      "color": "red",
-     "now": 6,
+     "now": 7,
      "sched": [],
-     "total": 6
+     "total": 7
     },
     {
      "ext": "MANUFAKTUR 익스클루시브 코트 다 쥐르 블루 메탈릭",
@@ -2951,8 +2842,8 @@
     }
    ],
    "now_combos": 3,
-   "units": 28,
-   "now_units": 28
+   "units": 29,
+   "now_units": 29
   },
   {
    "name": "E 200 EXCLUSIVE",
@@ -2966,39 +2857,44 @@
      "ext": "폴라 화이트",
      "int": "아티코 가죽, 통카 브라운",
      "color": "white",
-     "now": 50,
+     "now": 47,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 204
+       "n": 202
       }
      ],
-     "total": 254
+     "total": 249
     },
     {
      "ext": "옵시디안 블랙",
      "int": "아티코 가죽, 통카 브라운",
      "color": "black",
-     "now": 7,
+     "now": 3,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 71
+       "n": 68
       },
       {
        "month": "2027-01",
        "label": "27년 1월",
        "n": 1
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
       }
      ],
-     "total": 79
+     "total": 73
     },
     {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 가죽, 블랙",
-     "color": "grey",
+     "ext": "노틱 블루",
+     "int": "아티코 가죽, 통카 브라운",
+     "color": "blue",
      "now": 0,
      "sched": [
       {
@@ -3018,10 +2914,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 15
+       "n": 13
       }
      ],
-     "total": 15
+     "total": 13
     },
     {
      "ext": "옵시디안 블랙",
@@ -3032,10 +2928,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 12
+       "n": 11
       }
      ],
-     "total": 12
+     "total": 11
     },
     {
      "ext": "폴라 화이트",
@@ -3046,7 +2942,7 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 33
+       "n": 26
       },
       {
        "month": "2027-01",
@@ -3054,7 +2950,7 @@
        "n": 1
       }
      ],
-     "total": 34
+     "total": 27
     },
     {
      "ext": "폴라 화이트",
@@ -3083,25 +2979,11 @@
       }
      ],
      "total": 7
-    },
-    {
-     "ext": "노틱 블루",
-     "int": "아티코 가죽, 통카 브라운",
-     "color": "blue",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
     }
    ],
    "now_combos": 2,
-   "units": 459,
-   "now_units": 57
+   "units": 437,
+   "now_units": 50
   },
   {
    "name": "AMG GT 43",
@@ -3214,24 +3096,78 @@
       }
      ],
      "total": 1
+    }
+   ],
+   "now_combos": 2,
+   "units": 19,
+   "now_units": 6
+  },
+  {
+   "name": "GLE 450 4MATIC Coupé AMG Line",
+   "my": "MY26",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
+     "int": "나파 가죽, 블랙",
+     "color": "grey",
+     "now": 4,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 15
+      }
+     ],
+     "total": 19
     },
     {
-     "ext": "하이 테크 실버",
-     "int": "나파 가죽, 시에나 브라운/블랙",
-     "color": "silver",
+     "ext": "셀레나이트 그레이",
+     "int": "나파 가죽, 블랙",
+     "color": "grey",
+     "now": 2,
+     "sched": [],
+     "total": 2
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 블랙",
+     "color": "black",
      "now": 0,
      "sched": [
       {
        "month": "2026-12",
        "label": "12월",
+       "n": 151
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
        "n": 1
       }
      ],
-     "total": 1
+     "total": 152
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 15
+      }
+     ],
+     "total": 15
     }
    ],
    "now_combos": 2,
-   "units": 20,
+   "units": 188,
    "now_units": 6
   },
   {
@@ -3327,14 +3263,14 @@
      "ext": "폴라 화이트",
      "int": "가죽, 블랙",
      "color": "white",
-     "now": 13,
+     "now": 12,
      "sched": [],
-     "total": 13
+     "total": 12
     }
    ],
    "now_combos": 2,
-   "units": 37,
-   "now_units": 37
+   "units": 36,
+   "now_units": 36
   },
   {
    "name": "GLC 300 4MATIC Coupé AVANTGARDE",
@@ -3348,7 +3284,7 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
      "color": "white",
-     "now": 4,
+     "now": 1,
      "sched": [
       {
        "month": "2026-12",
@@ -3356,7 +3292,7 @@
        "n": 48
       }
      ],
-     "total": 52
+     "total": 49
     },
     {
      "ext": "MANUFAKTUR 알파인 그레이 솔리드",
@@ -3395,10 +3331,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 9
+       "n": 7
       }
      ],
-     "total": 9
+     "total": 7
     },
     {
      "ext": "옵시디안 블랙",
@@ -3451,7 +3387,7 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 42
+       "n": 40
       },
       {
        "month": "2027-02",
@@ -3459,99 +3395,33 @@
        "n": 1
       }
      ],
-     "total": 43
+     "total": 41
     }
    ],
    "now_combos": 1,
-   "units": 164,
-   "now_units": 4
+   "units": 157,
+   "now_units": 1
   },
   {
-   "name": "GLE 450 4MATIC Coupé AMG Line",
+   "name": "GLB 250 4MATIC",
    "my": "MY26",
    "classes": [
-    "GLE"
+    "GLB"
    ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
-     "int": "나파 가죽, 블랙",
-     "color": "grey",
-     "now": 4,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 16
-      }
-     ],
-     "total": 20
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 152
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 1
-      }
-     ],
-     "total": 153
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 18
-      }
-     ],
-     "total": 18
-    }
-   ],
-   "now_combos": 1,
-   "units": 191,
-   "now_units": 4
-  },
-  {
-   "name": "GLC 300 4MATIC AVANTGARDE",
-   "my": "MY27",
-   "classes": [
-    "GLC"
-   ],
-   "tag": "GLC",
+   "tag": "GLB",
    "combos": [
     {
      "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "int": "아티코 가죽 / 마이크로컷 마이크로파이버 바이아 브라운 / 블랙",
      "color": "white",
      "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 3
-      }
-     ],
-     "total": 4
+     "sched": [],
+     "total": 1
     },
     {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
-     "color": "white",
+     "ext": "나이트 블랙",
+     "int": "아티코 가죽/다이나미카 블랙",
+     "color": "black",
      "now": 0,
      "sched": [
       {
@@ -3564,8 +3434,49 @@
     }
    ],
    "now_combos": 1,
-   "units": 5,
+   "units": 2,
    "now_units": 1
+  },
+  {
+   "name": "GLC 300 4MATIC",
+   "my": "MY27",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 11,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 19
+      }
+     ],
+     "total": 30
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 2
+    }
+   ],
+   "now_combos": 1,
+   "units": 32,
+   "now_units": 11
   },
   {
    "name": "AMG GT 55 4MATIC+ Coupé",
@@ -3656,6 +3567,27 @@
    "now_units": 1
   },
   {
+   "name": "CLE 450 4MATIC Cabriolet",
+   "my": "MY26",
+   "classes": [
+    "CLE"
+   ],
+   "tag": "CLE",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "가죽, 블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    }
+   ],
+   "now_combos": 1,
+   "units": 1,
+   "now_units": 1
+  },
+  {
    "name": "E 200 EXCLUSIVE",
    "my": "MY26",
    "classes": [
@@ -3667,14 +3599,20 @@
      "ext": "폴라 화이트",
      "int": "아티코 가죽, 블랙",
      "color": "white",
-     "now": 2,
-     "sched": [],
-     "total": 2
+     "now": 5,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 5
+      }
+     ],
+     "total": 10
     }
    ],
    "now_combos": 1,
-   "units": 2,
-   "now_units": 2
+   "units": 10,
+   "now_units": 5
   },
   {
    "name": "E 220 d 4MATIC EXCLUSIVE",
@@ -4040,103 +3978,6 @@
    "now_units": 0
   },
   {
-   "name": "GLC 300 4MATIC Coupé AMG Line AIRMATIC®",
-   "my": "MY27",
-   "classes": [
-    "GLC"
-   ],
-   "tag": "GLC",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 7
-      }
-     ],
-     "total": 7
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 4
-      }
-     ],
-     "total": 4
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 3
-      }
-     ],
-     "total": 3
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 9
-      }
-     ],
-     "total": 9
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 2
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 31
-      }
-     ],
-     "total": 31
-    }
-   ],
-   "now_combos": 0,
-   "units": 56,
-   "now_units": 0
-  },
-  {
    "name": "AMG GLC 53 4MATIC+",
    "my": "MY27",
    "classes": [
@@ -4196,10 +4037,10 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 34
+       "n": 33
       }
      ],
-     "total": 34
+     "total": 33
     },
     {
      "ext": "하이 테크 실버",
@@ -4217,7 +4058,90 @@
     }
    ],
    "now_combos": 0,
-   "units": 148,
+   "units": 147,
+   "now_units": 0
+  },
+  {
+   "name": "GLC 300 4MATIC Coupé AMG Line AIRMATIC®",
+   "my": "MY27",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 7
+      }
+     ],
+     "total": 7
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 4
+      }
+     ],
+     "total": 4
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 8
+      }
+     ],
+     "total": 8
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 32
+      }
+     ],
+     "total": 32
+    }
+   ],
+   "now_combos": 0,
+   "units": 52,
    "now_units": 0
   },
   {
@@ -4231,6 +4155,20 @@
     {
      "ext": "옵시디안 블랙",
      "int": "나파 가죽, 비치브라운 / 블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 투톤 화이트/블랙",
      "color": "black",
      "now": 0,
      "sched": [
@@ -4279,28 +4217,14 @@
       {
        "month": "2026-12",
        "label": "12월",
-       "n": 10
+       "n": 11
       }
      ],
-     "total": 10
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 투톤 화이트/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
+     "total": 11
     }
    ],
    "now_combos": 0,
-   "units": 32,
+   "units": 33,
    "now_units": 0
   },
   {
@@ -4521,33 +4445,6 @@
      "ext": "폴라 화이트",
      "int": "ARTICO man-made leather beige",
      "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    }
-   ],
-   "now_combos": 0,
-   "units": 1,
-   "now_units": 0
-  },
-  {
-   "name": "GLB 250 4MATIC",
-   "my": "MY26",
-   "classes": [
-    "GLB"
-   ],
-   "tag": "GLB",
-   "combos": [
-    {
-     "ext": "나이트 블랙",
-     "int": "아티코 가죽/다이나미카 블랙",
-     "color": "black",
      "now": 0,
      "sched": [
       {
