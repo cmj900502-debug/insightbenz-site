@@ -1,5 +1,5 @@
 (function () {
-  const JSON_URL = "data/lowest-lease-quotes.json?v=e9f7117771";
+  const JSON_URL = "data/lowest-lease-quotes.json?v=1bdeb65cf7";
   const won = (n) => Number(n).toLocaleString("ko-KR") + "원";
   const wonN = (n) => Number(n).toLocaleString("ko-KR");
   const pct = (r) => (Math.round(Number(r) * 1000) / 10).toFixed(1) + "%";
