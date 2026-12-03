@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "source": "2026-12-03 차량 재고현황-메일.xlsx",
- "generated": "2026-12-03 19:07 KST",
+ "generated": "2026-12-03 21:45 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 63,
-  "combos": 320,
+  "combos": 321,
   "now_combos": 235,
-  "units": 4602,
+  "units": 4603,
   "now_units": 2962,
   "rows_in_file": 5326,
   "rows_used": 4587,
@@ -62,7 +62,7 @@
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 67
+   "n": 68
   },
   {
    "key": "silver",
@@ -2543,10 +2543,24 @@
       }
      ],
      "total": 1
+    },
+    {
+     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
+     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 4,
-   "units": 26,
+   "units": 27,
    "now_units": 23
   },
   {
