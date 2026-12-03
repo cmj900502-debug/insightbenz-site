@@ -143,6 +143,14 @@
       "slug": "gls"
     },
     {
+      "match": "^GLB 250\\+",
+      "slug": "glb-electric"
+    },
+    {
+      "match": "^(Electric GLB|일렉트릭 GLB|디 올-뉴 일렉트릭 GLB)",
+      "slug": "glb-electric"
+    },
+    {
       "match": "^GLB ",
       "slug": "glb"
     },
