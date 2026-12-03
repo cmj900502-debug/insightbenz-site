@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "source": "2026-12-02 차량 재고현황-메일.xlsx",
- "generated": "2026-12-02 19:21 KST",
+ "generated": "2026-12-03 10:15 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 63,
-  "combos": 322,
+  "combos": 323,
   "now_combos": 233,
-  "units": 4691,
+  "units": 4692,
   "now_units": 3000,
   "rows_in_file": 5429,
   "rows_used": 4677,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 100
+   "n": 101
   },
   {
    "key": "grey",
@@ -4179,6 +4179,89 @@
    "now_units": 0
   },
   {
+   "name": "GLE 450 4MATIC Coupé",
+   "my": "MY27",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 비치브라운 / 블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 6
+      }
+     ],
+     "total": 6
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 투톤 클래식 레드/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 14
+      }
+     ],
+     "total": 14
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "나파 가죽, 투톤 화이트/블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 10
+      }
+     ],
+     "total": 10
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 투톤 화이트/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 0,
+   "units": 32,
+   "now_units": 0
+  },
+  {
    "name": "E 220 d 4MATIC AVANTGARDE",
    "my": "MY27",
    "classes": [
@@ -4245,75 +4328,6 @@
    ],
    "now_combos": 0,
    "units": 42,
-   "now_units": 0
-  },
-  {
-   "name": "GLE 450 4MATIC Coupé",
-   "my": "MY27",
-   "classes": [
-    "GLE"
-   ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 비치브라운 / 블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 6
-      }
-     ],
-     "total": 6
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 투톤 클래식 레드/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 14
-      }
-     ],
-     "total": 14
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "나파 가죽, 투톤 화이트/블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 10
-      }
-     ],
-     "total": 10
-    }
-   ],
-   "now_combos": 0,
-   "units": 31,
    "now_units": 0
   },
   {
