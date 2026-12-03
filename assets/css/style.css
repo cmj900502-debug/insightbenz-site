@@ -1201,6 +1201,19 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .glx-hb-cta{grid-column:1/-1;justify-self:stretch;text-align:center}
 }
 
+/* ---------- 홈: 기존 S클래스 보유 고객 금융 혜택 박스 (GLE 포커스 카드 바로 위) ---------- */
+.s-owner-callout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 20px;align-items:center;border:1px solid var(--accent);border-left:4px solid var(--accent);background:var(--surface);padding:14px 16px 14px 10px;margin:0 0 14px}
+.s-owner-callout .s-owner-body{min-width:0}
+.s-owner-callout .e2-head{font-size:20px;line-height:1.35;margin:0 0 8px;color:var(--head)}
+.s-owner-callout .e2-rates-line{font-size:14.5px!important;font-weight:600;color:var(--head)!important;line-height:1.5;margin:0}
+.s-owner-callout .e2-rates-line b,.s-owner-callout .s-owner-corp b{color:var(--accent);font-weight:800;font-style:normal}
+.s-owner-callout .s-owner-corp{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line-2);font-size:14.5px;font-weight:600;color:var(--head);line-height:1.45}
+.s-owner-callout .s-owner-pic img{object-position:center}
+@media(max-width:699px){
+  .s-owner-callout{padding:12px;gap:12px 14px;margin:0 0 12px}
+  .s-owner-callout .e2-head{font-size:17.5px}
+}
+
 /* ---------- GLE 상세 실차 사진 그리드 (4:5, 차 전체가 보이게, 라이트박스) ---------- */
 .glx-gal{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
 .glx-gal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
