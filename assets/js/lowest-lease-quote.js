@@ -1,117 +1,192 @@
 (function () {
-  const won = (n) => Number(n).toLocaleString('ko-KR') + '원';
-  const pct = (r) => (Math.round(Number(r) * 1000) / 10).toFixed(1) + '%';
-  const $ = (id) => document.getElementById(id);
-  const IMG = 'assets/img/models/';
-  let data = null;
+  const JSON_URL = "data/lowest-lease-quotes.json?v=e9f7117771";
+  const won = (n) => Number(n).toLocaleString("ko-KR") + "원";
+  const wonN = (n) => Number(n).toLocaleString("ko-KR");
+  const pct = (r) => (Math.round(Number(r) * 1000) / 10).toFixed(1) + "%";
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[c]));
 
-  function currentModel() {
-    return data.models.find((m) => m.id === $('model').value) || data.models[0];
-  }
+  const seriesOf = (m) => {
+    const s = (m.name + " " + m.name_ko).toUpperCase();
+    if (s.includes("S-클래스") || s.includes("S 63") || m.image === "s-class") return "S";
+    if (s.includes("GLS")) return "GLS";
+    if (s.includes("GLE")) return "GLE";
+    if (s.includes("GLC")) return "GLC";
+    if (s.includes("GLB")) return "GLB";
+    if (s.includes("E-클래스") || /\bE \d/.test(m.name) || s.includes("E 53")) return "E";
+    return "기타";
+  };
 
-  function findQuote(model) {
-    const term = Number($('term').value);
-    const km = Number($('km').value);
-    const deposit_pct = Number($('deposit').value);
-    const prepay_pct = Number($('prepay').value);
+  function findQuote(model, term, km, dep, pre) {
     return model.quotes.find(
-      (q) => q.term === term && q.km === km && q.deposit_pct === deposit_pct && q.prepay_pct === prepay_pct
+      (q) => q.term === term && q.km === km && q.deposit_pct === dep && q.prepay_pct === pre
     ) || null;
   }
 
-  function selectModel(id) {
-    $('model').value = id;
-    document.querySelectorAll('.llq-card').forEach((c) => {
-      c.setAttribute('aria-pressed', c.dataset.id === id ? 'true' : 'false');
-    });
-    render();
-    const dash = document.getElementById('llq-dash');
-    if (dash && window.matchMedia('(max-width:900px)').matches) {
-      dash.scrollIntoView({ block: 'start', behavior: 'smooth' });
-    }
-  }
+  let data = null;
+  let series = "전체";
+  let term = 48;
+  let km = 30000;
+  let openId = null;
+  let dep = 0;
+  let pre = 0;
 
-  function renderCards() {
-    const box = $('llq-cards');
-    box.innerHTML = '';
-    data.models.forEach((m) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'llq-card';
-      btn.dataset.id = m.id;
-      btn.setAttribute('aria-pressed', m.id === $('model').value ? 'true' : 'false');
-      btn.innerHTML =
-        '<img src="' + IMG + m.image + '-560.webp" alt="">' +
-        '<div class="b"><p class="my">' + m.my + '</p><h3>' + m.name + '</h3>' +
-        '<p class="price"><s>' + won(m.list_price) + '</s>' + won(m.sale_price) + '</p>' +
-        '<p class="from">월 ' + Number(m.min_monthly).toLocaleString('ko-KR') + '원~</p></div>';
-      btn.addEventListener('click', () => selectModel(m.id));
-      box.appendChild(btn);
+  function chipRow(rowId, values, format, current, onpick) {
+    const box = document.querySelector("#" + rowId + " .chips");
+    box.innerHTML = "";
+    values.forEach((v) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = format(v);
+      b.setAttribute("aria-pressed", v === current ? "true" : "false");
+      b.addEventListener("click", () => onpick(v));
+      box.appendChild(b);
     });
   }
 
-  function render() {
-    if (!data) return;
-    const m = currentModel();
-    $('car-name').textContent = m.name;
-    $('car-meta').textContent = m.my + ' · ' + m.fuel;
-    $('car-ko').textContent = m.name_ko + ' · 당사명의';
-    const img = $('car-img');
-    img.src = IMG + m.image + '-560.webp';
-    img.alt = m.name_ko + ' 외관';
+  function detailSegs(m, q) {
+    const mk = (label, values, format, current, kind) => {
+      const wrap = document.createElement("div");
+      wrap.className = "llq-dseg";
+      const b = document.createElement("b");
+      b.textContent = label;
+      wrap.appendChild(b);
+      values.forEach((v) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = format(v);
+        btn.setAttribute("aria-pressed", v === current ? "true" : "false");
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (kind === "dep") dep = v;
+          else pre = v;
+          renderList();
+        });
+        wrap.appendChild(btn);
+      });
+      return wrap;
+    };
+    const box = document.createElement("div");
+    box.className = "llq-detail is-open" + (q ? "" : " is-empty");
+    box.setAttribute("role", "region");
+    box.setAttribute("aria-label", m.name + " 견적 상세");
 
-    $('term-val').textContent = $('term').value + '개월';
-    $('km-val').textContent = Number($('km').value).toLocaleString('ko-KR') + ' km';
-    $('dep-val').textContent = $('deposit').value + '%';
-    $('pre-val').textContent = $('prepay').value + '%';
-
-    const ratePct = Math.round(m.discount_rate * 1000) / 10;
-    $('list-price').innerHTML = '<span class="was">' + won(m.list_price) + '</span>' + won(m.sale_price);
-    $('sale-price').textContent = won(m.sale_price);
-    $('disc-line').textContent =
-      'KB·하나캐피탈 고잔가 전용 현금 ' + ratePct + '%(' + won(m.discount_amount) + ')가 이미 반영된 금액입니다. 정가 ' +
-      won(m.list_price) + ' → 판매가 ' + won(m.sale_price) + '.';
-
-    document.querySelectorAll('.llq-card').forEach((c) => {
-      c.setAttribute('aria-pressed', c.dataset.id === m.id ? 'true' : 'false');
-    });
-
-    const q = findQuote(m);
-    const box = $('result');
+    const pay = document.createElement("p");
+    pay.className = "pay num";
     if (!q) {
-      box.classList.add('is-empty');
-      $('monthly').innerHTML = '이 조합은 한도를 넘어 견적을 낼 수 없습니다';
-      $('monthly').className = 'pay';
-      $('monthly-note').textContent = '보증금·선납금 비율을 낮추면 월 납입료를 확인할 수 있습니다. 숫자를 추정하지 않습니다.';
-      $('rv-amt').textContent = '—';
-      $('rv-rate').textContent = '—';
+      pay.textContent = "이 조합은 한도를 넘어 견적을 낼 수 없습니다";
+    } else {
+      pay.innerHTML = wonN(q.monthly) + "<small>원 / 월</small>";
+    }
+    box.appendChild(pay);
+
+    const note = document.createElement("p");
+    note.className = "note";
+    note.style.margin = "0";
+    if (!q) {
+      note.textContent = "보증금·선납금 비율을 낮추면 월 납입료를 확인할 수 있습니다. 숫자를 추정하지 않습니다.";
+    } else {
+      const ratePct = Math.round(m.discount_rate * 1000) / 10;
+      note.textContent =
+        "잔가 " + won(q.residual) + " (" + pct(q.residual_rate) + ") · 정가 " + won(m.list_price) +
+        " → 판매가 " + won(m.sale_price) + " (고잔가 전용 현금 " + ratePct + "% 반영)";
+    }
+    box.appendChild(note);
+
+    const cond = document.createElement("p");
+    cond.className = "note";
+    cond.style.margin = "4px 0 0";
+    cond.textContent = term + "개월 · 연 " + Number(km).toLocaleString("ko-KR") + " km · 자동차세 미포함 · 등록세·취득세·부대비용 포함 · 공채 불포함";
+    box.appendChild(cond);
+
+    box.appendChild(mk("보증금", data.deposit_pcts, (v) => v + "%", dep, "dep"));
+    box.appendChild(mk("선납금", data.prepay_pcts, (v) => v + "%", pre, "pre"));
+
+    const partner = document.createElement("p");
+    partner.className = "note";
+    partner.style.margin = "10px 0 0";
+    partner.textContent = "메르세데스-벤츠 공식 파트너 · KB캐피탈 운용리스";
+    box.appendChild(partner);
+
+    const cta = document.createElement("a");
+    cta.className = "btn";
+    cta.href = "consult.html";
+    cta.textContent = "상담 신청";
+    box.appendChild(cta);
+    return box;
+  }
+
+  function renderList() {
+    const models = data.models.filter((m) => series === "전체" || seriesOf(m) === series);
+    const rows = models.map((m) => {
+      const rankQ = findQuote(m, term, km, 0, 0);
+      const q = m.id === openId ? findQuote(m, term, km, dep, pre) : rankQ;
+      return { m, rankQ, q, monthly: rankQ ? rankQ.monthly : Infinity };
+    }).sort((a, b) => a.monthly - b.monthly);
+
+    const box = document.getElementById("llq-list");
+    box.innerHTML = "";
+    if (!rows.length) {
+      box.innerHTML = '<li class="llq-empty" style="padding:16px 0">해당 차종이 없습니다.</li>';
       return;
     }
-    box.classList.remove('is-empty');
-    $('monthly').className = 'pay num';
-    $('monthly').innerHTML = Number(q.monthly).toLocaleString('ko-KR') + '<small>원 / 월</small>';
-    $('monthly-note').textContent = '월 리스료와 동일 · 자동차세 미포함 · 할인 반영 기준';
-    $('rv-amt').textContent = won(q.residual);
-    $('rv-rate').textContent = pct(q.residual_rate);
+
+    rows.forEach((row, i) => {
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("aria-expanded", row.m.id === openId ? "true" : "false");
+      const listPay = row.rankQ
+        ? '<span class="llq-pay">' + wonN(row.rankQ.monthly) + "<small>원</small></span>"
+        : '<span class="llq-empty">견적 없음</span>';
+      btn.innerHTML =
+        '<span class="llq-rank">' + (i + 1) + "</span>" +
+        "<span><span class=\"llq-name\">" + esc(row.m.name) + "</span>" +
+        '<p class="llq-sub">' + esc(row.m.my) + " · " + esc(row.m.name_ko) +
+        " · 판매가 " + won(row.m.sale_price) + "</p></span>" + listPay;
+      btn.addEventListener("click", () => {
+        if (openId === row.m.id) {
+          openId = null;
+          dep = 0;
+          pre = 0;
+        } else {
+          openId = row.m.id;
+          dep = 0;
+          pre = 0;
+        }
+        renderList();
+      });
+      li.appendChild(btn);
+      if (openId === row.m.id) li.appendChild(detailSegs(row.m, row.q));
+      box.appendChild(li);
+    });
   }
 
-  fetch('data/lowest-lease-quotes.json?v=e9f7117771', { cache: 'no-store' })
-    .then((r) => r.json())
+  function renderBar() {
+    chipRow("row-series", ["전체", "E", "GLB", "GLC", "GLE", "GLS", "S"], (v) => v, series, (v) => {
+      series = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+    });
+    chipRow("row-term", data.terms, (v) => v + "개월", term, (v) => {
+      term = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+    });
+    chipRow("row-km", data.kms, (v) => (v / 10000) + "만", km, (v) => {
+      km = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+    });
+  }
+
+  fetch(JSON_URL, { cache: "no-store" })
+    .then((r) => {
+      if (!r.ok) throw new Error("load");
+      return r.json();
+    })
     .then((d) => {
       data = d;
-      const sel = $('model');
-      d.models.forEach((m) => {
-        const o = document.createElement('option');
-        o.value = m.id;
-        o.textContent = m.my + ' ' + m.name + ' · 월 ' + Number(m.min_monthly).toLocaleString('ko-KR') + '원~';
-        sel.appendChild(o);
-      });
-      sel.value = 'e300-4matic-exclusive-27my';
-      renderCards();
-      ['model', 'term', 'km', 'deposit', 'prepay'].forEach((id) => $(id).addEventListener('input', render));
-      render();
+      renderBar();
+      renderList();
     })
     .catch(() => {
-      $('monthly').textContent = '견적 자료를 불러오지 못했습니다';
+      const box = document.getElementById("llq-list");
+      if (box) box.textContent = "견적 자료를 불러오지 못했습니다.";
     });
 })();

@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/serif-kr-sub.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css?v=ae3a64c9">
-<link rel="stylesheet" href="assets/css/lowest-lease-quote.css?v=e9f7117771">
+<link rel="stylesheet" href="assets/css/lowest-lease-quote.css?v=84953cb273">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -25,6 +25,7 @@
   <div class="sh-act"><span class="vc vc-m" data-vc="https://abacus.jasoncameron.dev" data-vc-ns="insightbenz-co-kr" data-vc-range="today" hidden title="오늘(한국 시간 0시부터) 이 사이트 페이지 조회 수 · 새로고침·재방문 포함"><i class="vc-dot" aria-hidden="true"></i><span class="vc-l">오늘<span class="vc-l2"> 방문수</span></span> <span class="vc-c"><b class="vc-n"></b>명</span></span><a class="sh-kakao" href="https://open.kakao.com/o/szZ4Y5Ci" data-href="kakaoUrl" data-optional="kakaoUrl" target="_blank" rel="noopener" aria-label="카톡 상담 (카카오톡 오픈채팅, 새 탭)"><svg class="kk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.87 5.37 4.68 6.78l-.95 3.47a.4.4 0 0 0 .6.44L10.4 19.1c.52.06 1.05.09 1.6.09 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>카톡 상담</span></a><a class="sh-cta" href="consult.html">상담 신청</a></div>
 </div></header>
 
+<main id="main">
 <section class="phero llq-hero"><div class="wrap">
 <nav class="crumbs" aria-label="현재 위치"><a href="index.html">홈</a><span>/</span><span aria-current="page">최저가 리스 견적</span></nav>
 <p class="kicker">Lowest lease quote</p>
@@ -32,63 +33,18 @@
 <p class="lead">참고용 견적입니다. 실제 조건은 상담 시 확정됩니다.</p>
 <p class="llq-callout"><strong>할인 기준</strong> — 2026년 12월 1일부터 12월 31일까지 KB·하나캐피탈 특별 고잔가 전용 현금이 아래 월 납입료에 이미 반영되어 있습니다. 일반 현금 할인 및 메르세데스-벤츠 금융 할인·무이자와는 중복되지 않습니다. <strong>이 할인은 2026년 12월 31일까지이며, 월 말 이후에는 조건이 바뀔 수 있습니다.</strong> KB캐피탈 운용리스 · ver 26.12.01.</p>
 </div></section>
-<section class="section" id="models"><div class="wrap">
-<header class="sec-head"><div><p class="eyebrow">Models</p><h2>차종을 고르면 할인이 반영된 월 납입료가 바로 나옵니다</h2></div></header>
-<p class="muted" style="margin:0 0 18px">카드의 ‘월 ○○원~’은 보증금·선납금 0원 기준, 기간·약정거리에 따른 최저 월 납입료입니다. 판매가는 정가에서 고잔가 전용 할인을 뺀 금액입니다.</p>
-<div class="llq-cards" id="llq-cards"></div>
+
+<div class="llq-bar"><div class="wrap">
+  <div class="llq-row" id="row-series"><span class="lab">차종</span><div class="chips"></div></div>
+  <div class="llq-row" id="row-term"><span class="lab">기간</span><div class="chips"></div></div>
+  <div class="llq-row" id="row-km"><span class="lab">거리</span><div class="chips"></div></div>
+</div></div>
+
+<section class="section" id="quotes" style="padding-top:16px"><div class="wrap">
+  <p class="note" style="margin:0 0 10px">선택한 기간·거리, 보증금·선납금 0원 기준 월 납입료가 낮은 순입니다. 행을 누르면 잔가·판매가와 보증금·선납금을 확인할 수 있습니다. 판매가는 정가에서 고잔가 전용 할인을 뺀 금액입니다.</p>
+  <ol class="llq-list" id="llq-list"></ol>
 </div></section>
-<section class="section alt" id="llq-dash"><div class="wrap">
-<div class="llq-dash">
-  <aside class="llq-side">
-    <img id="car-img" src="assets/img/models/e-class-side-560.webp" alt="선택한 차종 외관">
-    <p class="kicker" style="margin:0 0 4px">차종</p>
-    <h2 id="car-name">E 300 4MATIC Exclusive</h2>
-    <p class="muted" id="car-meta" style="margin:0 0 8px;font-size:13.5px">27MY · 가솔린</p>
-    <p class="note" id="car-ko">더 뉴 메르세데스-벤츠 E-클래스 · 당사명의</p>
-    <label class="note" for="model">차종 선택</label>
-    <select id="model" aria-label="차종"></select>
-  </aside>
-  <div>
-    <section class="llq-pay" id="result" aria-live="polite" aria-label="월 납입료 결과">
-      <p class="kicker">월 납입료</p>
-      <p class="pay num" id="monthly">—</p>
-      <p class="note" id="monthly-note" style="margin:12px 0 0">월 리스료와 동일 · 자동차세 미포함 · 할인 반영 기준</p>
-    </section>
-    <div class="llq-sliders">
-      <div class="llq-sl">
-        <div class="row"><span class="muted" style="font-size:11.5px;letter-spacing:.12em">리스기간</span><b id="term-val">48개월</b></div>
-        <input type="range" id="term" min="36" max="60" step="12" value="48" aria-label="리스기간">
-        <div class="llq-ticks"><span>36</span><span>48</span><span>60</span></div>
-      </div>
-      <div class="llq-sl">
-        <div class="row"><span class="muted" style="font-size:11.5px;letter-spacing:.12em">약정거리(연)</span><b class="num" id="km-val">30,000 km</b></div>
-        <input type="range" id="km" min="10000" max="30000" step="5000" value="30000" aria-label="약정거리">
-        <div class="llq-ticks"><span>10,000</span><span>20,000</span><span>30,000</span></div>
-      </div>
-      <div class="llq-sl">
-        <div class="row"><span class="muted" style="font-size:11.5px;letter-spacing:.12em">보증금</span><b id="dep-val">0%</b></div>
-        <input type="range" id="deposit" min="0" max="30" step="10" value="0" aria-label="보증금 비율">
-        <div class="llq-ticks"><span>0%</span><span>10%</span><span>20%</span><span>30%</span></div>
-      </div>
-      <div class="llq-sl">
-        <div class="row"><span class="muted" style="font-size:11.5px;letter-spacing:.12em">선납금</span><b id="pre-val">0%</b></div>
-        <input type="range" id="prepay" min="0" max="30" step="10" value="0" aria-label="선납금 비율">
-        <div class="llq-ticks"><span>0%</span><span>10%</span><span>20%</span><span>30%</span></div>
-      </div>
-    </div>
-    <dl class="llq-tiles">
-      <div><dt>잔존가치</dt><dd class="num" id="rv-amt">—</dd></div>
-      <div><dt>잔존가치율</dt><dd class="num" id="rv-rate">—</dd></div>
-      <div><dt>정가 → 판매가</dt><dd class="num" id="list-price">—</dd></div>
-      <div><dt>차량판매금액</dt><dd class="num" id="sale-price">—</dd></div>
-    </dl>
-    <p class="note" id="disc-line" style="margin-top:14px"></p>
-    <p class="note">등록세·취득세·부대비용 포함 · 공채 불포함</p>
-    <p class="note" style="margin-top:8px">메르세데스-벤츠 공식 파트너</p>
-    <a class="btn" href="consult.html" style="margin-top:14px">상담 신청</a>
-  </div>
-</div>
-</div></section>
+</main>
 
 <footer class="sf"><div class="wrap">
   <div class="sf-top"><p class="sf-word"><b>차민재</b> <span>Mercedes-Benz 모터원 고양전시장</span></p>
@@ -101,7 +57,7 @@
   <p class="sf-legal">가격·혜택·재고는 표시된 기준일의 정보이며 최종 조건은 상담으로 확인해 주세요. 권장 소비자가 기준: 2026년 11월 17일 메르세데스-벤츠 코리아 공식 가격표(권장 소비자가) (가격표에 없는 트림은 2026년 7월 1일 26MY 가격표). 차량 사진·상표·카탈로그의 권리는 메르세데스-벤츠 및 각 권리자에게 있습니다. 이 사이트는 영업 담당자가 개인적으로 운영하는 안내 사이트입니다.<br>© <span id="year">2026</span> <span data-ph="name">차민재</span> <span data-ph="title">팀장</span> · <span data-ph="dealer">메르세데스-벤츠 공식 파트너</span> <span data-ph="branch">모터원 고양전시장</span> · <a href="policy.html">콘텐츠·정보 이용 안내</a></p>
 </div></footer>
 <div class="fab" aria-label="빠른 상담"><a class="fab-call" href="tel:01049215059" data-href="phone" data-optional="phone"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>전화</span></a><a class="fab-kakao" href="https://open.kakao.com/o/szZ4Y5Ci" data-href="kakaoUrl" data-optional="kakaoUrl" target="_blank" rel="noopener" aria-label="카톡 상담 (새 탭)"><svg class="kk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.87 5.37 4.68 6.78l-.95 3.47a.4.4 0 0 0 .6.44L10.4 19.1c.52.06 1.05.09 1.6.09 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>카톡</span></a></div>
-<script src="assets/js/lowest-lease-quote.js?v=e9f7117771" defer></script>
+<script src="assets/js/lowest-lease-quote.js?v=84953cb273" defer></script>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js"></script>
 <script src="assets/js/visitors.js" defer></script>
