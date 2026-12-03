@@ -1,5 +1,5 @@
 (function () {
-  const JSON_URL = "data/lowest-lease-quotes.json?v=1bdeb65cf7";
+  const JSON_URL = "data/lowest-lease-quotes.json?v=db3376918a";
   const won = (n) => Number(n).toLocaleString("ko-KR") + "원";
   const wonN = (n) => Number(n).toLocaleString("ko-KR");
   const pct = (r) => (Math.round(Number(r) * 1000) / 10).toFixed(1) + "%";
@@ -105,7 +105,8 @@
       const ratePct = Math.round(m.discount_rate * 1000) / 10;
       note.textContent =
         "잔가 " + won(q.residual) + " (" + pct(q.residual_rate) + ") · 정가 " + won(m.list_price) +
-        " → 판매가 " + won(m.sale_price) + " (고잔가 전용 현금 " + ratePct + "% 반영)";
+        " → 할인 " + won(m.discount_amount) + " → 판매가 " + won(m.sale_price) +
+        " (고잔가 전용 현금 " + ratePct + "% 반영)";
     }
     box.appendChild(note);
 
