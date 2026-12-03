@@ -18,7 +18,7 @@
   color-scheme:light; background:var(--bg); color:var(--text);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:170px;background:var(--ink)}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 16px);background:var(--ink)}
 body{margin:0;font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.7;font-size:15.5px;word-break:keep-all;overflow-wrap:anywhere;padding-bottom:0}
 img,svg{max-width:100%;height:auto;display:block}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
@@ -43,9 +43,15 @@ p{margin:0 0 1em}
 .lead{font-size:17px;color:var(--text-2);max-width:44em;line-height:1.75}
 .note{font-size:13px;color:var(--muted);margin-top:10px}
 
-/* ---------- header: logo · one-row menu · 상담 신청 (solid dark, sticky) ---------- */
+/* ---------- header: logo · menu · 방문수 · 카톡 상담 · 상담 신청 (sticky)
+   Nine items (incl. 최저가 리스 견적) stay on a two-row header at every width so
+   labels, the visitor badge and the header CTAs never collide. No horizontal
+   menu scroll — wrap on narrow viewports instead. ---------- */
 :root{--hh:104px}
-@media(min-width:1180px){:root{--hh:72px}}
+@media(max-width:850px){:root{--hh:156px}}
+@media(max-width:719px){:root{--hh:146px}}
+@media(max-width:419px){:root{--hh:138px}}
+@media(max-width:379px){:root{--hh:180px}}
 .sh{position:sticky;top:0;z-index:80;background:#0e0e10;border-bottom:1px solid #2b2b30;color:#fff}
 .sh-in{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo cta" "menu menu";align-items:center;column-gap:12px;padding:0 16px}
 .wordmark{grid-area:logo;display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;color:#fff;height:56px;min-width:0}
@@ -55,27 +61,20 @@ p{margin:0 0 1em}
 .sh-cta{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--champ);color:#0e0e10;font-weight:700;font-size:14.5px;text-decoration:none;white-space:nowrap;border:1px solid var(--champ)}
 .sh-cta:hover{background:#e3d2ad;border-color:#e3d2ad}
 .sh-cta[aria-current="page"]{box-shadow:0 0 0 2px #0e0e10,0 0 0 4px var(--champ)}
-.menu{grid-area:menu;display:flex;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -16px;padding:0 10px;border-top:1px solid #222226;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 24px),transparent)}
-.menu::-webkit-scrollbar{display:none}
-.menu a{position:relative;flex:none;display:flex;align-items:center;height:47px;padding:0 10px;font-size:15px;font-weight:600;color:#e6e3dc;text-decoration:none;white-space:nowrap}
-.menu a::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;background:transparent;border-radius:2px 2px 0 0}
+.menu{grid-area:menu;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:flex-start;gap:0 2px;overflow:visible;margin:0 -16px;padding:0 10px;border-top:1px solid #222226}
+.menu a{position:relative;flex:none;display:flex;align-items:center;height:44px;padding:0 9px;font-size:14.5px;font-weight:600;color:#e6e3dc;text-decoration:none;white-space:nowrap}
+.menu a::after{content:"";position:absolute;left:9px;right:9px;bottom:0;height:3px;background:transparent;border-radius:2px 2px 0 0}
 .menu a:hover{color:#fff}
 .menu a:hover::after{background:#5d5b55}
 .menu a[aria-current="page"]{color:#fff;font-weight:800}
 .menu a[aria-current="page"]::after{background:var(--champ)}
 .menu a:focus-visible,.sh-cta:focus-visible,.wordmark:focus-visible{outline:2px solid var(--champ);outline-offset:-2px}
 @media(max-width:380px){.wordmark span{display:none}}
-@media(min-width:1180px){
-  .sh-in{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"logo menu cta";column-gap:28px;padding:0 32px;height:72px}
-  .wordmark{height:72px}
-  .menu{margin:0;padding:0;border-top:0;justify-content:center;gap:6px;-webkit-mask-image:none;mask-image:none;overflow:visible}
-  .menu a{height:72px;font-size:16.5px;padding:0 12px}
-  .menu a::after{left:12px;right:12px;bottom:14px;height:2px}
-  .sh-cta{min-height:44px;padding:0 22px;font-size:15.5px}
-}
-@media(min-width:1180px) and (max-width:1399px){.menu{gap:2px}.menu a{padding:0 10px}.menu a::after{left:10px;right:10px}} /* 8 menu items incl. 출고 갤러리 fit one row from 1180px */
-@media(min-width:1400px){.menu{gap:8px}.menu a{font-size:17px}}
+@media(max-width:420px){.menu a{height:40px;padding:0 7px;font-size:13.5px}.menu a::after{left:7px;right:7px}}
+@media(min-width:720px){.menu{gap:4px;padding:0 12px;margin:0}.menu a{height:47px;padding:0 8px;font-size:14.5px}.menu a::after{left:8px;right:8px}}
+@media(min-width:855px){.menu{justify-content:center}}
+@media(min-width:1000px){.menu{gap:6px}.menu a{padding:0 11px;font-size:15.5px}.menu a::after{left:11px;right:11px}}
+@media(min-width:1100px){.menu{gap:8px}.menu a{padding:0 12px;font-size:16px}.menu a::after{left:12px;right:12px}}
 
 /* ---------- floating call / kakao ---------- */
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:90;display:flex;flex-direction:column;gap:10px}
@@ -83,7 +82,7 @@ p{margin:0 0 1em}
 .fab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .fab-call{background:#f4f2ee;color:#0e0e10;border:1px solid #d9d4ca}
 .fab-kakao{background:#fee500;color:#191600}
-@media(max-width:640px){.fab{right:10px;gap:8px}.fab a{width:50px;height:50px;font-size:10px}.fab svg{width:18px;height:18px}.sf{padding-bottom:calc(130px + env(safe-area-inset-bottom))}}
+@media(max-width:640px){.fab{right:10px;gap:8px}.fab a{width:50px;height:50px;font-size:10px}.fab svg{width:18px;height:18px}}
 @media(min-width:1180px){.fab{right:24px;bottom:24px}}
 /* ---------- bands & heroes ---------- */
 .band,.section{padding:72px 0;background:var(--bg);color:var(--text)}
@@ -451,7 +450,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(max-width:420px){.sstats b{font-size:22px}.sbad{max-width:52%}}
 
 /* ---------- footer ---------- */
-.sf{background:#09090b;color:#bdb9b0;padding:64px 0 40px;font-size:14px;border-top:1px solid #26262b}
+.sf{background:#09090b;color:#bdb9b0;padding:64px 0 40px;padding-bottom:calc(40px + 132px + env(safe-area-inset-bottom, 0px));font-size:14px;border-top:1px solid #26262b}
 .sf-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:28px;border-bottom:1px solid #26262b}
 .sf-word{margin:0;color:#f7f5f0} .sf-word b{font-family:var(--serif);font-size:24px;letter-spacing:.06em;margin-right:8px} .sf-word span{font-size:12px;letter-spacing:.12em;color:#a19f9a}
 .sf-tag{margin:0;font-family:var(--serif);color:var(--champ);font-size:16px}
@@ -617,9 +616,10 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .field input[type=file]::file-selector-button{font:inherit;font-size:13.5px;font-weight:600;margin-right:12px;padding:6px 12px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);color:var(--head);cursor:pointer}
 .check .req{color:var(--head)}
 
-/* ---------- 방문자 badge (GoatCounter; build/site.py VC_BADGE). Desktop ≥1180: inside the menu, right after 차민재 팀장 (.vc-d).
-   Mobile/tablet <1180: top row, left of 상담 신청 (.vc-m). Both hidden until assets/js/visitors.js gets a real count. ---------- */
-.sh-act{grid-area:cta;display:flex;align-items:center;gap:10px;min-width:0}
+/* ---------- 방문자 badge (build/site.py VC_BADGE). Always in the header top row,
+   left of 카톡 상담 / 상담 신청 (.vc-m). .vc-d (legacy, in the menu) stays hidden so
+   the 9-item menu never collides with the badge. Hidden until visitors.js has a count. ---------- */
+.sh-act{grid-area:cta;display:flex;align-items:center;justify-content:flex-end;gap:10px;min-width:0;flex-wrap:nowrap}
 .vc{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px 0 10px;border:1px solid #3a3934;border-radius:999px;background:#16161a;font-size:12.5px;line-height:1;color:#d6d2c8;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.01em;flex:none}
 .vc[hidden]{display:none!important}
 .vc b{color:#fff;font-weight:700;margin-left:1px}
@@ -631,15 +631,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .vc-d{display:none!important}
 @media(max-width:520px){.sh-in:has(.vc-m:not([hidden])) .wordmark span{display:none}.vc{height:28px;padding:0 9px 0 8px;font-size:12px}.sh-act{gap:8px}}
 @media(max-width:359px){.vc-l2{display:none}}
-@media(min-width:1180px){
-  .vc-m{display:none!important}
-  .vc-d:not([hidden]){display:inline-flex!important;align-self:center;height:30px;margin-left:6px}
-}
-/* one-row header with the badge in the menu: tighten gaps on 1180–1399, compact label ("오늘 N명") on 1180–1279.
-   11~12월 라벨이 한 글자 더 길어져 패딩을 조금 더 줄였다. */
-@media(min-width:1180px) and (max-width:1399px){.sh-in:has(.vc-d:not([hidden])){column-gap:12px;padding:0 20px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 4px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:4px;right:4px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:1px}}
-@media(min-width:1180px) and (max-width:1279px){.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 2px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:2px;right:2px}.vc-d .vc-l2{display:none}.vc-d:not([hidden]){margin-left:2px;padding:0 8px 0 7px}}
-@media(min-width:1400px){.sh-in:has(.vc-d:not([hidden])) .menu{gap:8px}}
+/* .vc-d remains display:none (rule above). .vc-m stays in .sh-act at every width. */
 /* ---------- home hero v5: whole car visible at every viewport (images from build/hero_derive.py) ---------- */
 @media(max-width:899px){
   .home-hero{flex-direction:column;align-items:stretch;min-height:0}
@@ -906,12 +898,9 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(max-width:1179px){.sh-act{gap:8px}.sh-kakao{min-height:38px;padding:0 12px;font-size:14px}.sh-cta{padding:0 14px}}
 @media(max-width:520px){.sh-kakao{min-height:36px;padding:0 10px;gap:5px;font-size:13px}.sh-kakao .kk-ic{width:16px;height:16px}.sh-cta{min-height:36px;padding:0 12px;font-size:13.5px}}
 @media(max-width:400px){.sh-kakao{padding:0 9px;gap:4px;font-size:12.5px}.sh-cta{padding:0 10px;font-size:13px}.sh-act{gap:6px}}
-@media(min-width:1180px){.sh-kakao{min-height:44px;padding:0 18px;font-size:15.5px}.sh-act{gap:10px}}
+@media(min-width:900px){.sh-kakao{min-height:42px;padding:0 16px;font-size:15px}.sh-cta{min-height:42px;padding:0 18px;font-size:15px}.sh-act{gap:10px}}
 @media(max-width:420px){.wordmark b{font-size:17px;flex:none}.vc-m .vc-l2{display:none}.vc{padding:0 8px 0 7px;gap:5px}}
-@media(min-width:1180px) and (max-width:1399px){.sh-kakao{min-height:42px;padding:0 12px;gap:5px;font-size:14.5px}.sh-in:has(.vc-d:not([hidden])) .sh-cta{padding:0 14px;font-size:14.5px;min-height:42px}.sh-act{gap:8px}}
 @media(max-width:380px){.wordmark b{font-size:16px;letter-spacing:.03em}.sh-act{gap:5px}}
-@media(min-width:1180px) and (max-width:1279px){.sh-in:has(.vc-d:not([hidden])){padding:0 16px;column-gap:14px}.sh-kakao{padding:0 10px}.sh-in:has(.vc-d:not([hidden])) .sh-cta{padding:0 12px}.sh-act{gap:6px}}
-@media(min-width:1400px){.sh-kakao{min-height:44px;padding:0 14px;font-size:15px}.sh-in:has(.vc-d:not([hidden])) .menu{gap:2px}.sh-in:has(.vc-d:not([hidden])) .menu a{padding:0 6px}.sh-in:has(.vc-d:not([hidden])) .menu a::after{left:6px;right:6px}.sh-in:has(.vc-d:not([hidden])){column-gap:16px}}
 @media(max-width:339px){.sh-kakao{padding:0;width:36px;justify-content:center}.sh-kakao span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sh-kakao .kk-ic{width:18px;height:18px}}
 
 /* 이달의 신차 — GLC · CLA · GLB electric (build/newcars.py): home #new-cars block + new-cars.html */
