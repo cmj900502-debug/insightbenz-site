@@ -35,13 +35,18 @@
     ) || null;
   }
 
+  const DEFAULT_TERM = 60;
+  const DEFAULT_KM = 10000;
+  const DEFAULT_DEP = 20;
+  const DEFAULT_PRE = 0;
+
   let data = null;
   let series = "전체";
-  let term = 48;
-  let km = 30000;
+  let term = DEFAULT_TERM;
+  let km = DEFAULT_KM;
   let openId = null;
-  let dep = 0;
-  let pre = 0;
+  let dep = DEFAULT_DEP;
+  let pre = DEFAULT_PRE;
 
   function chipRow(rowId, values, format, current, onpick) {
     const box = document.querySelector("#" + rowId + " .chips");
@@ -160,9 +165,8 @@
   function renderList() {
     const models = data.models.filter((m) => series === "전체" || seriesOf(m) === series);
     const rows = models.map((m) => {
-      const rankQ = findQuote(m, term, km, 0, 0);
-      const q = m.id === openId ? findQuote(m, term, km, dep, pre) : rankQ;
-      return { m, rankQ, q, monthly: rankQ ? rankQ.monthly : Infinity };
+      const q = findQuote(m, term, km, dep, pre);
+      return { m, q, monthly: q ? q.monthly : Infinity };
     }).sort((a, b) => a.monthly - b.monthly);
 
     const box = document.getElementById("llq-list");
@@ -177,9 +181,9 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.setAttribute("aria-expanded", row.m.id === openId ? "true" : "false");
-      const listPay = row.rankQ
-        ? '<span class="llq-pay">' + wonN(row.rankQ.monthly) + "<small>원</small></span>"
-        : '<span class="llq-empty">견적 없음</span>';
+      const listPay = row.q
+        ? '<span class="llq-pay">' + wonN(row.q.monthly) + "<small>원</small></span>"
+        : '<span class="llq-empty">한도 초과</span>';
       let sub = esc(row.m.my) + " · " + esc(row.m.name_ko) + " · 판매가 " + won(row.m.sale_price);
       if (row.m.id === openId) {
         const dAmt = saleShare(row.m.sale_price, dep);
@@ -193,12 +197,8 @@
       btn.addEventListener("click", () => {
         if (openId === row.m.id) {
           openId = null;
-          dep = 0;
-          pre = 0;
         } else {
           openId = row.m.id;
-          dep = 0;
-          pre = 0;
         }
         renderList();
       });
@@ -210,13 +210,13 @@
 
   function renderBar() {
     chipRow("row-series", ["전체", "E", "GLB", "GLC", "GLE", "GLS", "S"], (v) => v, series, (v) => {
-      series = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+      series = v; openId = null; dep = DEFAULT_DEP; pre = DEFAULT_PRE; renderBar(); renderList();
     });
     chipRow("row-term", data.terms, (v) => v + "개월", term, (v) => {
-      term = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+      term = v; openId = null; dep = DEFAULT_DEP; pre = DEFAULT_PRE; renderBar(); renderList();
     });
     chipRow("row-km", data.kms, (v) => (v / 10000) + "만", km, (v) => {
-      km = v; openId = null; dep = 0; pre = 0; renderBar(); renderList();
+      km = v; openId = null; dep = DEFAULT_DEP; pre = DEFAULT_PRE; renderBar(); renderList();
     });
   }
 
