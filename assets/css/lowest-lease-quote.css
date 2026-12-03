@@ -45,3 +45,14 @@
   .llq-detail{padding:0 8px 22px 52px}
   .llq-row button{padding:6px 14px;font-size:13.5px}
 }
+
+@media(max-width:719px){
+  .llq-hero{padding:16px 0 12px}
+  .llq-hero h1{margin:0 0 8px}
+  .llq-hero .lead{margin:0 0 10px}
+  .llq-callout{padding:10px 12px;font-size:13px;line-height:1.55}
+  .llq-bar{padding:8px 0}
+  .llq-row{margin:0 0 5px;gap:6px}
+  .llq-row .lab{width:2em;letter-spacing:.04em}
+  .llq-row button{padding:4px 8px;font-size:12px}
+}
