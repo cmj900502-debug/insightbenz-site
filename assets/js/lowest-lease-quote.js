@@ -7,6 +7,17 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 
+  /* 보증금·선납금: 차량판매금액(할인 반영가) × 비율, 1,000원 단위 올림. 0%는 0원. */
+  function excelRoundupThousand(x) {
+    if (x <= 0) return 0;
+    return Math.ceil(x / 1000 - 1e-12) * 1000;
+  }
+  function saleShare(sale, pct) {
+    if (!pct) return 0;
+    return excelRoundupThousand(sale * (pct / 100));
+  }
+  const approx = (n) => "≈ " + won(n);
+
   const seriesOf = (m) => {
     const s = (m.name + " " + m.name_ko).toUpperCase();
     if (s.includes("S-클래스") || s.includes("S 63") || m.image === "s-class") return "S";
@@ -46,17 +57,21 @@
   }
 
   function detailSegs(m, q) {
-    const mk = (label, values, format, current, kind) => {
+    const depAmt = saleShare(m.sale_price, dep);
+    const preAmt = saleShare(m.sale_price, pre);
+    const mk = (label, values, current, kind) => {
       const wrap = document.createElement("div");
       wrap.className = "llq-dseg";
       const b = document.createElement("b");
       b.textContent = label;
       wrap.appendChild(b);
       values.forEach((v) => {
+        const amt = saleShare(m.sale_price, v);
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.textContent = format(v);
         btn.setAttribute("aria-pressed", v === current ? "true" : "false");
+        btn.setAttribute("aria-label", label + " " + v + "% " + approx(amt));
+        btn.innerHTML = '<span class="pct">' + v + '%</span><span class="amt">' + approx(amt) + '</span>';
         btn.addEventListener("click", (e) => {
           e.stopPropagation();
           if (kind === "dep") dep = v;
@@ -100,8 +115,13 @@
     cond.textContent = term + "개월 · 연 " + Number(km).toLocaleString("ko-KR") + " km · 자동차세 미포함 · 등록세·취득세·부대비용 포함 · 공채 불포함";
     box.appendChild(cond);
 
-    box.appendChild(mk("보증금", data.deposit_pcts, (v) => v + "%", dep, "dep"));
-    box.appendChild(mk("선납금", data.prepay_pcts, (v) => v + "%", pre, "pre"));
+    box.appendChild(mk("보증금", data.deposit_pcts, dep, "dep"));
+    box.appendChild(mk("선납금", data.prepay_pcts, pre, "pre"));
+
+    const sum = document.createElement("p");
+    sum.className = "llq-sum";
+    sum.textContent = "보증금 " + dep + "% · " + approx(depAmt) + " + 선납금 " + pre + "% · " + approx(preAmt) + " = 합계 " + approx(depAmt + preAmt) + " (판매가 기준)";
+    box.appendChild(sum);
 
     const partner = document.createElement("p");
     partner.className = "note";
@@ -140,11 +160,16 @@
       const listPay = row.rankQ
         ? '<span class="llq-pay">' + wonN(row.rankQ.monthly) + "<small>원</small></span>"
         : '<span class="llq-empty">견적 없음</span>';
+      let sub = esc(row.m.my) + " · " + esc(row.m.name_ko) + " · 판매가 " + won(row.m.sale_price);
+      if (row.m.id === openId) {
+        const dAmt = saleShare(row.m.sale_price, dep);
+        const pAmt = saleShare(row.m.sale_price, pre);
+        sub += " · 보증금 " + dep + "% " + approx(dAmt) + " · 선납금 " + pre + "% " + approx(pAmt);
+      }
       btn.innerHTML =
         '<span class="llq-rank">' + (i + 1) + "</span>" +
         "<span><span class=\"llq-name\">" + esc(row.m.name) + "</span>" +
-        '<p class="llq-sub">' + esc(row.m.my) + " · " + esc(row.m.name_ko) +
-        " · 판매가 " + won(row.m.sale_price) + "</p></span>" + listPay;
+        '<p class="llq-sub">' + sub + "</p></span>" + listPay;
       btn.addEventListener("click", () => {
         if (openId === row.m.id) {
           openId = null;
