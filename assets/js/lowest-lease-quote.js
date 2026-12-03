@@ -1,5 +1,5 @@
 (function () {
-  const JSON_URL = "data/lowest-lease-quotes.json?v=db3376918a";
+  const JSON_URL = "data/lowest-lease-quotes.json?v=7a5eda89ea";
   const won = (n) => Number(n).toLocaleString("ko-KR") + "원";
   const wonN = (n) => Number(n).toLocaleString("ko-KR");
   const pct = (r) => (Math.round(Number(r) * 1000) / 10).toFixed(1) + "%";
@@ -65,12 +65,23 @@
       const b = document.createElement("b");
       b.textContent = label;
       wrap.appendChild(b);
+      const steps = m.pct_steps || [0, 10, 20, 30];
       values.forEach((v) => {
         const amt = saleShare(m.sale_price, v);
         const btn = document.createElement("button");
         btn.type = "button";
         btn.setAttribute("aria-pressed", v === current ? "true" : "false");
-        btn.setAttribute("aria-label", label + " " + v + "% " + approx(amt));
+        if (steps.indexOf(v) < 0) {
+          btn.disabled = true;
+          btn.className = "is-off";
+          btn.setAttribute("aria-label", label + " " + v + "% 견적 미제공");
+          btn.innerHTML = '<span class="pct">' + v + '%</span><span class="amt">미제공</span>';
+          wrap.appendChild(btn);
+          return;
+        }
+        const otherQ = kind === "dep" ? findQuote(m, term, km, v, pre) : findQuote(m, term, km, dep, v);
+        if (!otherQ) btn.className = "is-over";
+        btn.setAttribute("aria-label", label + " " + v + "% " + approx(amt) + (otherQ ? "" : " (현재 조합은 한도 초과)"));
         btn.innerHTML = '<span class="pct">' + v + '%</span><span class="amt">' + approx(amt) + '</span>';
         btn.addEventListener("click", (e) => {
           e.stopPropagation();
@@ -90,7 +101,7 @@
     const pay = document.createElement("p");
     pay.className = "pay num";
     if (!q) {
-      pay.textContent = "이 조합은 한도를 넘어 견적을 낼 수 없습니다";
+      pay.textContent = "한도 초과";
     } else {
       pay.innerHTML = wonN(q.monthly) + "<small>원 / 월</small>";
     }
@@ -100,7 +111,7 @@
     note.className = "note";
     note.style.margin = "0";
     if (!q) {
-      note.textContent = "보증금·선납금 비율을 낮추면 월 납입료를 확인할 수 있습니다. 숫자를 추정하지 않습니다.";
+      note.textContent = "선택한 보증금·선납금 조합은 한도를 초과해 견적이 제공되지 않습니다. 비율을 낮춰 주세요.";
     } else {
       const ratePct = Math.round(m.discount_rate * 1000) / 10;
       note.textContent =
@@ -113,11 +124,19 @@
     const cond = document.createElement("p");
     cond.className = "note";
     cond.style.margin = "4px 0 0";
-    cond.textContent = term + "개월 · 연 " + Number(km).toLocaleString("ko-KR") + " km · 자동차세 미포함 · 등록세·취득세·부대비용 포함 · 공채 불포함";
+    cond.textContent = term + "개월 · 연 " + Number(km).toLocaleString("ko-KR") + " km · 자동차세 미포함 · " +
+      (m.bond_included ? "등록세·취득세·공채 포함" : "등록세·취득세 포함 · 공채 불포함");
     box.appendChild(cond);
 
     box.appendChild(mk("보증금", data.deposit_pcts, dep, "dep"));
     box.appendChild(mk("선납금", data.prepay_pcts, pre, "pre"));
+    if ((m.pct_steps || []).indexOf(5) < 0) {
+      const stepNote = document.createElement("p");
+      stepNote.className = "note";
+      stepNote.style.margin = "8px 0 0";
+      stepNote.textContent = "이 트림은 보증금·선납금을 0·10·20·30% 단위로만 안내합니다(5% 단위 견적 미제공).";
+      box.appendChild(stepNote);
+    }
 
     const sum = document.createElement("p");
     sum.className = "llq-sum";
