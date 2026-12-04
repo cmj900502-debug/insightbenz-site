@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "source": "2026-12-03 차량 재고현황-메일.xlsx",
- "generated": "2026-12-04 18:39 KST",
+ "generated": "2026-12-04 21:51 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 64,
-  "combos": 321,
+  "combos": 322,
   "now_combos": 237,
-  "units": 4604,
+  "units": 4605,
   "now_units": 2965,
   "rows_in_file": 5326,
   "rows_used": 4590,
@@ -86,7 +86,7 @@
    "key": "green",
    "label": "그린",
    "hex": "#2f6b52",
-   "n": 4
+   "n": 5
   },
   {
    "key": "beige",
@@ -1132,6 +1132,170 @@
    "now_units": 9
   },
   {
+   "name": "GLE 450 4MATIC AMG Line",
+   "my": "MY27",
+   "classes": [
+    "GLE"
+   ],
+   "tag": "GLE",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "leather saddle brown / black",
+     "color": "black",
+     "now": 56,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 67
+      }
+     ],
+     "total": 123
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "leather saddle brown / black",
+     "color": "white",
+     "now": 47,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 36
+      }
+     ],
+     "total": 83
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 27,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 27
+      },
+      {
+       "month": "2027-03",
+       "label": "27년 3월",
+       "n": 1
+      }
+     ],
+     "total": 55
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "가죽, 마키아토 베이지/블랙",
+     "color": "white",
+     "now": 24,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 9
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
+      }
+     ],
+     "total": 34
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "Leather black",
+     "color": "black",
+     "now": 23,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 30
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 2
+      },
+      {
+       "month": "2027-03",
+       "label": "27년 3월",
+       "n": 1
+      }
+     ],
+     "total": 56
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "Leather black",
+     "color": "white",
+     "now": 13,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 13
+      },
+      {
+       "month": "2027-02",
+       "label": "27년 2월",
+       "n": 1
+      }
+     ],
+     "total": 27
+    },
+    {
+     "ext": "dark petrol non-metallic",
+     "int": "leather saddle brown / black",
+     "color": "green",
+     "now": 3,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 5
+    },
+    {
+     "ext": "dark petrol non-metallic",
+     "int": "가죽, 마키아토 베이지 / 블랙",
+     "color": "green",
+     "now": 1,
+     "sched": [
+      {
+       "month": "2026-12",
+       "label": "12월",
+       "n": 2
+      }
+     ],
+     "total": 3
+    },
+    {
+     "ext": "dark petrol non-metallic",
+     "int": "Leather black",
+     "color": "green",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 8,
+   "units": 387,
+   "now_units": 194
+  },
+  {
    "name": "AMG CLE 53 4MATIC+ Cabriolet",
    "my": "MY27",
    "classes": [
@@ -1285,156 +1449,6 @@
    "now_combos": 8,
    "units": 96,
    "now_units": 96
-  },
-  {
-   "name": "GLE 450 4MATIC AMG Line",
-   "my": "MY27",
-   "classes": [
-    "GLE"
-   ],
-   "tag": "GLE",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "leather saddle brown / black",
-     "color": "black",
-     "now": 56,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 67
-      }
-     ],
-     "total": 123
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "leather saddle brown / black",
-     "color": "white",
-     "now": 47,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 36
-      }
-     ],
-     "total": 83
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 27,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 27
-      },
-      {
-       "month": "2027-03",
-       "label": "27년 3월",
-       "n": 1
-      }
-     ],
-     "total": 55
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "가죽, 마키아토 베이지/블랙",
-     "color": "white",
-     "now": 24,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 9
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 1
-      }
-     ],
-     "total": 34
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "Leather black",
-     "color": "black",
-     "now": 23,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 30
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 2
-      },
-      {
-       "month": "2027-03",
-       "label": "27년 3월",
-       "n": 1
-      }
-     ],
-     "total": 56
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "Leather black",
-     "color": "white",
-     "now": 13,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 13
-      },
-      {
-       "month": "2027-02",
-       "label": "27년 2월",
-       "n": 1
-      }
-     ],
-     "total": 27
-    },
-    {
-     "ext": "dark petrol non-metallic",
-     "int": "leather saddle brown / black",
-     "color": "green",
-     "now": 3,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 5
-    },
-    {
-     "ext": "dark petrol non-metallic",
-     "int": "가죽, 마키아토 베이지 / 블랙",
-     "color": "green",
-     "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 2
-      }
-     ],
-     "total": 3
-    }
-   ],
-   "now_combos": 8,
-   "units": 386,
-   "now_units": 194
   },
   {
    "name": "AMG A 45 S 4MATIC+",
