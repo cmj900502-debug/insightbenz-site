@@ -7,6 +7,18 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 
+
+  /** 데이터 my만 사용. "26MY" → "MY26" (사이트 표기와 동일). 없으면 빈 문자열. */
+  function myLabel(m) {
+    const raw = (m && m.my != null) ? String(m.my).trim() : "";
+    if (!raw) return "";
+    const a = raw.match(/^(\d{2})MY$/i);
+    if (a) return "MY" + a[1];
+    const b = raw.match(/^MY\s*(\d{2})$/i);
+    if (b) return "MY" + b[1];
+    return raw;
+  }
+
   /* 보증금·선납금: 차량판매금액(할인 반영가) × 비율, 1,000원 단위 올림. 0%는 0원. */
   function excelRoundupThousand(x) {
     if (x <= 0) return 0;
@@ -101,7 +113,8 @@
     const box = document.createElement("div");
     box.className = "llq-detail is-open" + (q ? "" : " is-empty");
     box.setAttribute("role", "region");
-    box.setAttribute("aria-label", m.name + " 견적 상세");
+    const my = myLabel(m);
+    box.setAttribute("aria-label", m.name + (my ? " " + my : "") + " 견적 상세");
 
     const pay = document.createElement("p");
     pay.className = "pay num";
@@ -184,7 +197,8 @@
       const listPay = row.q
         ? '<span class="llq-pay">' + wonN(row.q.monthly) + "<small>원</small></span>"
         : '<span class="llq-empty">한도 초과</span>';
-      let sub = esc(row.m.my) + " · " + esc(row.m.name_ko) + " · 판매가 " + won(row.m.sale_price);
+      const my = myLabel(row.m);
+      let sub = esc(row.m.name_ko) + " · 판매가 " + won(row.m.sale_price);
       if (row.m.id === openId) {
         const dAmt = saleShare(row.m.sale_price, dep);
         const pAmt = saleShare(row.m.sale_price, pre);
@@ -192,7 +206,9 @@
       }
       btn.innerHTML =
         '<span class="llq-rank">' + (i + 1) + "</span>" +
-        "<span><span class=\"llq-name\">" + esc(row.m.name) + "</span>" +
+        "<span><span class=\"llq-name\">" + esc(row.m.name) +
+        (my ? ' <span class="llq-my">' + esc(my) + "</span>" : "") +
+        "</span>" +
         '<p class="llq-sub">' + sub + "</p></span>" + listPay;
       btn.addEventListener("click", () => {
         if (openId === row.m.id) {
