@@ -1213,24 +1213,15 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .s-owner-callout .s-owner-k{font-size:11px}
 }
 
-/* K2K: 홈 S클래스 할인 박스 · 포커스 S클래스 할인 카드 안에 직접 표시 */
-.s-owner-callout .s-owner-k2k{grid-column:1 / -1;margin-top:10px;padding:10px 12px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface-2)}
-.s-owner-callout .s-owner-k2k p{margin:0 0 4px;font-size:14px;line-height:1.45;color:var(--text-2)}
-.s-owner-callout .s-owner-k2k p:last-child{margin:0}
-.s-owner-callout .s-owner-k2k .k2k-t{font-weight:800;font-size:15px;color:var(--head);margin-bottom:6px}
+/* 홈 S클래스 박스: 재구매 할인 상세 */
+.s-owner-callout .s-owner-rebuy{grid-column:1 / -1;margin-top:10px;padding:10px 12px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface-2)}
+.s-owner-callout .s-owner-rebuy p{margin:0 0 4px;font-size:14px;line-height:1.45;color:var(--text-2)}
+.s-owner-callout .s-owner-rebuy p:last-child{margin:0}
+.s-owner-callout .s-owner-rebuy .rebuy-t{font-weight:800;font-size:15px;color:var(--head);margin-bottom:6px}
 @media(max-width:699px){
-  .s-owner-callout .s-owner-k2k{grid-row:4;margin-top:8px}
-  .s-owner-callout .s-owner-k2k p{font-size:13.5px}
-  .s-owner-callout .s-owner-k2k .k2k-t{font-size:14.5px}
-}
-.fp-k2k{margin:16px 0 18px;padding:14px 16px;border:1px solid var(--accent);border-left:4px solid var(--accent);border-radius:var(--r,8px);background:var(--surface)}
-.fp-k2k p{margin:0 0 4px;font-size:15px;line-height:1.45;color:var(--text-2)}
-.fp-k2k p:last-child{margin:0}
-.fp-k2k .k2k-t{font-weight:800;font-size:16px;color:var(--head);margin-bottom:6px}
-@media(max-width:699px){
-  .fp-k2k{margin:12px 0 14px;padding:12px 14px}
-  .fp-k2k p{font-size:14px}
-  .fp-k2k .k2k-t{font-size:15px}
+  .s-owner-callout .s-owner-rebuy{grid-row:4;margin-top:8px}
+  .s-owner-callout .s-owner-rebuy p{font-size:13.5px}
+  .s-owner-callout .s-owner-rebuy .rebuy-t{font-size:14.5px}
 }
 
 /* ---------- GLE 상세 실차 사진 그리드 (4:5, 차 전체가 보이게, 라이트박스) ---------- */
