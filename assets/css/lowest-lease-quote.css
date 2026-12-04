@@ -23,7 +23,7 @@
 .llq-list li:first-child .llq-rank{color:var(--champ);font-weight:700}
 .llq-name{font-weight:600;color:var(--head);font-size:15.5px;line-height:1.3}
 
-.llq-my{display:inline-block;margin-left:.4em;padding:1px 7px 0;border:1px solid rgba(201,180,138,.45);border-radius:999px;font-weight:600;font-size:10.5px;letter-spacing:.06em;color:var(--champ);vertical-align:middle;white-space:nowrap;line-height:1.6}
+.llq-my{display:inline-block;margin-left:.4em;padding:1px 7px 0;border:1px solid rgba(201,180,138,.45);border-radius:999px;font-weight:600;font-size:10.5px;letter-spacing:.02em;color:var(--champ);vertical-align:middle;white-space:nowrap;line-height:1.6}
 .llq-sub{font-size:12px;color:var(--muted);margin:3px 0 0}
 .llq-pay{font-family:var(--serif);font-size:20px;color:var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
 .llq-pay small{font-family:var(--sans);font-size:11.5px;color:var(--muted);font-weight:600;margin-left:2px}

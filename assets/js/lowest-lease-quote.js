@@ -13,9 +13,9 @@
     const raw = (m && m.my != null) ? String(m.my).trim() : "";
     if (!raw) return "";
     const a = raw.match(/^(\d{2})MY$/i);
-    if (a) return "MY" + a[1];
+    if (a) return a[1] + "년식";
     const b = raw.match(/^MY\s*(\d{2})$/i);
-    if (b) return "MY" + b[1];
+    if (b) return b[1] + "년식";
     return raw;
   }
 
