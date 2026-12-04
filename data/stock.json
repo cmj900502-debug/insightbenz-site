@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "source": "2026-12-03 차량 재고현황-메일.xlsx",
- "generated": "2026-12-03 21:45 KST",
+ "generated": "2026-12-04 09:29 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -16,7 +16,7 @@
   "models": 63,
   "combos": 321,
   "now_combos": 235,
-  "units": 4603,
+  "units": 4604,
   "now_units": 2962,
   "rows_in_file": 5326,
   "rows_used": 4587,
@@ -3730,10 +3730,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 3
       }
      ],
-     "total": 2
+     "total": 3
     },
     {
      "ext": "폴라 화이트",
@@ -3779,7 +3779,7 @@
     }
    ],
    "now_combos": 0,
-   "units": 15,
+   "units": 16,
    "now_units": 0
   },
   {
