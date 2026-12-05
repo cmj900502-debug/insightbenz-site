@@ -245,7 +245,7 @@
     },
     {
       "model": "GLE 350 4MATIC",
-      "cash": "10%",
+      "cash": "14%",
       "fin": "—",
       "monthly": "24개월"
     },
@@ -263,19 +263,19 @@
     },
     {
       "model": "GLE 450 d 4MATIC Coupé",
-      "cash": "12%",
+      "cash": "19%",
       "fin": "—",
       "monthly": "24개월"
     },
     {
       "model": "GLS 450 4MATIC AMG Line / GLS 580 4MATIC",
-      "cash": "8% / 9%",
+      "cash": "12% / 13%",
       "fin": "—",
       "monthly": "24개월"
     },
     {
       "model": "Mercedes-Maybach GLS 600",
-      "cash": "5%",
+      "cash": "9%",
       "fin": "—",
       "monthly": "24개월"
     },
@@ -405,14 +405,14 @@
     {
       "model": "Mercedes-AMG GLE 53 4MATIC+ SUV · 쿠페",
       "cells": [
-        "8% / 5%",
+        "14% / 14%",
         "24/36/48개월"
       ]
     },
     {
       "model": "Mercedes-AMG GLS 63 4MATIC+",
       "cells": [
-        "1%",
+        "5%",
         "24/36/48개월"
       ]
     },
@@ -433,7 +433,7 @@
   ],
   "maybach": {
     "models": "MY26 Mercedes-Maybach S 680 · GLS 600 (GLS 600 MANUFAKTUR 포함) · EQS 680 SUV",
-    "cash": "S 680 9% · GLS 600 5% · EQS 680 SUV —",
+    "cash": "S 680 9% · GLS 600 9% · EQS 680 SUV —",
     "retention": "+9%",
     "conquest": "+7%",
     "notes": [
@@ -1664,7 +1664,7 @@
       "my": "MY26",
       "cls": "GLE",
       "model": "GLE 350 4MATIC",
-      "cash": "10%",
+      "cash": "14%",
       "fin": "—",
       "retention": "+1%",
       "tradein": "+1%",
@@ -1719,7 +1719,7 @@
       "my": "MY26",
       "cls": "GLE",
       "model": "GLE 450 d 4MATIC Coupé",
-      "cash": "12%",
+      "cash": "19%",
       "fin": "—",
       "retention": "+1%",
       "tradein": "+1%",
@@ -1761,7 +1761,7 @@
       "my": "MY26",
       "cls": "GLE",
       "model": "Mercedes-AMG GLE 53 4MATIC+",
-      "cash": "8%",
+      "cash": "14%",
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
@@ -1775,7 +1775,7 @@
       "my": "MY26",
       "cls": "GLE",
       "model": "Mercedes-AMG GLE 53 4MATIC+ Coupé",
-      "cash": "5%",
+      "cash": "14%",
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
@@ -1815,7 +1815,7 @@
       "my": "MY26",
       "cls": "GLS·G",
       "model": "GLS 450 4MATIC AMG Line",
-      "cash": "8%",
+      "cash": "12%",
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
@@ -1842,7 +1842,7 @@
       "my": "MY26",
       "cls": "GLS·G",
       "model": "GLS 580 4MATIC",
-      "cash": "9%",
+      "cash": "13%",
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
@@ -1856,7 +1856,7 @@
       "my": "MY26",
       "cls": "GLS·G",
       "model": "Mercedes-AMG GLS 63 4MATIC+",
-      "cash": "1%",
+      "cash": "5%",
       "fin": "—",
       "retention": "+2%",
       "tradein": "+1%",
@@ -1870,7 +1870,7 @@
       "my": "MY26",
       "cls": "GLS·G",
       "model": "Mercedes-Maybach GLS 600",
-      "cash": "5%",
+      "cash": "9%",
       "fin": "—",
       "retention": "+9%",
       "tradein": "+1%",
@@ -1884,7 +1884,7 @@
       "my": "MY26",
       "cls": "GLS·G",
       "model": "Mercedes-Maybach GLS 600 MANUFAKTUR",
-      "cash": "5%",
+      "cash": "9%",
       "fin": "—",
       "retention": "+9%",
       "tradein": "+1%",
@@ -2461,6 +2461,55 @@
         "sub": "MY26",
         "base": 12,
         "fin": 5
+      },
+      {
+        "section": "GLE",
+        "name": "GLE 350 4MATIC",
+        "sub": "MY26",
+        "base": 14,
+        "fin": null
+      },
+      {
+        "section": "GLE",
+        "name": "GLE 450 d 4MATIC Coupé",
+        "sub": "MY26",
+        "base": 19,
+        "fin": null
+      },
+      {
+        "section": "GLE",
+        "name": "Mercedes-AMG GLE 53 4MATIC+",
+        "sub": "MY26",
+        "base": 14,
+        "fin": null
+      },
+      {
+        "section": "GLE",
+        "name": "Mercedes-AMG GLE 53 4MATIC+ Coupé",
+        "sub": "MY26",
+        "base": 14,
+        "fin": null
+      },
+      {
+        "section": "GLS · G클래스",
+        "name": "GLS 450 4MATIC AMG Line",
+        "sub": "MY26",
+        "base": 12,
+        "fin": null
+      },
+      {
+        "section": "GLS · G클래스",
+        "name": "GLS 580 4MATIC AMG Line",
+        "sub": "MY26",
+        "base": 13,
+        "fin": null
+      },
+      {
+        "section": "GLS · G클래스",
+        "name": "Mercedes-AMG GLS 63 4MATIC+",
+        "sub": "MY26",
+        "base": 5,
+        "fin": null
       }
     ],
     "notes_sub": [
@@ -2478,6 +2527,11 @@
         "E클래스",
         "MY27 E 300 은 현금 8% · 금융 이용 시 12%로 연식별 조건이 다릅니다.",
         "MY27 E 300 은 현금 10% · 금융 이용 시 14%로 연식별 조건이 다릅니다."
+      ],
+      [
+        "GLS · G클래스",
+        "기본 5%에 재구매 9% 또는 타브랜드 7%를 더한 금액입니다",
+        "기본 9%에 재구매 9% 또는 타브랜드 7%를 더한 금액입니다"
       ]
     ]
   },
