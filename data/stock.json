@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "source": "2026-12-04 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-06 16:20 KST",
+ "generated": "2026-12-06 18:59 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 80,
-  "combos": 347,
+  "combos": 345,
   "now_combos": 225,
-  "units": 4480,
+  "units": 4474,
   "now_units": 2859,
   "rows_in_file": 5120,
   "rows_used": 4368,
@@ -50,13 +50,13 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 125
+   "n": 124
   },
   {
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 115
+   "n": 114
   },
   {
    "key": "grey",
@@ -2988,24 +2988,10 @@
       }
      ],
      "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "가죽, 마키아토 베이지",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 2
-      }
-     ],
-     "total": 2
     }
    ],
    "now_combos": 2,
-   "units": 39,
+   "units": 37,
    "now_units": 36
   },
   {
@@ -3261,55 +3247,6 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
-      }
-     ],
-     "total": 2
-    }
-   ],
-   "now_combos": 1,
-   "units": 4,
-   "now_units": 1
-  },
-  {
-   "name": "GLB 250 4MATIC",
-   "my": "MY26",
-   "classes": [
-    "GLB"
-   ],
-   "tag": "GLB",
-   "combos": [
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽 / 마이크로컷 마이크로파이버 바이아 브라운 / 블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "나이트 블랙",
-     "int": "아티코 가죽 / 마이크로컷 마이크로파이버 바이아 브라운 / 블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽 세이지 그레이 / 블랙",
-     "color": "white",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
        "n": 1
       }
      ],
@@ -3485,6 +3422,41 @@
    "now_combos": 1,
    "units": 12,
    "now_units": 11
+  },
+  {
+   "name": "GLB 250 4MATIC",
+   "my": "MY26",
+   "classes": [
+    "GLB"
+   ],
+   "tag": "GLB",
+   "combos": [
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 가죽 / 마이크로컷 마이크로파이버 바이아 브라운 / 블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 가죽 세이지 그레이 / 블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 1,
+   "units": 2,
+   "now_units": 1
   },
   {
    "name": "AMG GT 55 4MATIC+ Coupé",
@@ -4691,14 +4663,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     }
    ],
    "now_combos": 0,
-   "units": 3,
+   "units": 2,
    "now_units": 0
   },
   {
@@ -4938,14 +4910,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     }
    ],
    "now_combos": 0,
-   "units": 2,
+   "units": 1,
    "now_units": 0
   },
   {
