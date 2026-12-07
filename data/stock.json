@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "source": "2026-12-04 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-06 18:59 KST",
+ "generated": "2026-12-07 09:19 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 80,
-  "combos": 345,
+  "combos": 344,
   "now_combos": 225,
-  "units": 4474,
+  "units": 4473,
   "now_units": 2859,
   "rows_in_file": 5120,
   "rows_used": 4368,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 114
+   "n": 113
   },
   {
    "key": "grey",
@@ -4716,47 +4716,6 @@
    "now_units": 0
   },
   {
-   "name": "S 450 4MATIC Long",
-   "my": "MY26",
-   "classes": [
-    "S"
-   ],
-   "tag": "S",
-   "combos": [
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 마키아토 베이지/마그마 그레이",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "나파 가죽, 시에나 브라운/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 2
-      }
-     ],
-     "total": 2
-    }
-   ],
-   "now_combos": 0,
-   "units": 3,
-   "now_units": 0
-  },
-  {
    "name": "AMG CLA 45 S 4MATIC+ Final Edition Coupé",
    "my": "MY26",
    "classes": [
@@ -5027,6 +4986,33 @@
    ],
    "now_combos": 0,
    "units": 1,
+   "now_units": 0
+  },
+  {
+   "name": "S 450 4MATIC Long",
+   "my": "MY26",
+   "classes": [
+    "S"
+   ],
+   "tag": "S",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "나파 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 2
+      }
+     ],
+     "total": 2
+    }
+   ],
+   "now_combos": 0,
+   "units": 2,
    "now_units": 0
   },
   {
