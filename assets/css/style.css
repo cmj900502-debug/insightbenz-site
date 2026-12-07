@@ -1197,6 +1197,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .glx-hb-pair .glx-hb-title{font-size:clamp(18px,1.6vw,21px)}
 .glx-hb-pair .glx-hb-price{font-size:14px}
 .glx-employee7 .glx-hb-title em{font-style:normal;color:var(--champ)}
+.glx-employee7 .glx-hb-price b{color:var(--head);font-weight:700}
 @media(max-width:899px){.glx-hb-pair{grid-template-columns:1fr}}
 @media(max-width:699px){.glx-hb-pair .glx-home-banner{grid-template-columns:112px minmax(0,1fr)}}
 
