@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "source": "2026-12-07 차량 재고현황 -메일용.xlsx",
- "generated": "2026-12-07 18:17 KST",
+ "generated": "2026-12-08 09:47 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 78,
-  "combos": 323,
+  "combos": 324,
   "now_combos": 255,
-  "units": 4126,
+  "units": 4127,
   "now_units": 2793,
   "rows_in_file": 4921,
   "rows_used": 4108,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 105
+   "n": 106
   },
   {
    "key": "grey",
@@ -2571,10 +2571,24 @@
      "now": 1,
      "sched": [],
      "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 투톤 인조 가죽, 시에나 브라운/블랙",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "n": 1,
+       "label": "출고 일정 확인"
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 4,
-   "units": 93,
+   "units": 94,
    "now_units": 88
   },
   {
