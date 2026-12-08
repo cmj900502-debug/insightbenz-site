@@ -1,8 +1,8 @@
-/* 홈 전용 겨울 배경: 도시 야경 보케 장면(뒤) + 3겹 눈(앞) — 외부 라이브러리·이미지 없이 canvas로 직접 그림.
-   - 홈(index.html)에서만 로드. <html>에 wb-on 클래스를 달아 CSS(style.css 의 'wb-' 블록)를 켠다.
+/* 전 페이지 겨울 배경: 도시 야경 보케 장면(뒤) + 3겹 눈(앞) — 외부 라이브러리·이미지 없이 canvas로 직접 그림.
+   - build/site.py emit() 이 모든 공개 페이지에 로드(mockups 제외). <html>에 wb-on 클래스를 달아 CSS(style.css 의 'wb-' 블록)를 켠다.
+   - 히어로 사진 마스크는 홈(.home-hero .hh-bg img)에만 적용된다.
    - pointer-events:none, prefers-reduced-motion 이면 정지 화면, 탭이 숨겨지면 멈춤, 모바일은 30fps·DPR 1·입자 절반. */
 (function () {
-  if (!document.querySelector('.home-hero')) return;
   var doc = document.documentElement;
   var rm = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   function mk(w, h) { var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; }
