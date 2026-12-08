@@ -1203,6 +1203,62 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(max-width:899px){.glx-hb-pair{grid-template-columns:1fr}}
 @media(max-width:699px){.glx-hb-pair .glx-home-banner{grid-template-columns:112px minmax(0,1fr)}}
 
+/* ---------- 이달의 포커스 할인: 임직원 7% 차종별 최종 금액 표 (2026-12-08) ---------- */
+.e7t{scroll-margin-top:calc(var(--hh, 96px) + 12px)}
+.e7t-card{border:1px solid #3a3b42;border-radius:14px;overflow:hidden;background:#141518;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.e7t-top{position:relative;padding:22px 24px 20px 56px;color:#16171a;background:repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 1px,rgba(0,0,0,.025) 1px 3px),linear-gradient(180deg,#eceef2 0%,#c9ccd4 55%,#aeb2bc 100%)}
+.e7t-slot{position:absolute;left:24px;top:24px;width:12px;height:56px;border-radius:7px;background:#17181b;box-shadow:inset 0 2px 3px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.7)}
+.e7t-k{margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.16em;color:#4a4c55}
+.e7t-title{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(21px,2.3vw,28px);line-height:1.3;color:#16171a;word-break:keep-all}
+.e7t-nw{white-space:nowrap}
+.e7t-title small{font-size:.72em;font-weight:600;color:#4a4c55}
+.e7t-basis{margin:8px 0 0;font-size:14px;line-height:1.55;color:#2c2e35;word-break:keep-all}
+.e7t-table{width:100%;border-collapse:collapse;color:#f4f1ea}
+.e7t-table th,.e7t-table td{padding:13px 16px;text-align:left;vertical-align:middle;border-bottom:1px solid #26272d}
+.e7t-table thead th{font-size:12.5px;font-weight:600;color:#9a9ca4;background:#1b1c20;letter-spacing:.02em}
+.e7t-table tbody th{font-weight:600;font-size:15.5px;color:#f4f1ea}
+.e7t-table .e7t-list,.e7t-table .e7t-fin,.e7t-table .e7t-pct{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.e7t-list{color:#a6a8b0;font-size:15px}
+.e7t-fin{font-family:var(--serif);font-weight:700;font-size:20px;color:#e6d3a8}
+.e7t-table i{font-style:normal;font-size:.68em;font-weight:600;margin-left:2px;font-family:var(--sans)}
+.e7t-pct b{font-weight:700;font-size:15.5px;color:#f4f1ea}
+.e7t-pct small{display:block;font-size:11.5px;color:#a6a8b0;margin-top:1px}
+.e7t-note{display:block;font-weight:400;font-size:12px;color:#a6a8b0;margin-top:3px;white-space:normal}
+.e7t-grp th{background:#1b1c20;padding:10px 16px;border-top:1px solid #2e2f36;border-bottom:1px solid #2e2f36}
+.e7t-grp-n{font-family:var(--serif);font-weight:700;font-size:17px;color:#e6d3a8}
+.e7t-grp-y{margin-left:10px;font-size:12.5px;color:#c9c7c2;border:1px solid #4a4b53;border-radius:999px;padding:1px 9px}
+.e7t-foot{padding:16px 20px 4px;font-size:13px;line-height:1.6;color:#b9b8b3}
+.e7t-foot p{margin:0 0 4px;word-break:keep-all}
+.e7t-cta{padding:12px 20px 20px}
+.e7t-cta .btn{display:inline-flex}
+@media(max-width:699px){
+  .e7t-top{padding:18px 16px 16px 40px}
+  .e7t-slot{left:16px;top:20px;width:10px;height:48px}
+  .e7t-k{font-size:11.5px;letter-spacing:.1em}
+  .e7t-basis{font-size:12.5px}
+  .e7t-table thead{display:none}
+  .e7t-table,.e7t-table tbody{display:block}
+  .e7t-table tr{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-areas:"name name name pct" "list fin . .";gap:6px 8px;padding:13px 16px;border-bottom:1px solid #26272d;align-items:baseline}
+  .e7t-table th,.e7t-table td{display:block;padding:0;border:0}
+  .e7t-table tbody th{grid-area:name;font-size:15px}
+  .e7t-table .e7t-list{grid-area:list;text-align:left;font-size:13.5px;text-decoration:line-through;text-decoration-color:#5a5c64}
+  .e7t-list::after{content:" →";text-decoration:none;display:inline-block;margin-left:6px;color:#8a8c94}
+  .e7t-table .e7t-fin{grid-area:fin;font-size:19px}
+  .e7t-table .e7t-pct{grid-area:pct;align-self:center}
+  .e7t-grp{display:block!important;padding:9px 16px!important;background:#1b1c20;border-top:1px solid #2e2f36;border-bottom:1px solid #2e2f36}
+  .e7t-grp th{display:block;padding:0;border:0;background:none}
+  .e7t-foot{font-size:12.5px;padding:14px 16px 2px}
+  .e7t-cta{padding:10px 16px 18px}
+  .e7t-cta .btn{width:100%;justify-content:center}
+}
+
+/* ---------- 홈: 임직원 +7% 카드 버튼 줄 (상담 문의 + 차종별 금액 보기) ---------- */
+.glx-employee7 .e7-actions{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:10px;align-items:stretch}
+.glx-employee7 .e7-actions .glx-hb-cta{grid-column:auto;justify-self:stretch;text-align:center}
+.e7-table-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 16px;border:1px solid var(--champ);border-radius:var(--r);color:var(--champ);font-weight:600;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.e7-table-link:hover{background:rgba(201,180,138,.12);color:var(--head)}
+@media(max-width:420px){.glx-employee7 .e7-actions{grid-template-columns:1fr 1fr;gap:8px}.e7-table-link{font-size:13.5px;padding:0 8px}}
+
 /* ---------- 홈: 기존 S클래스 보유 고객 금융 혜택 박스 (시안 B, 2×2 칸) ---------- */
 .s-owner-callout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 20px;align-items:start;border:1px solid var(--accent);border-left:4px solid var(--accent);background:var(--surface);padding:14px 16px 14px 10px;margin:0 0 14px}
 .s-owner-callout .s-owner-body{min-width:0}
