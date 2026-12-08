@@ -1,4 +1,4 @@
-/* 전 페이지 겨울 배경: 도시 야경 보케 장면(뒤) + 3겹 눈(앞) — 외부 라이브러리·이미지 없이 canvas로 직접 그림.
+/* 전 페이지 겨울 배경: 오로라 밤하늘·별 장면(뒤) + 3겹 눈(앞) — 외부 라이브러리·이미지 없이 canvas로 직접 그림.
    - build/site.py emit() 이 모든 공개 페이지에 로드(mockups 제외). <html>에 wb-on 클래스를 달아 CSS(style.css 의 'wb-' 블록)를 켠다.
    - 히어로 사진 마스크는 홈(.home-hero .hh-bg img)에만 적용된다.
    - pointer-events:none, prefers-reduced-motion 이면 정지 화면, 탭이 숨겨지면 멈춤, 모바일은 30fps·DPR 1·입자 절반. */
@@ -22,29 +22,40 @@
     else { q.addColorStop(0, 'rgba(' + rgb + ',1)'); q.addColorStop(0.35, 'rgba(' + rgb + ',.55)'); q.addColorStop(0.7, 'rgba(' + rgb + ',.12)'); q.addColorStop(1, 'rgba(' + rgb + ',0)'); }
     g.fillStyle = q; g.fillRect(0, 0, size, size); return s;
   }
-  var BOKEH = [sprite('255,190,110', 96, true), sprite('255,236,200', 96, true), sprite('255,100,100', 96, true), sprite('130,175,255', 96, true)];
   var SOFT = sprite('226,236,248', 64);
 
-  /* ---------- 뒤: 도시 야경 보케 ---------- */
-  var bokeh = [], skyline = null;
+  /* ---------- 뒤: 밤하늘 + 반짝이는 별 + 오로라 커튼 (겨울 배경 시안 1) — 이 장면에는 자체 작은 눈이 없고, 눈은 앞쪽 3겹 눈만 쓴다 ---------- */
+  var stars = [], lw = 0, lh = 0, lo = null, lx = null, COLS = [];
   function initScene() {
-    var i, n = MOB ? 22 : 44; bokeh = [];
-    for (i = 0; i < n; i++) { var z = Math.random(); bokeh.push({ x: rnd(0, W), y: rnd(H * 0.3, H * 0.98), r: 14 + z * 52, v: (4 + z * 16) * (Math.random() < 0.5 ? -1 : 1), a: 0.28 + z * 0.3, p: rnd(0, 6.28), f: rnd(0.3, 0.9), s: BOKEH[Math.floor(Math.random() * 4)] }); }
-    skyline = mk(W, H); var g = skyline.getContext('2d'), x0 = -10, base = H;
-    while (x0 < W) {
-      var bw = rnd(36, 110), bh = rnd(0.16, 0.44) * H; g.fillStyle = '#0a0f20'; g.fillRect(x0, base - bh, bw, bh);
-      for (var wy = base - bh + 10; wy < base - 8; wy += 14) for (var wx = x0 + 6; wx < x0 + bw - 6; wx += 12) if (Math.random() < 0.28) { g.fillStyle = 'rgba(255,' + Math.round(rnd(170, 215)) + ',' + Math.round(rnd(90, 140)) + ',' + rnd(0.35, 0.8) + ')'; g.fillRect(wx, wy, 5, 7); }
-      x0 += bw + rnd(-4, 6);
+    var n = MOB ? 70 : 150; stars = [];
+    for (var i = 0; i < n; i++) stars.push({ x: rnd(0, W), y: rnd(0, H * 0.75), r: rnd(0.4, 1.4), p: rnd(0, 6.28), f: rnd(0.4, 1.4) });
+    lw = MOB ? 120 : 220; lh = Math.round(lw * H / W); lo = mk(lw, lh); lx = lo.getContext('2d');
+    function col(r, g, b) {
+      var c = mk(1, 64), q = c.getContext('2d'), gr = q.createLinearGradient(0, 0, 0, 64);
+      gr.addColorStop(0, 'rgba(' + r + ',' + g + ',' + b + ',0)'); gr.addColorStop(0.55, 'rgba(' + r + ',' + g + ',' + b + ',.35)');
+      gr.addColorStop(0.88, 'rgba(' + r + ',' + g + ',' + b + ',.95)'); gr.addColorStop(1, 'rgba(' + r + ',' + g + ',' + b + ',0)');
+      q.fillStyle = gr; q.fillRect(0, 0, 1, 64); return c;
     }
+    COLS = [col(70, 255, 170), col(60, 200, 230), col(150, 110, 255)];
   }
   function drawScene(t, dt) {
-    var g = bx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#080c20'); g.addColorStop(0.5, '#161433'); g.addColorStop(1, '#2a1a3a'); bx.fillStyle = g; bx.fillRect(0, 0, W, H);
-    bx.globalCompositeOperation = 'lighter';
-    for (var i = 0; i < bokeh.length; i++) {
-      var o = bokeh[i]; o.x += o.v * dt; if (o.x > W + o.r) o.x = -o.r; else if (o.x < -o.r) o.x = W + o.r;
-      bx.globalAlpha = o.a * (0.65 + 0.35 * Math.sin(o.p + t * o.f)); bx.drawImage(o.s, o.x - o.r, o.y - o.r, o.r * 2, o.r * 2);
+    var g = bx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#020611'); g.addColorStop(0.55, '#06142a'); g.addColorStop(1, '#0b2236'); bx.fillStyle = g; bx.fillRect(0, 0, W, H);
+    for (var i = 0; i < stars.length; i++) { var st = stars[i]; bx.globalAlpha = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(st.p + t * st.f)); bx.fillStyle = '#e9f0ff'; bx.fillRect(st.x, st.y, st.r, st.r); }
+    bx.globalAlpha = 1;
+    lx.clearRect(0, 0, lw, lh); lx.globalCompositeOperation = 'lighter';
+    for (var k = 0; k < 3; k++) {
+      var spr = COLS[k];
+      for (var c = 0; c < lw; c++) {
+        var u = c / lw;
+        var y0 = lh * (0.3 + 0.1 * k) + Math.sin(u * 4.2 + t * 0.2 + k * 2) * lh * 0.09 + Math.sin(u * 9.5 - t * 0.31 + k) * lh * 0.035;
+        var hh = lh * (0.36 + 0.14 * Math.sin(u * 3 + t * 0.22 + k * 1.7));
+        var a = 0.5 + 0.5 * Math.sin(u * 7 + t * 0.4 + k * 3); a = a * a * (0.8 - k * 0.12);
+        lx.globalAlpha = a; lx.drawImage(spr, 0, 0, 1, 64, c, y0 - hh, 1.3, hh * 1.06);
+      }
     }
-    bx.globalCompositeOperation = 'source-over'; bx.globalAlpha = 1; bx.drawImage(skyline, 0, 0);
+    lx.globalAlpha = 1; lx.globalCompositeOperation = 'source-over';
+    bx.globalCompositeOperation = 'lighter'; bx.globalAlpha = 0.9; bx.imageSmoothingEnabled = true; bx.imageSmoothingQuality = 'high';
+    bx.drawImage(lo, 0, 0, W, H); bx.globalCompositeOperation = 'source-over'; bx.globalAlpha = 1;
   }
 
   /* ---------- 앞: 3겹 눈 (먼 층 · 중간 층 · 가까운 층) ---------- */
