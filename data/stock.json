@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "source": "2026-12-07 차량 재고현황 -메일용.xlsx",
- "generated": "2026-12-08 09:47 KST",
+ "generated": "2026-12-08 09:55 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 78,
-  "combos": 324,
-  "now_combos": 255,
-  "units": 4127,
-  "now_units": 2793,
+  "combos": 327,
+  "now_combos": 258,
+  "units": 4130,
+  "now_units": 2796,
   "rows_in_file": 4921,
   "rows_used": 4108,
   "rows_skipped": {
@@ -50,7 +50,7 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 116
+   "n": 118
   },
   {
    "key": "black",
@@ -62,7 +62,7 @@
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 59
+   "n": 60
   },
   {
    "key": "silver",
@@ -1955,6 +1955,14 @@
     },
     {
      "ext": "폴라 화이트",
+     "int": "마이바흐 익스클루시브 나파 가죽, 마키아토 베이지/브론즈 브라운 펄",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
+     "ext": "폴라 화이트",
      "int": "익스클루시브 나파 가죽, 자바",
      "color": "white",
      "now": 1,
@@ -1968,9 +1976,9 @@
      "total": 2
     }
    ],
-   "now_combos": 5,
-   "units": 33,
-   "now_units": 25
+   "now_combos": 6,
+   "units": 34,
+   "now_units": 26
   },
   {
    "name": "Maybach GLS 600",
@@ -3162,6 +3170,14 @@
      "total": 1
     },
     {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "가죽, 통카 브라운",
+     "color": "grey",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    },
+    {
      "ext": "폴라 화이트",
      "int": "가죽, 마키아토 베이지/블랙",
      "color": "white",
@@ -3184,9 +3200,9 @@
      "total": 1
     }
    ],
-   "now_combos": 2,
-   "units": 3,
-   "now_units": 2
+   "now_combos": 3,
+   "units": 4,
+   "now_units": 3
   },
   {
    "name": "AMG GLC 43 4MATIC",
@@ -3673,11 +3689,19 @@
      "now": 11,
      "sched": [],
      "total": 11
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 가죽, 블랙",
+     "color": "white",
+     "now": 1,
+     "sched": [],
+     "total": 1
     }
    ],
-   "now_combos": 1,
-   "units": 11,
-   "now_units": 11
+   "now_combos": 2,
+   "units": 12,
+   "now_units": 12
   },
   {
    "name": "E 450 4MATIC EXCLUSIVE",
