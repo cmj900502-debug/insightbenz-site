@@ -1,0 +1,115 @@
+/* 홈 전용 겨울 배경: 도시 야경 보케 장면(뒤) + 3겹 눈(앞) — 외부 라이브러리·이미지 없이 canvas로 직접 그림.
+   - 홈(index.html)에서만 로드. <html>에 wb-on 클래스를 달아 CSS(style.css 의 'wb-' 블록)를 켠다.
+   - pointer-events:none, prefers-reduced-motion 이면 정지 화면, 탭이 숨겨지면 멈춤, 모바일은 30fps·DPR 1·입자 절반. */
+(function () {
+  if (!document.querySelector('.home-hero')) return;
+  var doc = document.documentElement;
+  var rm = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function mk(w, h) { var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; }
+  function rnd(a, b) { return a + Math.random() * (b - a); }
+
+  var bg = mk(1, 1); bg.className = 'wb-canvas'; bg.setAttribute('aria-hidden', 'true');
+  var fg = mk(1, 1); fg.className = 'wb-snow'; fg.setAttribute('aria-hidden', 'true');
+  document.body.insertBefore(bg, document.body.firstChild);
+  document.body.appendChild(fg);
+  doc.classList.add('wb-on');
+  var bx = bg.getContext('2d'), fx = fg.getContext('2d');
+  var W = 0, H = 0, DP = 1, MOB = false, lastW = 0, lastH = 0;
+
+  function sprite(rgb, size, ring) {
+    var s = mk(size, size), g = s.getContext('2d'), h = size / 2, q = g.createRadialGradient(h, h, 0, h, h, h);
+    if (ring) { q.addColorStop(0, 'rgba(' + rgb + ',.35)'); q.addColorStop(0.78, 'rgba(' + rgb + ',.55)'); q.addColorStop(0.9, 'rgba(' + rgb + ',.95)'); q.addColorStop(1, 'rgba(' + rgb + ',0)'); }
+    else { q.addColorStop(0, 'rgba(' + rgb + ',1)'); q.addColorStop(0.35, 'rgba(' + rgb + ',.55)'); q.addColorStop(0.7, 'rgba(' + rgb + ',.12)'); q.addColorStop(1, 'rgba(' + rgb + ',0)'); }
+    g.fillStyle = q; g.fillRect(0, 0, size, size); return s;
+  }
+  var BOKEH = [sprite('255,190,110', 96, true), sprite('255,236,200', 96, true), sprite('255,100,100', 96, true), sprite('130,175,255', 96, true)];
+  var SOFT = sprite('226,236,248', 64);
+
+  /* ---------- 뒤: 도시 야경 보케 ---------- */
+  var bokeh = [], skyline = null;
+  function initScene() {
+    var i, n = MOB ? 22 : 44; bokeh = [];
+    for (i = 0; i < n; i++) { var z = Math.random(); bokeh.push({ x: rnd(0, W), y: rnd(H * 0.3, H * 0.98), r: 14 + z * 52, v: (4 + z * 16) * (Math.random() < 0.5 ? -1 : 1), a: 0.28 + z * 0.3, p: rnd(0, 6.28), f: rnd(0.3, 0.9), s: BOKEH[Math.floor(Math.random() * 4)] }); }
+    skyline = mk(W, H); var g = skyline.getContext('2d'), x0 = -10, base = H;
+    while (x0 < W) {
+      var bw = rnd(36, 110), bh = rnd(0.16, 0.44) * H; g.fillStyle = '#0a0f20'; g.fillRect(x0, base - bh, bw, bh);
+      for (var wy = base - bh + 10; wy < base - 8; wy += 14) for (var wx = x0 + 6; wx < x0 + bw - 6; wx += 12) if (Math.random() < 0.28) { g.fillStyle = 'rgba(255,' + Math.round(rnd(170, 215)) + ',' + Math.round(rnd(90, 140)) + ',' + rnd(0.35, 0.8) + ')'; g.fillRect(wx, wy, 5, 7); }
+      x0 += bw + rnd(-4, 6);
+    }
+  }
+  function drawScene(t, dt) {
+    var g = bx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#080c20'); g.addColorStop(0.5, '#161433'); g.addColorStop(1, '#2a1a3a'); bx.fillStyle = g; bx.fillRect(0, 0, W, H);
+    bx.globalCompositeOperation = 'lighter';
+    for (var i = 0; i < bokeh.length; i++) {
+      var o = bokeh[i]; o.x += o.v * dt; if (o.x > W + o.r) o.x = -o.r; else if (o.x < -o.r) o.x = W + o.r;
+      bx.globalAlpha = o.a * (0.65 + 0.35 * Math.sin(o.p + t * o.f)); bx.drawImage(o.s, o.x - o.r, o.y - o.r, o.r * 2, o.r * 2);
+    }
+    bx.globalCompositeOperation = 'source-over'; bx.globalAlpha = 1; bx.drawImage(skyline, 0, 0);
+  }
+
+  /* ---------- 앞: 3겹 눈 (먼 층 · 중간 층 · 가까운 층) ---------- */
+  var flakes = [];
+  function spawn(kind, init) {
+    var o = { k: kind, bx: rnd(-40, W + 40), y: init ? rnd(-20, H) : rnd(-30, -5), p: rnd(0, 6.28) };
+    if (kind === 'far') { o.r = rnd(0.6, 1.3); o.vy = rnd(12, 22); o.a = rnd(0.25, 0.45); o.sw = rnd(3, 7); o.f = rnd(0.3, 0.6); }
+    else if (kind === 'mid') { o.r = rnd(1.6, 2.6); o.vy = rnd(28, 44); o.a = rnd(0.45, 0.7); o.sw = rnd(6, 14); o.f = rnd(0.25, 0.5); }
+    else { o.r = rnd(6, 12); o.vy = rnd(55, 85); o.a = rnd(0.34, 0.55); o.sw = rnd(10, 22); o.f = rnd(0.2, 0.4); }
+    return o;
+  }
+  function initSnow() {
+    var n = MOB ? 64 : 110, i; flakes = [];
+    for (i = 0; i < Math.round(n * 0.55); i++) flakes.push(spawn('far', true));
+    for (i = 0; i < Math.round(n * 0.32); i++) flakes.push(spawn('mid', true));
+    for (i = 0; i < Math.round(n * 0.13); i++) flakes.push(spawn('near', true));
+  }
+  function drawSnow(dt) {
+    fx.clearRect(0, 0, W, H);
+    for (var i = 0; i < flakes.length; i++) {
+      var o = flakes[i]; o.p += dt * o.f; o.y += o.vy * dt;
+      if (o.y > H + 30) { flakes[i] = o = spawn(o.k, false); }
+      if (o.bx < -60) o.bx = W + 50; else if (o.bx > W + 60) o.bx = -50;
+      var px = o.bx + Math.sin(o.p) * o.sw;
+      if (o.k === 'near') { var d = o.r * 2.6; fx.globalAlpha = o.a; fx.drawImage(SOFT, px - d / 2, o.y - d / 2, d, d); }
+      else { fx.globalAlpha = 1; fx.beginPath(); fx.arc(px, o.y, o.r, 0, 6.283); fx.fillStyle = 'rgba(255,255,255,' + o.a + ')'; fx.fill(); }
+    }
+    fx.globalAlpha = 1;
+  }
+
+  /* ---------- 히어로 사진 가장자리를 부드럽게(사진 자체는 그대로, 마스크만) ---------- */
+  function feather() {
+    var img = document.querySelector('.home-hero .hh-bg img'); if (!img || !img.naturalWidth) return;
+    var cs = getComputedStyle(img);
+    if (cs.objectFit !== 'contain') { img.style.webkitMaskImage = img.style.maskImage = ''; return; }
+    var r = img.getBoundingClientRect(), nw = img.naturalWidth, nh = img.naturalHeight, k = Math.min(r.width / nw, r.height / nh), dw = nw * k, dh = nh * k;
+    var pp = cs.objectPosition.split(' '), fxp = parseFloat(pp[0]) / 100, fyp = parseFloat(pp[1]) / 100;
+    var ox = (r.width - dw) * (isNaN(fxp) ? 0.5 : fxp), oy = (r.height - dh) * (isNaN(fyp) ? 0.5 : fyp);
+    var m = 'linear-gradient(90deg,transparent,#000 14%,#000 97%,transparent),linear-gradient(180deg,transparent,#000 20%,#000 90%,transparent)';
+    img.style.webkitMaskImage = img.style.maskImage = m;
+    img.style.webkitMaskSize = img.style.maskSize = dw + 'px ' + dh + 'px';
+    img.style.webkitMaskPosition = img.style.maskPosition = ox + 'px ' + oy + 'px';
+    img.style.webkitMaskRepeat = img.style.maskRepeat = 'no-repeat';
+    img.style.webkitMaskComposite = 'source-in'; img.style.maskComposite = 'intersect';
+  }
+  var himg = document.querySelector('.home-hero .hh-bg img');
+  if (himg) { himg.addEventListener('load', feather); addEventListener('load', feather); addEventListener('resize', feather); feather(); }
+
+  /* ---------- 크기 · 루프 ---------- */
+  function size(force) {
+    var w = innerWidth, h = innerHeight;
+    if (!force && MOB && w === lastW && Math.abs(h - lastH) < 140) return false;   /* 모바일 주소창 높이 변화는 무시 */
+    lastW = w; lastH = h; W = w; H = h; MOB = w < 700; DP = MOB ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
+    [bg, fg].forEach(function (c) { c.width = Math.round(W * DP); c.height = Math.round(H * DP); });
+    bx.setTransform(DP, 0, 0, DP, 0, 0); fx.setTransform(DP, 0, 0, DP, 0, 0); return true;
+  }
+  var T = 0, last = 0, raf = 0, running = true;
+  function setup() { size(true); initScene(); initSnow(); if (rm) { drawScene(14, 0); drawSnow(0); } }
+  function frame(ts) {
+    if (!running) return; raf = requestAnimationFrame(frame);
+    var now = ts / 1000, el = now - last; if (MOB && el < 0.031) return; last = now;
+    var dt = Math.min(el, 0.05); T += dt; drawScene(T, dt); drawSnow(dt);
+  }
+  setup();
+  var tid; addEventListener('resize', function () { clearTimeout(tid); tid = setTimeout(function () { if (size(false) !== false) { initScene(); initSnow(); if (rm) { drawScene(14, 0); drawSnow(0); } } }, 180); });
+  document.addEventListener('visibilitychange', function () { if (rm) return; if (document.hidden) { running = false; cancelAnimationFrame(raf); } else { running = true; last = 0; raf = requestAnimationFrame(frame); } });
+  if (!rm) raf = requestAnimationFrame(frame);
+})();

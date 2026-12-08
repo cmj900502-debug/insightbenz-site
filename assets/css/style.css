@@ -1463,3 +1463,16 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .fg-js .fg-more{display:flex;justify-content:center;margin:16px 0 0}
 .fg-more button{border:1px solid var(--champ);background:transparent;color:var(--champ);border-radius:999px;padding:12px 28px;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
 .fg-more button:hover{background:rgba(201,180,138,.12)}
+
+/* 홈 겨울 배경(도시 야경 보케 + 3겹 눈) — assets/js/winter-bg.js 가 <html>에 wb-on 을 달 때만 적용(홈 전용, 2026-12-08).
+   어두운 섹션은 반투명 막으로 글자 대비 확보, 밝은 섹션은 거의 불투명. 눈 캔버스는 헤더(80)·플로팅 버튼(90) 아래, 클릭 통과. */
+html.wb-on{background:#070a10}
+.wb-on body{background:transparent}
+.wb-canvas{position:fixed;left:0;top:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+.wb-snow{position:fixed;left:0;top:0;width:100%;height:100%;z-index:70;pointer-events:none;display:block}
+.wb-on .band:not(.light){background:rgba(7,9,14,.52)}
+.wb-on .band.light{background:rgba(244,242,238,.96)}
+.wb-on #gle-focus-home{background:rgba(7,9,14,.55)}
+.wb-on .home-hero{background:transparent}
+.wb-on .home-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(5,7,12,.38),rgba(5,7,12,.12) 55%,rgba(5,7,12,0))}
+@media(max-width:700px){.wb-on .home-hero::after{background:linear-gradient(180deg,rgba(5,7,12,0),rgba(5,7,12,.55) 38%,rgba(5,7,12,.6))}}
