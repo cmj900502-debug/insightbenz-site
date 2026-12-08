@@ -22,3 +22,45 @@
   }
   box.addEventListener('change', apply); apply();
 })();
+
+/* 이달의 포커스 할인(#focus-guide): 안내 카드 아래 고정 바로가기 칩 · S-Class 포스터 더보기 접기.
+   JS가 없으면 칩은 숨고 포스터는 전체가 보임(접힘은 .fg-js 에서만). 포스터를 바꾸면 build/focus_overview.py 의 FOLD 를 같이 고친다. */
+(function () {
+  var list = document.querySelector('#focus-guide .fp-list'); if (!list) return;
+  var root = document.documentElement; root.classList.add('fg-js');
+  var quick = list.querySelector('.fg-quick'), stick = list.querySelector('.fg-stick');
+  var clip = document.getElementById('fg-sclass-clip');
+  var btn = clip && clip.parentNode.querySelector('.fg-more button');
+  function px(name, d) { var v = parseFloat(getComputedStyle(root).getPropertyValue(name)); return isNaN(v) ? d : v; }
+  /* S-Class 더보기 */
+  if (clip && btn) {
+    var ratio = (parseFloat(clip.getAttribute('data-fold')) || 0) / (parseFloat(clip.getAttribute('data-w')) || 1);
+    var fig = clip.closest('figure');
+    var collapse = function () { clip.classList.add('is-collapsed'); clip.style.maxHeight = Math.round(clip.clientWidth * ratio) + 'px'; btn.textContent = 'S-Class 안내 더보기 ↓'; btn.setAttribute('aria-expanded', 'false'); };
+    var expand = function () { clip.classList.remove('is-collapsed'); clip.style.maxHeight = ''; btn.textContent = '접기 ↑'; btn.setAttribute('aria-expanded', 'true'); };
+    if (ratio > 0) {
+      collapse();
+      btn.addEventListener('click', function () {
+        if (clip.classList.contains('is-collapsed')) expand();
+        else { collapse(); if (fig) fig.scrollIntoView({ block: 'start' }); }
+      });
+      window.addEventListener('resize', function () { if (clip.classList.contains('is-collapsed')) collapse(); });
+    }
+  }
+  /* 고정 칩: 카드가 헤더 밑으로 사라지면 표시, 지금 보는 항목 강조, 칩 높이를 anchor 여백(--fg-chip)에 반영 */
+  if (!quick || !stick) return;
+  var chips = stick.querySelector('.fg-chips');
+  var links = [].slice.call(stick.querySelectorAll('a'));
+  var ids = links.map(function (a) { return a.getAttribute('href').slice(1); });
+  function update() {
+    var hh = px('--hh', 104);
+    stick.classList.toggle('is-show', quick.getBoundingClientRect().bottom <= hh + 4);
+    var h = chips.offsetHeight; if (h) root.style.setProperty('--fg-chip', h + 'px');
+    var best = null, line = hh + (h || 66) + 44;
+    ids.forEach(function (id) { var el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= line) best = id; });
+    links.forEach(function (a) { a.classList.toggle('is-on', a.getAttribute('href') === '#' + best); });
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();

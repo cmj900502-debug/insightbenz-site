@@ -1393,3 +1393,73 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(prefers-reduced-motion:reduce){
   .fp-slider-viewport{scroll-behavior:auto}
 }
+
+/* ---------- 이달의 포커스 할인: 비교표 → 안내 카드·고정 칩 → 포스터(S-Class 더보기) (2026-12-08) ---------- */
+.fp-list{--fg-gap:32px}
+@media(max-width:700px){.fp-list{--fg-gap:24px}}
+.fg-board{border:1px solid var(--line-2);border-radius:16px;background:var(--surface);overflow:hidden}
+.fg-board table{width:100%;border-collapse:collapse}
+.fg-board th,.fg-board td{padding:16px;text-align:left;vertical-align:middle;border-top:1px solid var(--line-2)}
+.fg-board thead th{border-top:0;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--muted);background:rgba(255,255,255,.02)}
+.fg-board .fg-model{width:150px;font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.35;color:var(--head);word-break:keep-all}
+.fg-board .fg-model a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,180,138,.5)}
+.fg-board .fg-model a:hover{border-bottom-color:var(--champ)}
+.fg-head{margin:0;font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.45;color:var(--head);word-break:keep-all}
+.fg-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.fg-badge{display:inline-flex;border:1px solid var(--line-2);border-radius:8px;padding:5px 10px;font-size:14px;line-height:1.3;color:var(--head);background:rgba(255,255,255,.02)}
+.fg-board .fg-who{width:190px;font-size:15px;line-height:1.5;color:var(--text);word-break:keep-all}
+.fg-board .fg-who-none{color:var(--muted)}
+.fg-board .fg-until{width:130px}
+.fg-pill{display:inline-flex;border:1px solid rgba(201,180,138,.45);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;color:var(--champ);white-space:nowrap}
+.fg-board .fg-cta{width:112px;text-align:right}
+.fg-board .fg-cta .btn{min-height:42px;padding:0 18px;font-size:14px;white-space:nowrap}
+@media(max-width:899px){
+  .fg-board table,.fg-board tbody,.fg-board tr,.fg-board th,.fg-board td{display:block;width:auto}
+  .fg-board thead{display:none}
+  .fg-board tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"model until" "main main" "who who" "cta cta";gap:10px 12px;align-items:center;padding:16px;border-top:1px solid var(--line-2)}
+  .fg-board tbody tr:first-child{border-top:0}
+  .fg-board th,.fg-board td{padding:0;border:0;width:auto!important}
+  .fg-board .fg-model{grid-area:model;font-size:20px}
+  .fg-board .fg-until{grid-area:until}
+  .fg-board .fg-main{grid-area:main}
+  .fg-board .fg-who{grid-area:who;font-size:14.5px}
+  .fg-board .fg-who::before{content:attr(data-l);display:inline-block;margin-right:8px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+  .fg-board .fg-who-none{display:none}
+  .fg-board .fg-cta{grid-area:cta;text-align:left}
+  .fg-board .fg-cta .btn{width:100%}
+  .fg-head{font-size:17px}
+}
+/* 안내 카드: 표보다 가볍게(테두리 없음·작은 글씨·작은 썸네일) */
+.fg-qlabel{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.fg-qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fg-qcard{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;padding:10px 14px 10px 10px;border:1px solid transparent;border-radius:12px;background:rgba(255,255,255,.03);color:var(--text-2);text-decoration:none;transition:border-color .15s,background .15s}
+.fg-qcard:hover,.fg-qcard:focus-visible{border-color:var(--champ);background:rgba(201,180,138,.07);color:var(--text)}
+.fg-qthumb{display:block;width:52px;height:64px;border-radius:6px;overflow:hidden;background:#0b0b0d}
+.fg-qthumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.fg-qtxt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.fg-qk{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--champ)}
+.fg-qh{font-size:14px;line-height:1.4;color:var(--text-2);word-break:keep-all}
+.fg-qgo{font-size:13px;font-weight:600;color:var(--muted)}
+.fg-qcard:hover .fg-qgo{color:var(--champ)}
+@media(max-width:699px){.fg-qgrid{grid-template-columns:1fr;gap:8px}.fg-qh{font-size:14px}}
+/* 고정 바로가기 칩: 카드가 화면 위로 지나간 뒤에만 보임(JS). 높이 0 슬롯이라 나타나도 본문이 밀리지 않음. JS 없으면 숨김 */
+.fg-stick{display:none}
+.fg-js .fg-stick{display:block;position:sticky;top:var(--hh,104px);height:0;z-index:40;margin-top:calc(-1 * var(--fg-gap,32px))}
+.fg-chips{position:absolute;left:0;right:0;top:0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 12px;border:1px solid var(--line-2);border-radius:14px;background:rgba(14,14,16,.95);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility .22s;pointer-events:none}
+.fg-stick.is-show .fg-chips{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.fg-clbl{margin-right:4px;font-size:13px;font-weight:700;color:var(--muted)}
+.fg-chips a{border:1px solid var(--line-2);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;line-height:1.3;text-decoration:none;color:var(--text)}
+.fg-chips a:hover,.fg-chips a.is-on{border-color:var(--champ);color:var(--head);background:rgba(201,180,138,.12)}
+@media(max-width:699px){.fg-chips{gap:6px;padding:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fg-chips a{padding:8px 13px;font-size:14px;white-space:nowrap}.fg-clbl{display:none}}
+@media(prefers-reduced-motion:reduce){.fg-chips{transition:none}}
+/* 칩이 떠 있을 때 anchor 이동·스크롤 위치가 칩 밑에서 시작하도록(칩 높이는 JS가 --fg-chip 으로 갱신) */
+.fg-js #focus-guide-gle,.fg-js #focus-guide-sclass,.fg-js #focus-guide-e300,.fg-js #employee7-table{scroll-margin-top:calc(var(--fg-chip,66px) + 14px)}
+@media(max-width:699px){.fg-js #focus-guide-gle,.fg-js #focus-guide-sclass,.fg-js #focus-guide-e300,.fg-js #employee7-table{scroll-margin-top:calc(var(--fg-chip,60px) + 14px)}}
+/* S-Class 포스터 더보기: JS가 켜졌을 때만 접힘(높이 = data-fold/data-w 비율). JS 없으면 전체가 그대로 보임 */
+.fg-clip{position:relative}
+.fg-clip > picture,.fg-clip > picture img{display:block;width:100%;height:auto;border-radius:12px;background:#111}
+.fg-js .fg-clip.is-collapsed{overflow:hidden}
+.fg-more{display:none}
+.fg-js .fg-more{display:flex;justify-content:center;margin:16px 0 0}
+.fg-more button{border:1px solid var(--champ);background:transparent;color:var(--champ);border-radius:999px;padding:12px 28px;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fg-more button:hover{background:rgba(201,180,138,.12)}
