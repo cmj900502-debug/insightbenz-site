@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "source": "2026-12-09 차량 재고현황-메일.xlsx",
- "generated": "2026-12-09 20:02 KST",
+ "generated": "2026-12-09 22:31 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,14 +14,14 @@
  ],
  "stats": {
   "models": 75,
-  "combos": 317,
-  "now_combos": 250,
-  "units": 3875,
-  "now_units": 2714,
+  "combos": 316,
+  "now_combos": 248,
+  "units": 3869,
+  "now_units": 2706,
   "rows_in_file": 4525,
-  "rows_used": 3750,
+  "rows_used": 3752,
   "rows_skipped": {
-   "unconfirmed combo excluded": 415,
+   "unconfirmed combo excluded": 413,
    "위탁재고 excluded": 88,
    "contracted/sold": 272
   }
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 108
+   "n": 107
   },
   {
    "key": "grey",
@@ -68,13 +68,13 @@
    "key": "silver",
    "label": "실버",
    "hex": "#aab0b5",
-   "n": 28
+   "n": 29
   },
   {
    "key": "blue",
    "label": "블루",
    "hex": "#2f4f86",
-   "n": 11
+   "n": 10
   },
   {
    "key": "red",
@@ -2861,10 +2861,24 @@
       }
      ],
      "total": 1
+    },
+    {
+     "ext": "하이 테크 실버",
+     "int": "나파 가죽, 시에나 브라운/블랙",
+     "color": "silver",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "n": 1,
+       "label": "출고 일정 확인"
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 2,
-   "units": 16,
+   "units": 17,
    "now_units": 6
   },
   {
@@ -3799,10 +3813,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 1
+       "n": 2
       }
      ],
-     "total": 1
+     "total": 2
     },
     {
      "ext": "옵시디안 블랙",
@@ -3862,7 +3876,7 @@
     }
    ],
    "now_combos": 0,
-   "units": 13,
+   "units": 14,
    "now_units": 0
   },
   {
@@ -4428,9 +4442,9 @@
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 블랙",
      "color": "black",
-     "now": 4,
+     "now": 3,
      "sched": [],
-     "total": 4
+     "total": 3
     },
     {
      "ext": "셀레나이트 그레이",
@@ -4444,9 +4458,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 블랙",
      "color": "white",
-     "now": 20,
+     "now": 21,
      "sched": [],
-     "total": 20
+     "total": 21
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -4465,49 +4479,33 @@
      "total": 1
     },
     {
-     "ext": "소다라이트 블루",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "blue",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 네바 그레이/블랙",
      "color": "white",
-     "now": 7,
+     "now": 5,
      "sched": [],
-     "total": 7
-    },
-    {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "black",
-     "now": 6,
-     "sched": [],
-     "total": 6
+     "total": 5
     },
     {
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 41,
+     "now": 43,
      "sched": [],
-     "total": 41
+     "total": 43
     },
     {
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "black",
-     "now": 22,
+     "now": 21,
      "sched": [],
-     "total": 22
+     "total": 21
     }
    ],
-   "now_combos": 10,
-   "units": 107,
-   "now_units": 107
+   "now_combos": 8,
+   "units": 99,
+   "now_units": 99
   }
  ]
 }
