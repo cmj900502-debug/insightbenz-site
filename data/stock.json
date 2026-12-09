@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "source": "2026-12-08 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-08 18:51 KST",
+ "generated": "2026-12-09 12:50 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -13,15 +13,15 @@
   "출고 가능 월(PDD 월 단위)"
  ],
  "stats": {
-  "models": 73,
-  "combos": 312,
+  "models": 75,
+  "combos": 316,
   "now_combos": 245,
-  "units": 3925,
+  "units": 3928,
   "now_units": 2700,
   "rows_in_file": 4699,
-  "rows_used": 3908,
+  "rows_used": 3907,
   "rows_skipped": {
-   "unconfirmed combo excluded": 442,
+   "unconfirmed combo excluded": 443,
    "위탁재고 excluded": 88,
    "contracted/sold": 261
   }
@@ -36,11 +36,11 @@
   "GLB": 1,
   "GLC": 8,
   "GLE": 7,
-  "GLS": 9,
+  "GLS": 10,
   "CLE": 9,
   "AMG": 22,
   "Maybach": 7,
-  "EQ": 3,
+  "EQ": 4,
   "G": 1,
   "SL": 3,
   "GT": 5
@@ -56,25 +56,25 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 103
+   "n": 104
   },
   {
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 56
+   "n": 57
   },
   {
    "key": "silver",
    "label": "실버",
    "hex": "#aab0b5",
-   "n": 28
+   "n": 29
   },
   {
    "key": "blue",
    "label": "블루",
    "hex": "#2f4f86",
-   "n": 10
+   "n": 11
   },
   {
    "key": "red",
@@ -3736,10 +3736,24 @@
       }
      ],
      "total": 23
+    },
+    {
+     "ext": "그라파이트 그레이 메탈릭",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "n": 1,
+       "label": "출고 일정 확인"
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 0,
-   "units": 110,
+   "units": 111,
    "now_units": 0
   },
   {
@@ -3820,10 +3834,24 @@
       }
      ],
      "total": 2
+    },
+    {
+     "ext": "하이 테크 실버",
+     "int": "나파 가죽, 블랙",
+     "color": "silver",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "n": 1,
+       "label": "출고 일정 확인"
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 0,
-   "units": 13,
+   "units": 14,
    "now_units": 0
   },
   {
@@ -4368,14 +4396,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     }
    ],
    "now_combos": 0,
-   "units": 2,
+   "units": 1,
    "now_units": 0
   },
   {
@@ -4417,6 +4445,60 @@
      "ext": "MANUFAKTUR 오팔라이트 화이트 브라이트",
      "int": "익스클루시브 나파 가죽, 블랙",
      "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 0,
+   "units": 1,
+   "now_units": 0
+  },
+  {
+   "name": "EQS 400",
+   "my": "MY27",
+   "classes": [
+    "EQ"
+   ],
+   "tag": "EQ",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "가죽, 네바 그레이/발라오 브라운",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    }
+   ],
+   "now_combos": 0,
+   "units": 1,
+   "now_units": 0
+  },
+  {
+   "name": "GLS 450 4MATIC",
+   "my": "MY27",
+   "classes": [
+    "GLS"
+   ],
+   "tag": "GLS",
+   "combos": [
+    {
+     "ext": "소다라이트 블루",
+     "int": "Leather beech brown / black",
+     "color": "blue",
      "now": 0,
      "sched": [
       {
