@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "source": "2026-12-09 차량 재고현황-메일.xlsx",
- "generated": "2026-12-09 19:53 KST",
+ "generated": "2026-12-09 20:02 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -13,11 +13,11 @@
   "출고 가능 월(PDD 월 단위)"
  ],
  "stats": {
-  "models": 74,
-  "combos": 314,
-  "now_combos": 248,
-  "units": 3872,
-  "now_units": 2712,
+  "models": 75,
+  "combos": 317,
+  "now_combos": 250,
+  "units": 3875,
+  "now_units": 2714,
   "rows_in_file": 4525,
   "rows_used": 3750,
   "rows_skipped": {
@@ -34,7 +34,7 @@
   "S": 7,
   "GLA": 2,
   "GLB": 2,
-  "GLC": 8,
+  "GLC": 9,
   "GLE": 7,
   "GLS": 9,
   "CLE": 9,
@@ -56,13 +56,13 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 106
+   "n": 108
   },
   {
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 55
+   "n": 56
   },
   {
    "key": "silver",
@@ -2123,10 +2123,24 @@
       }
      ],
      "total": 2
+    },
+    {
+     "ext": "MANUFAKTUR 알파인 그레이 솔리드",
+     "int": "나파 가죽, 세이지 그레이/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "2026-12",
+       "n": 1,
+       "label": "12월"
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 4,
-   "units": 19,
+   "units": 20,
    "now_units": 11
   },
   {
@@ -3461,11 +3475,19 @@
      "now": 1,
      "sched": [],
      "total": 1
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 가죽, 통카 브라운",
+     "color": "black",
+     "now": 1,
+     "sched": [],
+     "total": 1
     }
    ],
-   "now_combos": 2,
-   "units": 11,
-   "now_units": 11
+   "now_combos": 3,
+   "units": 12,
+   "now_units": 12
   },
   {
    "name": "EQS 450 4MATIC SUV",
@@ -3508,6 +3530,27 @@
    "now_combos": 1,
    "units": 19,
    "now_units": 19
+  },
+  {
+   "name": "GLC 220 d 4MATIC",
+   "my": "MY26",
+   "classes": [
+    "GLC"
+   ],
+   "tag": "GLC",
+   "combos": [
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 마키아토 베이지/블랙",
+     "color": "black",
+     "now": 1,
+     "sched": [],
+     "total": 1
+    }
+   ],
+   "now_combos": 1,
+   "units": 1,
+   "now_units": 1
   },
   {
    "name": "GLS 450 d 4MATIC AMG Line",
