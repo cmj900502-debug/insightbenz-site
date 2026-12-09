@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "source": "2026-12-08 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-09 12:50 KST",
+ "generated": "2026-12-09 13:23 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 75,
-  "combos": 316,
-  "now_combos": 245,
-  "units": 3928,
-  "now_units": 2700,
+  "combos": 313,
+  "now_combos": 242,
+  "units": 3893,
+  "now_units": 2666,
   "rows_in_file": 4699,
   "rows_used": 3907,
   "rows_skipped": {
@@ -50,7 +50,7 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 110
+   "n": 108
   },
   {
    "key": "black",
@@ -62,7 +62,7 @@
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 57
+   "n": 56
   },
   {
    "key": "silver",
@@ -2359,44 +2359,14 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 27,
+     "now": 2,
      "sched": [],
-     "total": 27
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "white",
-     "now": 7,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      }
-     ],
-     "total": 8
-    },
-    {
-     "ext": "셀레나이트 그레이",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "grey",
-     "now": 1,
-     "sched": [],
-     "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
+     "total": 2
     }
    ],
-   "now_combos": 4,
-   "units": 37,
-   "now_units": 36
+   "now_combos": 1,
+   "units": 2,
+   "now_units": 2
   },
   {
    "name": "CLE 450 4MATIC Coupé AMG Line",
