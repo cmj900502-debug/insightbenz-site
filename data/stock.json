@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "source": "2026-12-09 차량 재고현황-메일.xlsx",
- "generated": "2026-12-10 14:12 KST",
+ "generated": "2026-12-10 17:58 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 76,
-  "combos": 317,
-  "now_combos": 249,
-  "units": 3871,
-  "now_units": 2708,
+  "combos": 316,
+  "now_combos": 248,
+  "units": 3863,
+  "now_units": 2700,
   "rows_in_file": 4525,
   "rows_used": 3752,
   "rows_skipped": {
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 108
+   "n": 107
   },
   {
    "key": "grey",
@@ -4428,9 +4428,9 @@
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 블랙",
      "color": "black",
-     "now": 2,
+     "now": 3,
      "sched": [],
-     "total": 2
+     "total": 3
     },
     {
      "ext": "셀레나이트 그레이",
@@ -4444,9 +4444,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 블랙",
      "color": "white",
-     "now": 15,
+     "now": 11,
      "sched": [],
-     "total": 15
+     "total": 11
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -4473,33 +4473,25 @@
      "total": 1
     },
     {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "black",
-     "now": 3,
-     "sched": [],
-     "total": 3
-    },
-    {
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 52,
+     "now": 51,
      "sched": [],
-     "total": 52
+     "total": 51
     },
     {
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "black",
-     "now": 21,
+     "now": 20,
      "sched": [],
-     "total": 21
+     "total": 20
     }
    ],
-   "now_combos": 9,
-   "units": 101,
-   "now_units": 101
+   "now_combos": 8,
+   "units": 93,
+   "now_units": 93
   },
   {
    "name": "GLS 450 4MATIC",
