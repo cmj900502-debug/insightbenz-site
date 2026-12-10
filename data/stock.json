@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "source": "2026-12-09 차량 재고현황-메일.xlsx",
- "generated": "2026-12-10 19:47 KST",
+ "generated": "2026-12-10 23:52 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 77,
-  "combos": 318,
-  "now_combos": 248,
-  "units": 3866,
-  "now_units": 2700,
+  "combos": 314,
+  "now_combos": 245,
+  "units": 3856,
+  "now_units": 2692,
   "rows_in_file": 4525,
   "rows_used": 3752,
   "rows_skipped": {
@@ -50,19 +50,19 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 109
+   "n": 108
   },
   {
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 107
+   "n": 106
   },
   {
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 57
+   "n": 55
   },
   {
    "key": "silver",
@@ -3799,10 +3799,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     },
     {
      "ext": "옵시디안 블랙",
@@ -3862,7 +3862,7 @@
     }
    ],
    "now_combos": 0,
-   "units": 14,
+   "units": 13,
    "now_units": 0
   },
   {
@@ -4425,14 +4425,6 @@
    "tag": "C",
    "combos": [
     {
-     "ext": "옵시디안 블랙",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "black",
-     "now": 3,
-     "sched": [],
-     "total": 3
-    },
-    {
      "ext": "셀레나이트 그레이",
      "int": "아티코 인조 가죽, 블랙",
      "color": "grey",
@@ -4444,9 +4436,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 블랙",
      "color": "white",
-     "now": 11,
+     "now": 10,
      "sched": [],
-     "total": 11
+     "total": 10
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -4455,22 +4447,6 @@
      "now": 3,
      "sched": [],
      "total": 3
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 인조 가죽, 시에나 브라운/블랙",
-     "color": "grey",
-     "now": 2,
-     "sched": [],
-     "total": 2
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 네바 그레이/블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [],
-     "total": 1
     },
     {
      "ext": "폴라 화이트",
@@ -4484,14 +4460,14 @@
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "black",
-     "now": 20,
+     "now": 19,
      "sched": [],
-     "total": 20
+     "total": 19
     }
    ],
-   "now_combos": 8,
-   "units": 93,
-   "now_units": 93
+   "now_combos": 5,
+   "units": 85,
+   "now_units": 85
   },
   {
    "name": "GLS 450 4MATIC",
@@ -4530,20 +4506,6 @@
    "tag": "G",
    "combos": [
     {
-     "ext": "MANUFAKTUR 클래식 그레이 논-메탈릭",
-     "int": "MANUFAKTUR 나파 가죽, 에스프레소 브라운/블랙",
-     "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
      "ext": "MANUFAKTUR 트레벌타인 베이지 메탈릭",
      "int": "나파 가죽, 마키아토 베이지/마그마 그레이",
      "color": "beige",
@@ -4559,7 +4521,7 @@
     }
    ],
    "now_combos": 0,
-   "units": 3,
+   "units": 2,
    "now_units": 0
   }
  ]
