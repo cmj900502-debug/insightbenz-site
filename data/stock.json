@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "source": "2026-12-09 차량 재고현황-메일.xlsx",
- "generated": "2026-12-10 17:58 KST",
+ "generated": "2026-12-10 19:47 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -13,10 +13,10 @@
   "출고 가능 월(PDD 월 단위)"
  ],
  "stats": {
-  "models": 76,
-  "combos": 316,
+  "models": 77,
+  "combos": 318,
   "now_combos": 248,
-  "units": 3863,
+  "units": 3866,
   "now_units": 2700,
   "rows_in_file": 4525,
   "rows_used": 3752,
@@ -38,10 +38,10 @@
   "GLE": 7,
   "GLS": 10,
   "CLE": 9,
-  "AMG": 22,
+  "AMG": 23,
   "Maybach": 7,
   "EQ": 4,
-  "G": 1,
+  "G": 2,
   "SL": 3,
   "GT": 5
  },
@@ -62,7 +62,7 @@
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 56
+   "n": 57
   },
   {
    "key": "silver",
@@ -92,7 +92,7 @@
    "key": "beige",
    "label": "베이지·골드",
    "hex": "#c9a978",
-   "n": 0
+   "n": 1
   },
   {
    "key": "brown",
@@ -4518,6 +4518,48 @@
    ],
    "now_combos": 0,
    "units": 1,
+   "now_units": 0
+  },
+  {
+   "name": "AMG G 63 MANUFAKTUR",
+   "my": "MY27",
+   "classes": [
+    "G",
+    "AMG"
+   ],
+   "tag": "G",
+   "combos": [
+    {
+     "ext": "MANUFAKTUR 클래식 그레이 논-메탈릭",
+     "int": "MANUFAKTUR 나파 가죽, 에스프레소 브라운/블랙",
+     "color": "grey",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
+    },
+    {
+     "ext": "MANUFAKTUR 트레벌타인 베이지 메탈릭",
+     "int": "나파 가죽, 마키아토 베이지/마그마 그레이",
+     "color": "beige",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 2
+      }
+     ],
+     "total": 2
+    }
+   ],
+   "now_combos": 0,
+   "units": 3,
    "now_units": 0
   }
  ]
