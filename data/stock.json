@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-11 21:16 KST",
+ "generated": "2026-12-11 21:40 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 72,
-  "combos": 316,
+  "combos": 315,
   "now_combos": 280,
-  "units": 3639,
-  "now_units": 3366,
+  "units": 3630,
+  "now_units": 3363,
   "rows_in_file": 4454,
   "rows_used": 3481,
   "rows_skipped": {
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 107
+   "n": 106
   },
   {
    "key": "grey",
@@ -3365,10 +3365,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 4
+       "n": 3
       }
      ],
-     "total": 4
+     "total": 3
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -3393,10 +3393,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     },
     {
      "ext": "노틱 블루",
@@ -3428,20 +3428,6 @@
     },
     {
      "ext": "옵시디안 블랙",
-     "int": "아티코 가죽, 마키아토 베이지/블랙",
-     "color": "black",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "옵시디안 블랙",
      "int": "아티코 가죽, 블랙",
      "color": "black",
      "now": 0,
@@ -3449,10 +3435,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 4
+       "n": 2
       }
      ],
-     "total": 4
+     "total": 2
     },
     {
      "ext": "폴라 화이트",
@@ -3463,10 +3449,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 14
+       "n": 13
       }
      ],
-     "total": 14
+     "total": 13
     },
     {
      "ext": "폴라 화이트",
@@ -3540,7 +3526,7 @@
     }
    ],
    "now_combos": 1,
-   "units": 70,
+   "units": 64,
    "now_units": 9
   },
   {
@@ -3563,9 +3549,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 블랙",
      "color": "white",
-     "now": 6,
+     "now": 5,
      "sched": [],
-     "total": 6
+     "total": 5
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -3587,22 +3573,22 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 55,
+     "now": 54,
      "sched": [],
-     "total": 55
+     "total": 54
     },
     {
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "black",
-     "now": 19,
+     "now": 18,
      "sched": [],
-     "total": 19
+     "total": 18
     }
    ],
    "now_combos": 6,
-   "units": 83,
-   "now_units": 83
+   "units": 80,
+   "now_units": 80
   },
   {
    "name": "E 300 4MATIC AMG Line",
