@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-11 21:40 KST",
+ "generated": "2026-12-11 22:21 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 72,
-  "combos": 315,
+  "combos": 316,
   "now_combos": 280,
-  "units": 3630,
+  "units": 3631,
   "now_units": 3363,
   "rows_in_file": 4454,
   "rows_used": 3481,
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 106
+   "n": 107
   },
   {
    "key": "grey",
@@ -3150,10 +3150,24 @@
      "now": 10,
      "sched": [],
      "total": 10
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "가죽, 마키아토 베이지",
+     "color": "black",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 1
+      }
+     ],
+     "total": 1
     }
    ],
    "now_combos": 2,
-   "units": 28,
+   "units": 29,
    "now_units": 28
   },
   {
