@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-12 17:01 KST",
+ "generated": "2026-12-12 19:13 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -16,8 +16,8 @@
   "models": 72,
   "combos": 307,
   "now_combos": 277,
-  "units": 3599,
-  "now_units": 3355,
+  "units": 3594,
+  "now_units": 3354,
   "rows_in_file": 4454,
   "rows_used": 3481,
   "rows_skipped": {
@@ -3365,10 +3365,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 2
+       "n": 1
       }
      ],
-     "total": 2
+     "total": 1
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
@@ -3379,10 +3379,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 5
+       "n": 3
       }
      ],
-     "total": 5
+     "total": 3
     },
     {
      "ext": "노틱 블루",
@@ -3435,10 +3435,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 5
+       "n": 4
       }
      ],
-     "total": 5
+     "total": 4
     },
     {
      "ext": "하이 테크 실버",
@@ -3456,7 +3456,7 @@
     }
    ],
    "now_combos": 1,
-   "units": 41,
+   "units": 37,
    "now_units": 9
   },
   {
@@ -3479,9 +3479,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 50,
+     "now": 49,
      "sched": [],
-     "total": 50
+     "total": 49
     },
     {
      "ext": "옵시디안 블랙",
@@ -3493,8 +3493,8 @@
     }
    ],
    "now_combos": 3,
-   "units": 72,
-   "now_units": 72
+   "units": 71,
+   "now_units": 71
   },
   {
    "name": "E 300 4MATIC AMG Line",
