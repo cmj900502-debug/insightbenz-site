@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-12 22:10 KST",
+ "generated": "2026-12-13 10:33 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,10 +14,10 @@
  ],
  "stats": {
   "models": 72,
-  "combos": 307,
+  "combos": 306,
   "now_combos": 277,
-  "units": 3591,
-  "now_units": 3352,
+  "units": 3588,
+  "now_units": 3351,
   "rows_in_file": 4454,
   "rows_used": 3481,
   "rows_skipped": {
@@ -62,7 +62,7 @@
    "key": "grey",
    "label": "그레이",
    "hex": "#6d7275",
-   "n": 51
+   "n": 50
   },
   {
    "key": "silver",
@@ -3358,20 +3358,6 @@
     },
     {
      "ext": "그라파이트 그레이 메탈릭",
-     "int": "아티코 가죽, 마키아토 베이지/블랙",
-     "color": "grey",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
-    },
-    {
-     "ext": "그라파이트 그레이 메탈릭",
      "int": "아티코 가죽, 블랙",
      "color": "grey",
      "now": 0,
@@ -3435,10 +3421,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 4
+       "n": 3
       }
      ],
-     "total": 4
+     "total": 3
     },
     {
      "ext": "하이 테크 실버",
@@ -3456,7 +3442,7 @@
     }
    ],
    "now_combos": 1,
-   "units": 36,
+   "units": 34,
    "now_units": 9
   },
   {
@@ -3471,9 +3457,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 블랙",
      "color": "white",
-     "now": 2,
+     "now": 1,
      "sched": [],
-     "total": 2
+     "total": 1
     },
     {
      "ext": "폴라 화이트",
@@ -3493,8 +3479,8 @@
     }
    ],
    "now_combos": 3,
-   "units": 69,
-   "now_units": 69
+   "units": 68,
+   "now_units": 68
   },
   {
    "name": "E 300 4MATIC AMG Line",
