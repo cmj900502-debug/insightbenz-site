@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-13 16:27 KST",
+ "generated": "2026-12-13 19:11 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,14 +14,14 @@
  ],
  "stats": {
   "models": 72,
-  "combos": 304,
+  "combos": 302,
   "now_combos": 276,
-  "units": 3576,
+  "units": 3572,
   "now_units": 3349,
   "rows_in_file": 4454,
   "rows_used": 3481,
   "rows_skipped": {
-   "unconfirmed combo excluded": 505,
+   "unconfirmed combo excluded": 512,
    "위탁재고 excluded": 94,
    "contracted/sold": 291
   }
@@ -68,13 +68,13 @@
    "key": "silver",
    "label": "실버",
    "hex": "#aab0b5",
-   "n": 28
+   "n": 27
   },
   {
    "key": "blue",
    "label": "블루",
    "hex": "#2f4f86",
-   "n": 15
+   "n": 14
   },
   {
    "key": "red",
@@ -3371,20 +3371,6 @@
      "total": 2
     },
     {
-     "ext": "노틱 블루",
-     "int": "아티코 가죽, 통카 브라운/블랙",
-     "color": "blue",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 3
-      }
-     ],
-     "total": 3
-    },
-    {
      "ext": "하이 테크 실버",
      "int": "아티코 가죽, 마키아토 베이지/블랙",
      "color": "silver",
@@ -3397,20 +3383,6 @@
       }
      ],
      "total": 2
-    },
-    {
-     "ext": "하이 테크 실버",
-     "int": "아티코 가죽, 블랙",
-     "color": "silver",
-     "now": 0,
-     "sched": [
-      {
-       "month": "pending-unknown",
-       "label": "출고 일정 확인",
-       "n": 1
-      }
-     ],
-     "total": 1
     },
     {
      "ext": "하이 테크 실버",
@@ -3428,7 +3400,7 @@
     }
    ],
    "now_combos": 1,
-   "units": 24,
+   "units": 20,
    "now_units": 9
   },
   {
