@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "2026-12-11 차량 재고현황_메일용.xlsx",
- "generated": "2026-12-13 10:33 KST",
+ "generated": "2026-12-13 13:16 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -16,7 +16,7 @@
   "models": 72,
   "combos": 306,
   "now_combos": 277,
-  "units": 3588,
+  "units": 3583,
   "now_units": 3351,
   "rows_in_file": 4454,
   "rows_used": 3481,
@@ -3337,10 +3337,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 5
+       "n": 4
       }
      ],
-     "total": 5
+     "total": 4
     },
     {
      "ext": "MANUFAKTUR 알파인 그레이",
@@ -3365,10 +3365,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 3
+       "n": 2
       }
      ],
-     "total": 3
+     "total": 2
     },
     {
      "ext": "노틱 블루",
@@ -3379,10 +3379,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 3
+       "n": 2
       }
      ],
-     "total": 3
+     "total": 2
     },
     {
      "ext": "노틱 블루",
@@ -3421,10 +3421,10 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 3
+       "n": 2
       }
      ],
-     "total": 3
+     "total": 2
     },
     {
      "ext": "하이 테크 실버",
@@ -3435,14 +3435,14 @@
       {
        "month": "pending-unknown",
        "label": "출고 일정 확인",
-       "n": 4
+       "n": 3
       }
      ],
-     "total": 4
+     "total": 3
     }
    ],
    "now_combos": 1,
-   "units": 34,
+   "units": 29,
    "now_units": 9
   },
   {
