@@ -14,9 +14,9 @@
  ],
  "stats": {
   "models": 74,
-  "combos": 308,
+  "combos": 309,
   "now_combos": 279,
-  "units": 3190,
+  "units": 3192,
   "now_units": 2932,
   "rows_in_file": 4002,
   "rows_used": 3124,
@@ -50,7 +50,7 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 100
+   "n": 101
   },
   {
    "key": "black",
@@ -2600,10 +2600,24 @@
       }
      ],
      "total": 2
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "가죽, 블랙",
+     "color": "white",
+     "now": 0,
+     "sched": [
+      {
+       "month": "pending-unknown",
+       "label": "출고 일정 확인",
+       "n": 2
+      }
+     ],
+     "total": 2
     }
    ],
    "now_combos": 2,
-   "units": 5,
+   "units": 7,
    "now_units": 3
   },
   {
