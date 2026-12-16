@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "source": "2026-12-16 차량 재고현황-메일.xlsx",
- "generated": "2026-12-16 18:53 KST",
+ "generated": "2026-12-16 22:15 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,14 +14,14 @@
  ],
  "stats": {
   "models": 74,
-  "combos": 307,
-  "now_combos": 278,
+  "combos": 308,
+  "now_combos": 279,
   "units": 3190,
-  "now_units": 2929,
+  "now_units": 2932,
   "rows_in_file": 4002,
   "rows_used": 3124,
   "rows_skipped": {
-   "unconfirmed combo excluded": 458,
+   "unconfirmed combo excluded": 459,
    "위탁재고 excluded": 84,
    "contracted/sold": 278
   }
@@ -56,7 +56,7 @@
    "key": "black",
    "label": "블랙",
    "hex": "#0d0d0d",
-   "n": 101
+   "n": 102
   },
   {
    "key": "grey",
@@ -3518,17 +3518,33 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 38,
+     "now": 36,
      "sched": [],
-     "total": 38
+     "total": 36
     },
     {
      "ext": "옵시디안 블랙",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "black",
-     "now": 10,
+     "now": 9,
      "sched": [],
-     "total": 10
+     "total": 9
+    },
+    {
+     "ext": "폴라 화이트",
+     "int": "아티코 인조 가죽, 블랙",
+     "color": "white",
+     "now": 4,
+     "sched": [],
+     "total": 4
+    },
+    {
+     "ext": "옵시디안 블랙",
+     "int": "아티코 인조 가죽, 네바 그레이/블랙",
+     "color": "black",
+     "now": 3,
+     "sched": [],
+     "total": 3
     },
     {
      "ext": "셀레나이트 그레이",
@@ -3537,25 +3553,11 @@
      "now": 1,
      "sched": [],
      "total": 1
-    },
-    {
-     "ext": "폴라 화이트",
-     "int": "아티코 인조 가죽, 블랙",
-     "color": "white",
-     "now": 1,
-     "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 3
-      }
-     ],
-     "total": 4
     }
    ],
-   "now_combos": 4,
+   "now_combos": 5,
    "units": 53,
-   "now_units": 50
+   "now_units": 53
   },
   {
    "name": "E 300 4MATIC AMG Line",
