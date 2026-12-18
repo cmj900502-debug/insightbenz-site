@@ -1494,3 +1494,12 @@ html.wb-on{background:#070a10}
 .fchip .sw,.srow .sw,.srow .sws .sw{box-shadow:none;border:1px solid rgba(255,255,255,.42);background-image:none}
 .stxt .sint-c{box-shadow:none;border:1px solid rgba(255,255,255,.45)}
 .srow .sws,.stxt .sint-cs{position:relative;z-index:71}
+
+/* 2026-12-18 모바일(삼성 인터넷·Android Chrome) 강제 다크모드 색 반전 차단: 외장·시트 스와치는 1×1 단색 PNG <img> 로 그려
+   브라우저가 이미지로 인식하게 하고, 스와치 자체는 다크 스킴 고정 + 강제 색 조정 제외. */
+:root{color-scheme:dark}
+img.sw,img.sint-c{object-fit:cover;background:none!important;color-scheme:only dark;forced-color-adjust:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img.sw,.fchip img.sw,.srow img.sw{display:inline-block;max-width:none;height:12px}
+.srow img.sw{height:15px}
+img.sint-c{display:inline-block;max-width:none;height:12px}
+.fchip .sw,.srow .sw,.stxt .sint-c{color-scheme:only dark;forced-color-adjust:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
