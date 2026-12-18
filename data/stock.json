@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "source": "2026-12-17 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-18 10:48 KST",
+ "generated": "2026-12-18 12:41 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -16,12 +16,12 @@
   "models": 70,
   "combos": 283,
   "now_combos": 258,
-  "units": 3119,
-  "now_units": 2830,
+  "units": 3117,
+  "now_units": 2828,
   "rows_in_file": 3880,
   "rows_used": 3056,
   "rows_skipped": {
-   "unconfirmed combo excluded": 425,
+   "unconfirmed combo excluded": 424,
    "위탁재고 excluded": 91,
    "contracted/sold": 246
   }
@@ -3321,9 +3321,9 @@
      "ext": "폴라 화이트",
      "int": "아티코 인조 가죽, 시에나 브라운/블랙",
      "color": "white",
-     "now": 34,
+     "now": 32,
      "sched": [],
-     "total": 34
+     "total": 32
     },
     {
      "ext": "옵시디안 블랙",
@@ -3351,8 +3351,8 @@
     }
    ],
    "now_combos": 4,
-   "units": 43,
-   "now_units": 43
+   "units": 41,
+   "now_units": 41
   },
   {
    "name": "E 300 4MATIC AMG Line",
