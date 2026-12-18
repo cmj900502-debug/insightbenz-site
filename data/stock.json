@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "source": "2026-12-17 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-18 09:37 KST",
+ "generated": "2026-12-18 10:14 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -14,12 +14,12 @@
  ],
  "stats": {
   "models": 72,
-  "combos": 288,
-  "now_combos": 262,
-  "units": 3134,
-  "now_units": 2843,
+  "combos": 287,
+  "now_combos": 261,
+  "units": 3126,
+  "now_units": 2835,
   "rows_in_file": 3880,
-  "rows_used": 3071,
+  "rows_used": 3063,
   "rows_skipped": {
    "unconfirmed combo excluded": 417,
    "위탁재고 excluded": 91,
@@ -50,7 +50,7 @@
    "key": "white",
    "label": "화이트",
    "hex": "#f4f4f2",
-   "n": 93
+   "n": 92
   },
   {
    "key": "black",
@@ -2676,14 +2676,6 @@
    "tag": "E",
    "combos": [
     {
-     "ext": "폴라 화이트",
-     "int": "아티코 가죽, 통카 브라운",
-     "color": "white",
-     "now": 8,
-     "sched": [],
-     "total": 8
-    },
-    {
      "ext": "옵시디안 블랙",
      "int": "아티코 가죽, 통카 브라운",
      "color": "black",
@@ -2700,9 +2692,9 @@
      "total": 1
     }
    ],
-   "now_combos": 3,
-   "units": 10,
-   "now_units": 10
+   "now_combos": 2,
+   "units": 2,
+   "now_units": 2
   },
   {
    "name": "EQS 580 4MATIC SUV",
