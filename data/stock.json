@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "source": "2026-12-17 차량 재고현황-메일용.xlsx",
- "generated": "2026-12-17 21:41 KST",
+ "generated": "2026-12-18 09:37 KST",
  "published_fields": [
   "모델명",
   "모델 연도",
@@ -17,7 +17,7 @@
   "combos": 288,
   "now_combos": 262,
   "units": 3134,
-  "now_units": 2842,
+  "now_units": 2843,
   "rows_in_file": 3880,
   "rows_used": 3071,
   "rows_skipped": {
@@ -1174,13 +1174,8 @@
      "ext": "MANUFAKTUR 알파인 그레이 솔리드",
      "int": "나파 가죽, 블랙",
      "color": "grey",
-     "now": 44,
+     "now": 45,
      "sched": [
-      {
-       "month": "2026-12",
-       "label": "12월",
-       "n": 1
-      },
       {
        "month": "2027-01",
        "label": "27년 1월",
@@ -1240,7 +1235,7 @@
    ],
    "now_combos": 7,
    "units": 74,
-   "now_units": 72
+   "now_units": 73
   },
   {
    "name": "AMG GLB 35 4MATIC",
