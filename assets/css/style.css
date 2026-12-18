@@ -1478,3 +1478,13 @@ html.wb-on{background:#070a10}
 .wb-on .home-hero{background:transparent}
 .wb-on .home-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(5,7,12,.38),rgba(5,7,12,.12) 55%,rgba(5,7,12,0))}
 @media(max-width:700px){.wb-on .home-hero::after{background:linear-gradient(180deg,rgba(5,7,12,0),rgba(5,7,12,.55) 38%,rgba(5,7,12,.6))}}
+/* 2026-12-18 공식파트너 표기 통일: 헤더·푸터 워드마크 */
+.wordmark b.wm-brand{font-size:16px;letter-spacing:.02em;white-space:normal;line-height:1.25;word-break:keep-all}
+.sf-word b.wm-brand{font-size:22px;letter-spacing:.03em;margin-right:0;word-break:keep-all}
+@media(max-width:520px){.wordmark b.wm-brand{font-size:14.5px}}
+@media(max-width:380px){.wordmark b.wm-brand{font-size:13.5px;letter-spacing:.01em}}
+/* 모바일: 긴 공식파트너 표기가 잘리지 않도록 로고 줄을 한 줄 전체로 */
+@media(max-width:719px){.sh-in{grid-template-columns:minmax(0,1fr);grid-template-areas:"logo" "cta" "menu"}.sh-act{justify-content:flex-end;padding:0 0 8px}.wordmark{height:46px}.wordmark b.wm-brand{font-size:16px;white-space:nowrap}}
+@media(max-width:719px){:root{--hh:212px}}
+@media(max-width:600px){:root{--hh:224px}}
+@media(max-width:419px){:root{--hh:212px}}

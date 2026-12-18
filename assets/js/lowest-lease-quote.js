@@ -164,7 +164,7 @@
     const partner = document.createElement("p");
     partner.className = "note";
     partner.style.margin = "10px 0 0";
-    partner.textContent = "메르세데스-벤츠 공식 파트너 · KB캐피탈 운용리스";
+    partner.textContent = "메르세데스 공식파트너 차민재 팀장 · KB캐피탈 운용리스";
     box.appendChild(partner);
 
     const cta = document.createElement("a");
