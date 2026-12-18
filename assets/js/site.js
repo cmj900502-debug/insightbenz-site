@@ -15,15 +15,15 @@
   }
   function apply(){
     var p = kstParts(); if (!(p.m >= 1 && p.m <= 12)) return;
-    // 2026년 12월: focus.html(홈 옆) '이달의 포커스 할인', offers.html(신차 옆) '12월 할인표'.
+    // 메뉴 라벨 통일: focus.html '구매 혜택 안내', offers.html '맞춤 견적 안내'.
     // 본문의 '12월 …' 기간·조건 문구는 data-month-label 밖이므로 그대로.
     var offers, focus;
     if (p.y === 2026 && p.m === 12) {
-      offers = '12월 할인표';
-      focus = '이달의 포커스 할인';
+      offers = '맞춤 견적 안내';
+      focus = '구매 혜택 안내';
     } else {
-      offers = p.m + '월 할인';
-      focus = p.m + '월 포커스 할인';
+      offers = '맞춤 견적 안내';
+      focus = '구매 혜택 안내';
     }
     function kindOf(el){
       var n = el;
@@ -44,7 +44,7 @@
     function sub(s, kind){
       var label = (kind === 'focus') ? focus : offers;
       return String(s)
-        .replace(/이달의 포커스 할인/g, label)
+        .replace(/구매 혜택 안내/g, label)
         .replace(/\d{1,2}(?:~\d{1,2})?월 포커스 할인/g, label)
         .replace(/\d{1,2}(?:~\d{1,2})?월 할인표/g, label)
         .replace(/\d{1,2}(?:~\d{1,2})?월 할인(?!표)/g, label);
