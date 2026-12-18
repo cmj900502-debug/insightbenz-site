@@ -497,7 +497,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .hh-scrim{background:linear-gradient(90deg,rgba(14,14,16,.92) 0%,rgba(14,14,16,.75) 40%,rgba(14,14,16,.25) 75%,rgba(14,14,16,.15) 100%),linear-gradient(0deg,rgba(14,14,16,.6),rgba(14,14,16,0) 40%)}}
 @media(min-width:900px) and (max-height:820px){.home-hero{min-height:max(560px,78vh)}.home-hero .hh-creds{display:none}}
 
-/* ---------- 이달의 포커스 할인 ---------- */
+/* ---------- 이달의 포커스 모델 ---------- */
 .up{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:#0e0e10;background:var(--champ);padding:1px 7px;border-radius:2px;vertical-align:middle;white-space:nowrap}
 .ask{font-size:.86em;font-weight:600;color:var(--accent);white-space:nowrap}
 .focus-hero h1 em{color:var(--champ)}
@@ -1165,7 +1165,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 .glx-cmp-note{margin:12px 0 0}
 @media(max-width:640px){.glx-cta .btn{flex:1 1 100%}}
 
-/* ---------- 홈: GLE 포커스 할인 배너 (hero 바로 아래, build/gle_launch.py). 출시 배너 원본은 preview/archive/gle-launch-home-banner/ ---------- */
+/* ---------- 홈: GLE 포커스 모델 배너 (hero 바로 아래, build/gle_launch.py). 출시 배너 원본은 preview/archive/gle-launch-home-banner/ ---------- */
 .glx-home-banner-wrap{padding:22px 0 6px}
 .glx-home-banner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 28px;align-items:center;min-height:200px;padding:10px 22px 10px 10px;border:2px solid var(--champ);border-radius:var(--r);background:var(--surface-2);box-sizing:border-box}
 .glx-hb-pic{display:block;width:160px;height:200px;border-radius:4px;overflow:hidden;background:#0b0b0d;text-decoration:none}
@@ -1203,7 +1203,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
 @media(max-width:899px){.glx-hb-pair{grid-template-columns:1fr}}
 @media(max-width:699px){.glx-hb-pair .glx-home-banner{grid-template-columns:112px minmax(0,1fr)}}
 
-/* ---------- 이달의 포커스 할인: 임직원 7% 차종별 최종 금액 표 (2026-12-08) ---------- */
+/* ---------- 이달의 포커스 모델: 임직원 7% 차종별 최종 금액 표 (2026-12-08) ---------- */
 .e7t{scroll-margin-top:calc(var(--hh, 96px) + 12px)}
 .e7t-card{border:1px solid #3a3b42;border-radius:14px;overflow:hidden;background:#141518;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .e7t-top{position:relative;padding:22px 24px 20px 56px;color:#16171a;background:repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 1px,rgba(0,0,0,.025) 1px 3px),linear-gradient(180deg,#eceef2 0%,#c9ccd4 55%,#aeb2bc 100%)}
@@ -1394,7 +1394,7 @@ ul.clean{padding-left:18px;margin:0 0 1em} ul.clean li{margin-bottom:6px}
   .fp-slider-viewport{scroll-behavior:auto}
 }
 
-/* ---------- 이달의 포커스 할인: 비교표 → 안내 카드·고정 칩 → 포스터(S-Class 더보기) (2026-12-08) ---------- */
+/* ---------- 이달의 포커스 모델: 비교표 → 안내 카드·고정 칩 → 포스터(S-Class 더보기) (2026-12-08) ---------- */
 .fp-list{--fg-gap:32px}
 @media(max-width:700px){.fp-list{--fg-gap:24px}}
 .fg-board{border:1px solid var(--line-2);border-radius:16px;background:var(--surface);overflow:hidden}
