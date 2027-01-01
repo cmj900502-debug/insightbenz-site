@@ -18,8 +18,8 @@
     // 2026년 12월: focus.html(홈 옆) '이달의 포커스 모델', offers.html(신차 옆) '12월 할인표'.
     // 본문의 '12월 …' 기간·조건 문구는 data-month-label 밖이므로 그대로.
     var offers, focus;
-    if (p.y === 2026 && p.m === 12) {
-      offers = '12월 할인표';
+    if ((p.y === 2026 && p.m === 12) || (p.y === 2027 && p.m === 1)) {
+      offers = p.m + '월 할인표';
       focus = '이달의 포커스 모델';
     } else {
       offers = p.m + '월 할인';
