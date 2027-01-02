@@ -15,7 +15,7 @@
   }
   function apply(){
     var p = kstParts(); if (!(p.m >= 1 && p.m <= 12)) return;
-    // 2026년 12월: focus.html(홈 옆) '이달의 포커스 모델', offers.html(신차 옆) '12월 할인표'.
+    // 표시 메뉴는 고정: focus.html '이달의 혜택', offers.html '이달의 할인표'. 기존 월별 처리는 SEO 제목·메타에만 유지.
     // 본문의 '12월 …' 기간·조건 문구는 data-month-label 밖이므로 그대로.
     var offers, focus;
     if ((p.y === 2026 && p.m === 12) || (p.y === 2027 && p.m === 1)) {
@@ -41,7 +41,15 @@
       if (path === 'offers.html') return 'offers';
       return 'offers';
     }
-    function sub(s, kind){
+    function sub(s, kind, seo){
+      if (!seo) {
+        var fixed = (kind === 'focus') ? '이달의 혜택' : '이달의 할인표';
+        return String(s)
+          .replace(/이달의 포커스\s*(?:할인|모델)|이달의 혜택/g, (kind === 'focus') ? fixed : '$&')
+          .replace(/\d{1,2}(?:~\d{1,2})?월 포커스\s*(?:할인|모델)/g, (kind === 'focus') ? fixed : '$&')
+          .replace(/\d{1,2}(?:~\d{1,2})?월 할인표|이달의 할인표/g, (kind === 'offers') ? fixed : '$&')
+          .replace(/\d{1,2}(?:~\d{1,2})?월 할인(?!표)/g, (kind === 'offers') ? fixed : '$&');
+      }
       var label = (kind === 'focus') ? focus : offers;
       return String(s)
         .replace(/이달의 포커스\s*(?:할인|모델)/g, label)
@@ -52,8 +60,8 @@
     Array.prototype.forEach.call(document.querySelectorAll('[data-month-label]'), function(el){
       var kind = kindOf(el);
       var at = el.getAttribute('data-month-label');
-      if (at) { var v = el.getAttribute(at); if (v != null) el.setAttribute(at, sub(v, kind)); }
-      else if (el.tagName === 'TITLE') document.title = sub(document.title, kind);
+      if (at) { var v = el.getAttribute(at); if (v != null) el.setAttribute(at, sub(v, kind, el.tagName === 'META')); }
+      else if (el.tagName === 'TITLE') document.title = sub(document.title, kind, true);
       else if (!el.children.length) el.textContent = sub(el.textContent, kind);
     });
   }
